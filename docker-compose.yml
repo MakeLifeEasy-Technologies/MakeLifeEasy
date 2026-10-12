@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: makelifeeasy-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: makelifeeasy
+      POSTGRES_USER: makelifeeasy
+      POSTGRES_PASSWORD: makelifeeasy
+    ports:
+      - "5432:5432"
+    volumes:
+      - makelifeeasy-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U makelifeeasy -d makelifeeasy"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  makelifeeasy-postgres:

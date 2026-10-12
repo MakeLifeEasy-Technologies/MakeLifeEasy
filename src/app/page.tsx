@@ -1,69 +1,62 @@
-import Image from "next/image";
+import InitialProducts from "./components/initial-products";
+
+const roles = [
+  { number: "01", title: "Have an idea?", text: "Share the concept, show its progress, and find the people who want it to exist.", action: "Start as a creator", href: "#creators" },
+  { number: "02", title: "Want to help shape it?", text: "Vote and support ideas for free. Your signal helps promising concepts stand out.", action: "Explore ideas", href: "#ideas" },
+  { number: "03", title: "Ready to back what’s next?", text: "Join as a paid patron to discover promising ideas—even before a prototype exists—and explore creator contact or sponsorship.", action: "See patron access", href: "#patrons" },
+  { number: "04", title: "Have a finished product?", text: "List approved products in a broader multi-category store—not just the first four prototypes.", action: "Explore the store", href: "#marketplace" },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main>
+      <div className="announcement"><span className="announcement-dot" /> Good ideas deserve a clear path forward <a href="#how-it-works">See how it works <span aria-hidden="true">↗</span></a></div>
+      <header className="site-header">
+        <a className="brand" href="#top" aria-label="MakeLifeEasy home"><span className="brand-mark">m</span><span>make<span className="brand-light">life</span>easy</span></a>
+        <nav className="main-nav" aria-label="Main navigation"><a href="#ideas">Explore ideas</a><a href="#marketplace">The store</a><a href="#how-it-works">How it works</a><a href="#patrons">For patrons</a></nav>
+        <div className="header-actions"><a className="sign-in" href="#join">Sign in</a><a className="button button-dark button-small" href="#creators">Join the community <span aria-hidden="true">↗</span></a></div>
+      </header>
+
+      <section className="hero page-shell" id="top">
+        <div className="hero-copy">
+          <div className="eyebrow"><span className="eyebrow-line" /> IDEAS, MADE REAL</div>
+          <h1>Good ideas deserve<br />a life <span>in the real world.</span></h1>
+          <p className="hero-lede">A place to share what you’re making, find the people who believe in it, and bring finished products to market.</p>
+          <div className="hero-actions"><a className="button button-dark" href="#ideas">Explore product ideas <span aria-hidden="true">↗</span></a><a className="text-link" href="#how-it-works">How MakeLifeEasy works <span aria-hidden="true">↓</span></a></div>
+          <div className="hero-proof"><div className="avatar-stack" aria-hidden="true"><span>J</span><span>A</span><span>M</span><span>+</span></div><p><strong>For the people who imagine,</strong><br />support, build, and buy what’s next.</p></div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="hero-visual" aria-label="A preview of ideas at different product stages">
+          <div className="visual-sun" /><div className="visual-label"><span className="live-dot" /> FROM FIRST THOUGHT TO FIRST SALE</div>
+          <div className="visual-orbit orbit-one" /><div className="visual-orbit orbit-two" />
+          <div className="idea-object"><span className="object-glow" /><span className="object-shape" /><span className="object-base" /><span className="object-detail" /></div>
+          <div className="floating-card floating-card-top"><span className="mini-icon mint-icon">✳</span><span><strong>Early idea</strong><small>Gathering support</small></span><span className="tiny-arrow">↗</span></div>
+          <div className="floating-card floating-card-bottom"><span className="mini-icon violet-icon">✓</span><span><strong>Verified & ready</strong><small>Available to buy</small></span><span className="tiny-arrow">↗</span></div>
+          <div className="visual-caption"><span>01 — 03</span><span>Every product has a journey</span></div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section className="trust-strip" aria-label="Platform values"><div className="trust-inner"><span>BUILT FOR THE WHOLE JOURNEY</span><span><i>✳</i> Ideas welcome</span><span><i>↗</i> Community powered</span><span><i>✓</i> Products reviewed</span></div></section>
+
+      <section className="section page-shell ideas-section" id="ideas">
+        <div className="section-heading"><div><div className="eyebrow"><span className="eyebrow-line" /> THE FIRST FOUR</div><h2>Our first ideas are in progress.</h2><p>All four initial MakeLifeEasy products are currently in prototype development. Browse by category and select an image to see each prototype from another view.</p></div><a className="text-link desktop-link" href="#join">Follow the journey <span aria-hidden="true">↗</span></a></div>
+        <InitialProducts />
+      </section>
+
+      <section className="concept-funding-section" id="concepts"><div className="page-shell concept-funding-layout"><div className="concept-funding-copy"><div className="eyebrow"><span className="eyebrow-line" /> IDEAS CAN START ON PAPER</div><h2>A prototype is not<br />the price of entry.</h2><p>Designers and creators can share an original concept, sketch, or digital design before building a physical prototype. The community can respond for free; patrons may choose to explore sponsorship directly with the creator.</p><a className="text-link" href="#patrons">How patron backing works <span aria-hidden="true">↗</span></a><small>Funding is not guaranteed. Creators and patrons decide whether to work together.</small></div><article className="concept-only-preview"><div className="concept-only-art"><span className="sketch-orbit sketch-orbit-one"/><span className="sketch-orbit sketch-orbit-two"/><span className="sketch-object"><i/><b/></span><span className="sketch-label">DESIGN STUDY · CONCEPT ONLY</span></div><div className="concept-only-info"><div className="concept-meta"><span>CREATIVE CONCEPT</span><span className="progress-pill idea"><i/>Idea only</span></div><h3>Designer concept preview</h3><p>Sketch or digital design · no physical prototype yet</p><div className="concept-only-footer"><span>Community votes are free</span><span>Patron sponsorship may be available</span></div></div></article></div></section>
+
+      <section className="store-section" id="marketplace"><div className="page-shell"><div className="section-heading store-heading"><div><div className="eyebrow"><span className="eyebrow-line"/> THE MAKELIFEEASY STORE</div><h2>A store for more than the first four.</h2><p>MakeLifeEasy is also a multi-purpose marketplace. Sellers can list a range of approved finished products across categories—not only the founder’s initial prototypes.</p></div><span className="store-status">MARKETPLACE PREVIEW</span></div><div className="store-categories" aria-label="Example store categories"><span>Beauty</span><span>Home essentials</span><span>Trendy</span><span>More categories as the store grows</span></div><div className="store-preview"><div className="store-preview-art"><span className="store-spark">✳</span><span className="store-approval">✓ REVIEWED & APPROVED</span></div><div className="store-preview-copy"><div className="concept-meta"><span>SELLER LISTING · EXAMPLE</span><span className="progress-pill available"><i/>Available</span></div><h3>Completed product listing preview</h3><p>In the live store, each listing will show the seller’s product name, images, description, price, and availability.</p><div className="store-preview-bottom"><span><strong>Seller-set price</strong><small>Shown on the live listing</small></span><button className="store-buy-button" disabled type="button">Buy after launch</button></div></div></div><p className="store-disclaimer">This is a layout example, not a real listing. A buy option appears only after an admin approves a finished, available product. Checkout is not enabled yet.</p></div></section>
+
+      <section className="journey-section" id="how-it-works"><div className="page-shell journey-inner"><div className="journey-intro"><div className="eyebrow eyebrow-light"><span className="eyebrow-line" /> SIMPLE BY DESIGN</div><h2>One idea.<br /><span>A few clear next steps.</span></h2><p>No matter where you join from, it’s easy to see what you can do—and what happens next.</p></div><div className="journey-steps"><article><span className="step-number">01</span><div><h3>Share the idea</h3><p>Creators post a concept, images, and a plain-language description of its progress.</p></div></article><article><span className="step-number">02</span><div><h3>Find its people</h3><p>Everyone can browse and vote. Community support helps ideas get noticed.</p></div></article><article><span className="step-number">03</span><div><h3>Build with backing</h3><p>Creators can connect with paid patrons who choose to explore sponsorship or contact.</p></div></article><article><span className="step-number">04</span><div><h3>Verify, then sell</h3><p>Admins review finished products before approved listings become available to buy.</p></div></article></div></div></section>
+
+      <section className="section page-shell stakeholder-section" id="join"><div className="section-heading"><div><div className="eyebrow"><span className="eyebrow-line" /> FIND YOUR PLACE HERE</div><h2>There’s a role for you.</h2><p>Start with the part that feels right. You can explore the rest as you go.</p></div></div><div className="role-grid">{roles.map((role) => <article className="role-card" key={role.number}><span className="role-number">{role.number}</span><h3>{role.title}</h3><p>{role.text}</p><a href={role.href}>{role.action} <span aria-hidden="true">↗</span></a></article>)}</div></section>
+
+      <section className="patron-section" id="patrons"><div className="page-shell patron-layout"><div className="patron-copy"><div className="eyebrow eyebrow-light"><span className="eyebrow-line" /> FOR PEOPLE WHO BACK WHAT’S NEXT</div><h2>More than a vote.<br /><span>A closer look.</span></h2><p>Community support is free. Patron membership helps you discover promising work—from a designer’s first concept to a prototype—and choose whether to contact or sponsor its creator.</p><a className="button button-cream" href="#patron-plan">Explore patron membership <span aria-hidden="true">↗</span></a><small>Membership is optional. You can browse and vote without paying. Sponsorship is a separate choice, arranged with the creator.</small></div><div className="patron-card" id="patron-plan"><div className="patron-card-top"><span className="patron-tag">PATRON ACCESS</span><span className="sparkle">✳</span></div><h3>Back the ideas<br />you believe in.</h3><p>Proposed membership</p><div className="price"><strong>$19</strong><span>/ month<br />illustrative</span></div><ul><li><span>✓</span> Everything in free community access</li><li><span>✓</span> Curated, top-supported ideas at any stage</li><li><span>✓</span> Direct creator contact, when enabled</li><li><span>✓</span> Explore sponsorship opportunities</li></ul><a className="button button-dark patron-button" href="#join">Become a patron <span aria-hidden="true">↗</span></a><small>Proposed pricing for the preview. No payment is collected yet.</small></div></div></section>
+
+      <section className="verification-section"><div className="page-shell verification-layout"><div className="verification-icon" aria-hidden="true">✓</div><div><div className="eyebrow"><span className="eyebrow-line" /> A MARKETPLACE WITH A CHECKPOINT</div><h2>Finished means reviewed.</h2><p>Ideas and prototypes stay open for discovery. Only products reviewed and approved by the MakeLifeEasy team can display a buy button—so it’s clear what’s still developing and what’s ready to order.</p></div><a className="text-link" href="#how-it-works">See the product journey <span aria-hidden="true">↗</span></a></div></section>
+
+      <section className="creator-cta" id="creators"><div className="page-shell creator-cta-inner"><div><div className="eyebrow eyebrow-light"><span className="eyebrow-line" /> YOUR IDEA CAN START HERE</div><h2>Make room for<br />what you’re imagining.</h2></div><div><p>Share an early thought, a prototype in progress, or something you’re ready to sell. We’ll make the next step clear.</p><a className="button button-cream" href="#join">Join as a creator <span aria-hidden="true">↗</span></a></div></div></section>
+
+      <footer className="site-footer"><div className="page-shell footer-top"><a className="brand footer-brand" href="#top"><span className="brand-mark">m</span><span>make<span className="brand-light">life</span>easy</span></a><p>Better ideas, brought to life together.</p><div className="footer-links"><a href="#ideas">Explore</a><a href="#how-it-works">How it works</a><a href="#patrons">Patron membership</a><a href="#marketplace">Marketplace</a></div></div><div className="page-shell footer-bottom"><span>© 2026 MakeLifeEasy. All rights reserved.</span><span>Concepts are shared for discovery; protection and confidentiality are not guaranteed.</span></div></footer>
+    </main>
   );
 }
