@@ -41,7 +41,12 @@ export default function Home() {
           <Link href="/ideastore">IdeaStore</Link>
           <a href="#profile-pages">Profiles</a>
         </nav>
-        <a className="store-header-link" href="#local-store">Explore the experience <span aria-hidden="true">↗</span></a>
+        <a className="store-header-link" href="#local-store">
+          Explore the experience
+          <svg aria-hidden="true" className="store-header-link-arrow" fill="none" viewBox="0 0 16 16">
+            <path d="M4.5 11.5 11.5 4.5M5 4.5h6.5V11" />
+          </svg>
+        </a>
       </header>
 
       <section className="store-hero page-shell" id="top">

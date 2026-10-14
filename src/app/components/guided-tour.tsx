@@ -140,7 +140,9 @@ export default function GuidedTour() {
       <button aria-label="Open the Product Store TN guided tour" className="tour-floating-launcher" onClick={() => openTour()} type="button">
         <span aria-hidden="true" className="tour-launcher-icon">✳</span>
         <span>Take a quick tour</span>
-        <span aria-hidden="true" className="tour-launcher-arrow">↗</span>
+        <svg aria-hidden="true" className="tour-launcher-arrow" fill="none" viewBox="0 0 16 16">
+          <path d="M4.5 11.5 11.5 4.5M5 4.5h6.5V11" />
+        </svg>
       </button>
 
       <dialog
