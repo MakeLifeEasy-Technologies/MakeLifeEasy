@@ -3,11 +3,15 @@
 **Prepared:** 14 October 2026
 **Scope:** Publish the current company/concept website with a temporary free hosting URL first, then connect the company's long-term domain. This is not a budget for launching the live marketplace.
 
+**Current deployment:** [makelifeeasy-technologies-india.netlify.app](https://makelifeeasy-technologies-india.netlify.app/) is live and publicly accessible as of 14 October 2026. The current Netlify project uses the Free plan; see the conditions below.
+
 ## Short answer
 
 Yes: the immediate goal can simply be **one public company page and one link you can share**. You do not need to launch the store backend, database, customer accounts, or payments to do that.
 
-**Given your current finances, spend ₹0 today.** Netlify currently advertises a Free plan and supports Next.js. You can publish using a temporary `your-site-name.netlify.app` address without buying a domain or deploying the backend. This is a temporary public link—not the long-term company domain—and the Free plan has a 300-credit limit, so monitor usage and do not enable paid credit auto-recharge.
+**Given your current finances, spend ₹0 today.** The first deployment is already published on Netlify Free at [makelifeeasy-technologies-india.netlify.app](https://makelifeeasy-technologies-india.netlify.app/). No domain purchase or backend deployment was required. It is a temporary public link—not the long-term company domain—and the Free plan has a 300-credit limit, so monitor usage and do not enable paid credit auto-recharge.
+
+There is no fixed trial end date shown for the current plan. Expect the site to remain online while the Netlify account and site remain active, the project complies with the provider's terms, and the free usage allowance is sufficient. Provider terms/limits can change; review usage and account notices regularly. Do not treat a free third-party URL as an uptime guarantee or a permanent company domain.
 
 The exact `makelifeeasy.com` is **already registered** according to the `.com` registry's RDAP record checked on 14 October 2026. The public record does not identify the registrant, so if you or the company already registered it, manage it through that registrar account; otherwise, it is not available as a normal new registration today. The record lists an expiry of 30 May 2027, but expiry does **not** mean it will become available then; the registrant may renew it. Do not spend scarce money on an aftermarket offer or broker without first confirming ownership, price, transfer terms, and that the seller is legitimate. A domain purchase is optional for sharing your first link.
 
@@ -19,6 +23,7 @@ When your finances allow, pursue the exact `.com` through an authorized registra
 |---|---:|---|
 | Netlify Free hosting | ₹0/month | Current plan advertises 300 credits/month. Usage limits apply; do not enable credit auto-recharge. |
 | Netlify-provided `*.netlify.app` address | ₹0 | The free deployment URL can be shared as a temporary company/concept preview. |
+| Current public deployment | ₹0 paid by this deployment | Live on Netlify Free; continue monitoring plan usage and eligibility. |
 | `makelifeeasy.com` | Not available at standard registration today | RDAP shows it is already registered. Any aftermarket purchase price is unknown and can be substantial; no estimate is made. |
 | **Spend needed to publish today** | **₹0** | Assumes a free account is accepted, the project stays within the Free plan limits, and no paid add-ons/credit packs are enabled. |
 | Future domain renewal/purchase | To be confirmed | Buy only after checking current availability and total first-year plus renewal price. The exact `.com` may require owner negotiation. |
@@ -46,7 +51,7 @@ The frontend currently presents concept previews, and the FastAPI API is not cal
 
 ## Before paying
 
-1. Publish using the free temporary address first; do not buy a domain or paid hosting with money you need for essentials.
+1. The site is already published at [makelifeeasy-technologies-india.netlify.app](https://makelifeeasy-technologies-india.netlify.app/); share it as a concept preview.
 2. Confirm Free-plan eligibility for the company's use, keep auto-recharge disabled, and monitor credits.
 3. The exact `.com` is currently registered. If pursuing it later, check the registrar/marketplace and transfer ownership directly and securely.
 4. When considering another domain, compare the renewal price, taxes, privacy, and transfer fees—not just a promotional first-year price.

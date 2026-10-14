@@ -5,6 +5,7 @@ This guide publishes the **current MakeLifeEasy Technologies India Private Limit
 ## Recommended starting point: one company link
 
 - **Goal:** publish the company/concept site today so you can share a link with your business team and interested sellers.
+- **Current live link:** [makelifeeasy-technologies-india.netlify.app](https://makelifeeasy-technologies-india.netlify.app/) (publicly checked; `/` and `/ideastore` return HTTP 200 without login).
 - **Web host:** Netlify Free currently advertises a 300-credit monthly allowance and supports Next.js. Confirm plan eligibility for the company's use during signup, and keep paid-credit auto-recharge off.
 - **Temporary address:** Netlify provides a `*.netlify.app` address at no domain purchase cost. It is suitable for an initial concept preview; later connect a domain the company owns.
 - **Long-term domain:** `makelifeeasy.com` is already registered (RDAP checked 14 October 2026; listed expiry 30 May 2027). The public record does not identify its registrant. If you or the company already own it, connect it through that registrar; otherwise it is not available as a normal registration now. Do not assume it will become available on expiry or spend on a broker without setting a safe budget.
@@ -12,6 +13,12 @@ This guide publishes the **current MakeLifeEasy Technologies India Private Limit
 - **Spend today:** **₹0**, if the account is eligible, usage remains within the Free plan, and no paid add-ons/credit auto-recharge are enabled. See [PUBLISHING_COST_ESTIMATE.md](./PUBLISHING_COST_ESTIMATE.md).
 
 The long-term company domain should stay under company ownership, even if the hosting provider changes. The exact `.com` is registered at present; if it is not already yours, publish the first link on the temporary subdomain and pursue the `.com` separately only if/when practical.
+
+### How long does this free link last?
+
+Netlify does not display a fixed trial countdown for this deployment. It is a free-plan site, not a prepaid one-year hosting package. It should keep serving the public site while the account/project remains active and in good standing, the site complies with current terms, and usage stays within the plan limits. Free usage is limited and plan terms can change, so check the dashboard's monthly credit usage, account emails, and site status. Do not enable auto-recharge. No third-party free host can promise indefinite availability or a contractual uptime level on a free plan.
+
+The GitHub repository is connected to the Netlify project. The deployed production version is from branch `dev-2` at commit `de8b2a8`. Future pushes to the configured production branch should trigger a new build and publish; check the Deploys page after pushing, and test the live URL. If the new deployment fails, the prior successful deploy can be restored from Netlify's deploy history.
 
 ## 1. Pre-deployment checks
 
@@ -61,14 +68,16 @@ The long-term company domain should stay under company ownership, even if the ho
 5. For a bad release, use Netlify's deploy history to restore a prior deploy, then fix and redeploy from Git.
 6. Keep a record of who can publish, update ownership when team members change, and review provider terms and pricing before renewal.
 
+For the current deployment, the approved branch is `dev-2`. If you later choose another production branch, change the Netlify branch setting deliberately and verify the first deploy before sharing that change.
+
 ## Grow the site without changing the company link
 
 Start with the company overview, what MakeLifeEasy is building, the current Product Store TN concept, a clear contact route, and honest labels for planned/demo features. As the work becomes real, add product and company information to the same site:
 
 - Keep the company overview at the root domain, such as `https://makelifeeasy.com/` if the company later obtains it.
 - Add focused pages such as `/product-store-tn` and `/ideastore` when their content is ready; keep IdeaStore clearly marked as in development until it is implemented.
-- If/when a customer-facing web application is built, consider a separate subdomain such as `app.your-company-domain.in`. Keep the marketing site at the root.
-- If/when the API is ready, use a separate API hostname such as `api.your-company-domain.in`; do not publish credentials or database endpoints.
+- If/when a customer-facing web application is built, consider a separate subdomain such as `app.makelifeeasy.com`. Keep the marketing site at the root.
+- If/when the API is ready, use a separate API hostname such as `api.makelifeeasy.com`; do not publish credentials or database endpoints.
 - Use one canonical hostname and permanent redirects for alternatives. Update social profiles and printed materials to use the company-owned domain.
 
 This staged approach gives you a shareable company presence now, while avoiding a promise that the marketplace is already operational.
