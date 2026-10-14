@@ -46,6 +46,7 @@ export default function Home() {
 
       <section className="store-hero page-shell" id="top">
         <div className="store-hero-copy">
+          <p className="store-company-attribution">By MakeLifeEasy Technologies India Private Limited</p>
           <div className="store-eyebrow"><span /> MADE FOR TAMIL NADU</div>
           <h1>Your city.<br />Your finds.<br /><em>Your local store.</em></h1>
           <p>
