@@ -1,6 +1,6 @@
 # MakeLifeEasy
 
-**Public concept preview:** [makelifeeasy-technologies-india.netlify.app](https://makelifeeasy-technologies-india.netlify.app/) — the preview shows planned experiences, not an operating marketplace.
+**Current public concept preview:** [www.makelifeeasy.co.in](https://www.makelifeeasy.co.in/) — the preview shows planned experiences, not an operating marketplace. The site is currently hosted by Netlify; a Cloudflare Pages deployment is being prepared to remove the Netlify badge. Keep the current deployment available until a replacement is verified.
 
 MakeLifeEasy Technologies India Private Limited is building products that make everyday discovery and community participation easier. The company website introduces **Product Store TN**, a planned city-led marketplace concept for discovering regional vendors and their products across Tamil Nadu. Tamil Nadu is the starting point, not a claim of current availability elsewhere: the concept aims to help vendors be discovered nearby and through statewide exploration, without promising reach, demand, or sales. As MakeLifeEasy grows, future regional experiences (potentially including Andhra Pradesh and Kerala) should be shaped with vendors and communities in those regions, alongside Tamil Nadu and with respect for each region's own language, culture, and identity.
 
@@ -47,7 +47,7 @@ docker-compose.yml         Local PostgreSQL service
 ## Local development
 
 For copy-and-run startup instructions, see [RUN_GUIDE.md](RUN_GUIDE.md).
-For publishing the current concept site, see [PRODUCTION_DEPLOYMENT_GUIDE.md](PRODUCTION_DEPLOYMENT_GUIDE.md) and its companion [PUBLISHING_COST_ESTIMATE.md](PUBLISHING_COST_ESTIMATE.md).
+For publishing the current concept site on Cloudflare Pages, see [PRODUCTION_DEPLOYMENT_GUIDE.md](PRODUCTION_DEPLOYMENT_GUIDE.md) and its companion [PUBLISHING_COST_ESTIMATE.md](PUBLISHING_COST_ESTIMATE.md).
 
 ### Requirements
 

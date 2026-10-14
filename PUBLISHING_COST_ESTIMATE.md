@@ -1,70 +1,40 @@
 # MakeLifeEasy publishing cost estimate
 
 **Prepared:** 14 October 2026
-**Scope:** Publish the current company/concept website with a temporary free hosting URL first, then connect the company's long-term domain. This is not a budget for launching the live marketplace.
+**Scope:** Move the current company/concept website away from Netlify to Cloudflare Pages Free. This is not a budget for the live marketplace or its backend.
 
-**Current deployment:** [makelifeeasy-technologies-india.netlify.app](https://makelifeeasy-technologies-india.netlify.app/) is live and publicly accessible as of 14 October 2026. The current Netlify project uses the Free plan; see the conditions below.
+## Recommendation
 
-## Short answer
+Use Cloudflare Pages Free for the static company website if removing the Netlify badge is important. The site has two informational pages and does not currently require a server or database. The deployment has not yet been created; do not change the live domain until the Cloudflare preview is built and verified.
 
-Yes: the immediate goal can simply be **one public company page and one link you can share**. You do not need to launch the store backend, database, customer accounts, or payments to do that.
-
-**Given your current finances, spend ₹0 today.** The first deployment is already published on Netlify Free at [makelifeeasy-technologies-india.netlify.app](https://makelifeeasy-technologies-india.netlify.app/). No domain purchase or backend deployment was required. It is a temporary public link—not the long-term company domain—and the Free plan has a 300-credit limit, so monitor usage and do not enable paid credit auto-recharge.
-
-There is no fixed trial end date shown for the current plan. Expect the site to remain online while the Netlify account and site remain active, the project complies with the provider's terms, and the free usage allowance is sufficient. Provider terms/limits can change; review usage and account notices regularly. Do not treat a free third-party URL as an uptime guarantee or a permanent company domain.
-
-The exact `makelifeeasy.com` is **already registered** according to the `.com` registry's RDAP record checked on 14 October 2026. The public record does not identify the registrant, so if you or the company already registered it, manage it through that registrar account; otherwise, it is not available as a normal new registration today. The record lists an expiry of 30 May 2027, but expiry does **not** mean it will become available then; the registrant may renew it. Do not spend scarce money on an aftermarket offer or broker without first confirming ownership, price, transfer terms, and that the seller is legitimate. A domain purchase is optional for sharing your first link.
-
-When your finances allow, pursue the exact `.com` through an authorized registrar/marketplace or the owner, with a firm maximum price you can afford. Until then, use the Netlify address. If you later buy the domain, connect it to the existing site; you can keep the same hosting and website content.
-
-## Current-site budget
-
-| Item | Planning cost | Notes |
+| Item | Expected cost | Notes |
 |---|---:|---|
-| Netlify Free hosting | ₹0/month | Current plan advertises 300 credits/month. Usage limits apply; do not enable credit auto-recharge. |
-| Netlify-provided `*.netlify.app` address | ₹0 | The free deployment URL can be shared as a temporary company/concept preview. |
-| Current public deployment | ₹0 paid by this deployment | Live on Netlify Free; continue monitoring plan usage and eligibility. |
-| `makelifeeasy.com` | Not available at standard registration today | RDAP shows it is already registered. Any aftermarket purchase price is unknown and can be substantial; no estimate is made. |
-| **Spend needed to publish today** | **₹0** | Assumes a free account is accepted, the project stays within the Free plan limits, and no paid add-ons/credit packs are enabled. |
-| Future domain renewal/purchase | To be confirmed | Buy only after checking current availability and total first-year plus renewal price. The exact `.com` may require owner negotiation. |
-| Optional paid Vercel Pro | US$20/month before taxes/FX | A later hosting alternative, not necessary for the zero-cost first share link. |
+| Cloudflare Pages Free hosting | ₹0/month | Subject to current eligibility, quotas, and provider terms; no free-plan SLA. |
+| Existing `makelifeeasy.co.in` registration | Already paid | Hostinger remains the registrar; Cloudflare DNS setup does not transfer ownership. |
+| Domain renewal | About ₹799/year based on the earlier Hostinger quote | Check Hostinger for current renewal price, taxes, and due date before paying. |
+| Azure VM / VPS | ₹0 needed | Not necessary for this static concept website. |
+| FastAPI backend and PostgreSQL | ₹0 needed now | Not currently connected to the public frontend; estimate separately when real backend features are ready. |
 
-```text
-Netlify Free hosting:                         ₹0, if within current limits
-Temporary Netlify site address:               ₹0
-Domain purchase today:                        ₹0 (defer it; exact .com is registered)
-Amount to spend today:                         ₹0
-```
+**Ask your mom for hosting money now: ₹0.** There should be no hosting purchase for the Cloudflare Pages Free deployment. Keep domain renewal money separate for when Hostinger shows the renewal invoice. Do not purchase an Azure VM or paid Cloudflare plan for this migration.
 
-Netlify currently lists a 300-credit limit for Free. Its published credit table prices production deploys at 15 credits each, bandwidth at 20 credits per GB, and web requests at 2 credits per 10,000 requests. A low-traffic company preview may fit the free allowance, but builds and actual traffic consume credits. Check the account's current usage and billing controls before publishing. Do not add an auto-recharge credit pack; if the free limit is reached, pause and review before upgrading.
+## Important Cloudflare/DNS detail
 
-Netlify's pricing page labels Free's audience as “Individual,” while its self-serve agreement says a customer may enter the agreement on behalf of a company. Confirm during signup that the account and intended commercial company site are eligible, and use accurate company/account details. Netlify supports Next.js with its OpenNext adapter. If the provider says this company use is not eligible for Free, do not misstate the account purpose; keep sharing through business conversations until a suitable plan is affordable.
+Cloudflare Pages supports custom domains. For the apex domain `makelifeeasy.co.in`, Cloudflare requires the domain to be a Cloudflare DNS zone. If connecting the custom domain, DNS management will need to move from Hostinger DNS to Cloudflare by changing the domain's nameservers at Hostinger. This does **not** move the domain registration. Before the change, copy existing DNS records—including any email records—and keep the current Netlify deployment available until the replacement works.
 
 ## Not included
 
-- Building the actual Product Store TN marketplace, authentication, vendor onboarding/verification, moderation, product approvals, sales, checkout, or payments.
-- Production FastAPI hosting, managed PostgreSQL, database backups, email delivery, object storage, image processing, analytics, monitoring, or support.
-- Business email such as `hello@yourdomain.in`, legal/accounting work, GST advice, and paid marketing.
-- Paid Netlify credits or plan upgrades, paid email, or a domain acquisition.
+- Implementing or hosting the Product Store TN marketplace, customer/vendor accounts, authentication, sales, checkout, or payments.
+- FastAPI application hosting, PostgreSQL, backups, object storage, email delivery, or monitoring.
+- Domain renewal or paid email services.
+- Paid support, an SLA, or a promise that free hosting will remain available indefinitely.
 
-The frontend currently presents concept previews, and the FastAPI API is not called by the frontend. Do not pay for a production API/database until those services are implemented and needed. When that changes, request a separate estimate for the backend, database, backups, storage, email, and expected traffic.
+The prototype and marketplace screens remain illustrative previews. Do not pay for production backend infrastructure until those features are implemented and their expected requirements are known.
 
-## Before paying
+## Sources
 
-1. The site is already published at [makelifeeasy-technologies-india.netlify.app](https://makelifeeasy-technologies-india.netlify.app/); share it as a concept preview.
-2. Confirm Free-plan eligibility for the company's use, keep auto-recharge disabled, and monitor credits.
-3. The exact `.com` is currently registered. If pursuing it later, check the registrar/marketplace and transfer ownership directly and securely.
-4. When considering another domain, compare the renewal price, taxes, privacy, and transfer fees—not just a promotional first-year price.
-5. Keep hosting and domain accounts under company control and enable two-factor authentication.
+Provider terms and limits can change; verify the current details before deployment.
 
-## Sources checked
-
-Prices and plan details can change. Recheck at checkout before purchasing.
-
-- [Vercel pricing](https://vercel.com/pricing) — Hobby listed at US$0 and Pro at US$20/month; plan allowances and usage charges are listed there.
-- [Vercel Hobby plan](https://vercel.com/docs/plans/hobby) — describes the plan as aimed at developers with personal projects and small-scale applications.
-- [Netlify pricing](https://www.netlify.com/pricing/) — current Free plan, monthly credit allowance, and usage credit table.
-- [Netlify Next.js deployment guide](https://docs.netlify.com/build/frameworks/framework-setup-guides/nextjs/overview/) — current Next.js deployment support.
-- [Netlify self-serve subscription agreement](https://www.netlify.com/legal/self-serve-subscription-agreement/) — describes accepting the agreement on behalf of a company.
-- [Verisign `.com` RDAP record for makelifeeasy.com](https://rdap.verisign.com/com/v1/domain/makelifeeasy.com) — checked 14 October 2026; domain is registered, registrant is not identified in the public record, and expiration is listed as 30 May 2027.
-- [Cloudflare Registrar](https://www.cloudflare.com/domains/) — example registrar information; no current acquisition quote or exact `.com` availability price is claimed here.
+- [Cloudflare Pages: static Next.js deployment](https://developers.cloudflare.com/pages/framework-guides/nextjs/deploy-a-static-nextjs-site/) — configure a Next.js static export and publish the `out` directory.
+- [Cloudflare Pages: limits](https://developers.cloudflare.com/pages/platform/limits/) — current build and custom-domain limits.
+- [Cloudflare Pages: custom domains](https://developers.cloudflare.com/pages/configuration/custom-domains/) — apex custom domains require the zone to use Cloudflare nameservers.
+- [Next.js static exports](https://nextjs.org/docs/app/guides/static-exports) — static export requirements and unsupported server features.
