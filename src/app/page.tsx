@@ -26,9 +26,12 @@ export default function Home() {
   return (
     <main>
       <header className="store-site-header">
-        <a aria-label="MakeLifeEasy home" className="store-brand" href="#top">
+        <a aria-label="MakeLifeEasy Technologies India Private Limited home" className="store-brand" href="#top">
           <span aria-hidden="true" className="store-brand-mark">m</span>
-          <span>make<span>life</span>easy</span>
+          <span className="store-brand-copy">
+            <span className="store-brand-wordmark">make<span>life</span>easy</span>
+            <span aria-label="MakeLifeEasy Technologies India Private Limited" className="store-brand-company">Technologies India Pvt. Ltd.</span>
+          </span>
         </a>
         <nav aria-label="Main navigation" className="store-nav">
           <a href="#local-store">Product Store TN</a>
