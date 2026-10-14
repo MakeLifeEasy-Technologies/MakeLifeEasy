@@ -1,6 +1,6 @@
 # MakeLifeEasy
 
-MakeLifeEasy India Pvt Ltd is building products that make everyday discovery and community participation easier. The company website introduces **Product Store TN**, a planned city-led marketplace concept for discovering regional vendors and their products across Tamil Nadu. Tamil Nadu is the starting point, not a claim of current availability elsewhere: the concept aims to help vendors be discovered nearby and through statewide exploration, without promising reach, demand, or sales. As MakeLifeEasy grows, future regional experiences (potentially including Andhra Pradesh and Kerala) should be shaped with vendors and communities in those regions, alongside Tamil Nadu and with respect for each region's own language, culture, and identity.
+MakeLifeEasy Technologies India Private Limited is building products that make everyday discovery and community participation easier. The company website introduces **Product Store TN**, a planned city-led marketplace concept for discovering regional vendors and their products across Tamil Nadu. Tamil Nadu is the starting point, not a claim of current availability elsewhere: the concept aims to help vendors be discovered nearby and through statewide exploration, without promising reach, demand, or sales. As MakeLifeEasy grows, future regional experiences (potentially including Andhra Pradesh and Kerala) should be shaped with vendors and communities in those regions, alongside Tamil Nadu and with respect for each region's own language, culture, and identity.
 
 The store experience is designed around choosing a city, finding nearby vendors, and switching between a home feed of followed local vendors and an Explore view of products across a region or Tamil Nadu. Customers and vendors can both browse the marketplace and search for products or vendors. Product cards identify the vendor; selecting the vendor name opens an illustrative vendor profile preview. A separate two-way profile preview shows how a customer profile could collect InventStore suggestions and invention/prototype entries with a clearly labeled illustrative InventScore, alongside the vendor profile view. Planned community features include customer and vendor dashboards, green verification markers for vendors who complete verification, vendor product and sales views, product likes, regional and statewide vendor leaderboards, and InventStore for sharing needs and product suggestions. InventStore is envisioned as a feature within Product Store TN.
 
@@ -45,6 +45,7 @@ docker-compose.yml         Local PostgreSQL service
 ## Local development
 
 For copy-and-run startup instructions, see [RUN_GUIDE.md](RUN_GUIDE.md).
+For publishing the current concept site, see [PRODUCTION_DEPLOYMENT_GUIDE.md](PRODUCTION_DEPLOYMENT_GUIDE.md) and its companion [PUBLISHING_COST_ESTIMATE.md](PUBLISHING_COST_ESTIMATE.md).
 
 ### Requirements
 

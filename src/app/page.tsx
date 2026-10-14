@@ -265,7 +265,7 @@ export default function Home() {
           </nav>
         </div>
         <div className="page-shell store-footer-bottom">
-          <span>© 2026 MakeLifeEasy India Pvt Ltd. All rights reserved.</span>
+          <span>© 2026 MakeLifeEasy Technologies India Private Limited. All rights reserved.</span>
           <span>Product Store TN and community features are presented as a product concept; live marketplace data and transactions are not connected.</span>
         </div>
       </footer>

@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MakeLifeEasy India Pvt Ltd — Product Store TN",
+  title: "MakeLifeEasy Technologies India Private Limited — Product Store TN",
   description:
     "Discover MakeLifeEasy’s Product Store TN concept: a city-led way to find regional vendors, explore products, and take part in a local community.",
 };
