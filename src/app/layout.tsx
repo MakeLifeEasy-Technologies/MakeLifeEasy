@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { AuthDemoProvider } from "./components/auth-demo-provider";
+import BackToTop from "./components/back-to-top";
 import "./globals.css";
+import "./storefront.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,9 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MakeLifeEasy — Ideas, made real",
+  title: "MakeLifeEasy India Pvt Ltd — Product Store TN",
   description:
-    "Share early product ideas, find community support and patrons, and discover verified products ready to buy.",
+    "Discover MakeLifeEasy’s Product Store TN concept: a city-led way to find regional vendors, explore products, and take part in a local community.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -24,7 +27,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <AuthDemoProvider>
+          {children}
+          <BackToTop />
+        </AuthDemoProvider>
+      </body>
     </html>
   );
 }

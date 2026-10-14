@@ -1,48 +1,53 @@
 MAKELIFEEASY - INITIAL PRODUCT IMAGE GUIDE
 ==========================================
 
-The homepage has four real product slots. Every product is currently marked
-"Prototype in progress" and has four image views. The category and sequence
-below are fixed to the order you requested:
+The homepage has four prototype product cards, each with a four-image gallery.
+The first JPEG in each product set is connected and is the default large image
+and first selected thumbnail. The exact order/category mapping is:
 
 PRODUCT 1 - BEAUTY
-  public/images/initial1.1beauty.svg   First/default card image
-  public/images/initial1.2beauty.svg   Image view 2
-  public/images/initial1.3beauty.svg   Image view 3
-  public/images/initial1.4beauty.svg   Image view 4
+  public/images/initial1.1beauty.jpeg  Uploaded image; default and thumbnail 1
+  public/images/initial1.2beauty.svg   Temporary placeholder; thumbnail 2
+  public/images/initial1.3beauty.svg   Temporary placeholder; thumbnail 3
+  public/images/initial1.4beauty.svg   Temporary placeholder; thumbnail 4
 
 PRODUCT 2 - HOME ESSENTIALS
-  public/images/initial2.1essentials.svg   First/default card image
-  public/images/initial2.2essentials.svg   Image view 2
-  public/images/initial2.3essentials.svg   Image view 3
-  public/images/initial2.4essentials.svg   Image view 4
+  public/images/initial2.1essentials.jpeg  Uploaded image; default and thumbnail 1
+  public/images/initial2.2essentials.svg   Temporary placeholder; thumbnail 2
+  public/images/initial2.3essentials.svg   Temporary placeholder; thumbnail 3
+  public/images/initial2.4essentials.svg   Temporary placeholder; thumbnail 4
 
 PRODUCT 3 - HOME ESSENTIALS
-  public/images/initial3.1essentials.svg   First/default card image
-  public/images/initial3.2essentials.svg   Image view 2
-  public/images/initial3.3essentials.svg   Image view 3
-  public/images/initial3.4essentials.svg   Image view 4
+  public/images/initial3.1essentials.jpeg  Uploaded image; default and thumbnail 1
+  public/images/initial3.2essentials.svg   Temporary placeholder; thumbnail 2
+  public/images/initial3.3essentials.svg   Temporary placeholder; thumbnail 3
+  public/images/initial3.4essentials.svg   Temporary placeholder; thumbnail 4
 
 PRODUCT 4 - TRENDY
-  public/images/initial4.1trendy.svg   First/default card image
-  public/images/initial4.2trendy.svg   Image view 2
-  public/images/initial4.3trendy.svg   Image view 3
-  public/images/initial4.4trendy.svg   Image view 4
+  public/images/initial4.1trendy.jpeg  Uploaded image; default and thumbnail 1
+  public/images/initial4.2trendy.jpeg  Uploaded image; thumbnail 2
+  public/images/initial4.3trendy.jpeg  Uploaded image; thumbnail 3
+  public/images/initial4.4trendy.jpeg  Uploaded image; thumbnail 4
 
-HOW TO REPLACE THE PLACEHOLDERS
+HOW THE GALLERY WORKS
+---------------------
+- The first .1 image is selected automatically for each product card.
+- Selecting a card thumbnail changes its large image.
+- In View details, four visible thumbnails and previous/next arrows change the
+  large image as well. The current view counter is shown beside the thumbnails.
+- Category filters are All, Beauty, Home essentials, and Trendy.
+
+HOW TO ADD THE REMAINING PHOTOS
 -------------------------------
-1. Put each product's four real images in public/images/ using the exact product,
-   view number, and category order above.
-2. Keep the first image as view .1; that is the image visitors see first.
-3. The homepage thumbnail buttons select views .1 through .4. Category filters
-   are All, Beauty, Home essentials, and Trendy.
-4. The supplied .svg files are temporary original placeholder illustrations.
-   For real photographs, use .webp, .jpg, or .png files and change the matching
-   four paths in src/app/components/initial-products.tsx to the new extensions.
-   Do not save JPEG/PNG photo data with an .svg extension.
-5. Add the real product names and short descriptions after you provide them;
-   the current "Initial product 01-04" labels are temporary identifiers.
+1. Replace image views 2-4 for products 1-3 by adding your actual photos to
+   public/images/ with the matching names above and a .jpeg extension.
+2. Update those nine image paths in src/app/components/initial-products.tsx from
+   .svg to .jpeg. Keep each product's image order unchanged.
+3. Do not put JPEG photo data into an .svg file. Do not rename a JPEG to .svg.
+4. Add the real product titles and descriptions after you provide those details;
+   the current Initial product 01-04 titles remain placeholders.
 
-Use landscape photos (about 3:2) for the card gallery. Only upload images and
-product information you have the right to share publicly. Watermarks and web
-access controls can discourage reuse but cannot prevent screenshots or copying.
+Landscape images work best. The first JPEGs currently present are shown as
+provided; this guide does not infer or make product claims from the image text.
+Only publish images and details you are comfortable making public. Watermarks
+may discourage reuse but cannot prevent screenshots or copying.

@@ -1,62 +1,274 @@
-import InitialProducts from "./components/initial-products";
+import RegionalStorePreview from "./components/regional-store-preview";
+import MarketplacePagesPreview from "./components/marketplace-pages-preview";
+import ProfilePagesPreview from "./components/profile-pages-preview";
+import GuidedTour from "./components/guided-tour";
+import Link from "next/link";
 
-const roles = [
-  { number: "01", title: "Have an idea?", text: "Share the concept, show its progress, and find the people who want it to exist.", action: "Start as a creator", href: "#creators" },
-  { number: "02", title: "Want to help shape it?", text: "Vote and support ideas for free. Your signal helps promising concepts stand out.", action: "Explore ideas", href: "#ideas" },
-  { number: "03", title: "Ready to back what’s next?", text: "Join as a paid patron to discover promising ideas—even before a prototype exists—and explore creator contact or sponsorship.", action: "See patron access", href: "#patrons" },
-  { number: "04", title: "Have a finished product?", text: "List approved products in a broader multi-category store—not just the first four prototypes.", action: "Explore the store", href: "#marketplace" },
+const storeFeatures = [
+  {
+    number: "01",
+    title: "Choose your city",
+    text: "Start by choosing a city in Tamil Nadu. Product Store TN is designed to help you find participating local shops and the products they share.",
+  },
+  {
+    number: "02",
+    title: "Find shops and products",
+    text: "See local vendors, learn about their shops, and browse their products. Explore is designed to help you look beyond your city across Tamil Nadu.",
+  },
+  {
+    number: "03",
+    title: "Follow, browse, or share",
+    text: "Follow vendors for their latest updates, explore products from any shop, or share a need or suggestion. Vendors can introduce their shop and products through a profile.",
+  },
 ];
 
 export default function Home() {
   return (
     <main>
-      <div className="announcement"><span className="announcement-dot" /> Good ideas deserve a clear path forward <a href="#how-it-works">See how it works <span aria-hidden="true">↗</span></a></div>
-      <header className="site-header">
-        <a className="brand" href="#top" aria-label="MakeLifeEasy home"><span className="brand-mark">m</span><span>make<span className="brand-light">life</span>easy</span></a>
-        <nav className="main-nav" aria-label="Main navigation"><a href="#ideas">Explore ideas</a><a href="#marketplace">The store</a><a href="#how-it-works">How it works</a><a href="#patrons">For patrons</a></nav>
-        <div className="header-actions"><a className="sign-in" href="#join">Sign in</a><a className="button button-dark button-small" href="#creators">Join the community <span aria-hidden="true">↗</span></a></div>
+      <header className="store-site-header">
+        <a aria-label="MakeLifeEasy home" className="store-brand" href="#top">
+          <span aria-hidden="true" className="store-brand-mark">m</span>
+          <span>make<span>life</span>easy</span>
+        </a>
+        <nav aria-label="Main navigation" className="store-nav">
+          <a href="#local-store">Product Store TN</a>
+          <a href="#store-screens">Store screens</a>
+          <a href="#community">Community</a>
+          <a href="#inventstore">InventStore</a>
+          <Link href="/ideastore">IdeaStore</Link>
+          <a href="#profile-pages">Profiles</a>
+        </nav>
+        <a className="store-header-link" href="#local-store">Explore the experience <span aria-hidden="true">↗</span></a>
       </header>
 
-      <section className="hero page-shell" id="top">
-        <div className="hero-copy">
-          <div className="eyebrow"><span className="eyebrow-line" /> IDEAS, MADE REAL</div>
-          <h1>Good ideas deserve<br />a life <span>in the real world.</span></h1>
-          <p className="hero-lede">A place to share what you’re making, find the people who believe in it, and bring finished products to market.</p>
-          <div className="hero-actions"><a className="button button-dark" href="#ideas">Explore product ideas <span aria-hidden="true">↗</span></a><a className="text-link" href="#how-it-works">How MakeLifeEasy works <span aria-hidden="true">↓</span></a></div>
-          <div className="hero-proof"><div className="avatar-stack" aria-hidden="true"><span>J</span><span>A</span><span>M</span><span>+</span></div><p><strong>For the people who imagine,</strong><br />support, build, and buy what’s next.</p></div>
+      <section className="store-hero page-shell" id="top">
+        <div className="store-hero-copy">
+          <div className="store-eyebrow"><span /> MADE FOR TAMIL NADU</div>
+          <h1>Your city.<br />Your finds.<br /><em>Your local store.</em></h1>
+          <p>
+            <strong className="store-hero-promise">Share what you need today. Help inspire what local shops might offer tomorrow.</strong>
+            Product Store TN brings shoppers and Tamil Nadu vendors closer—with InventStore planned as a place to share needs and suggestions.
+          </p>
+          <div className="store-hero-actions">
+            <GuidedTour />
+            <a className="store-secondary-link" href="#community">See how people take part <span aria-hidden="true">↓</span></a>
+          </div>
+          <div className="store-hero-note"><span aria-hidden="true">✳</span> A more connected way to discover what’s close to home.</div>
         </div>
-        <div className="hero-visual" aria-label="A preview of ideas at different product stages">
-          <div className="visual-sun" /><div className="visual-label"><span className="live-dot" /> FROM FIRST THOUGHT TO FIRST SALE</div>
-          <div className="visual-orbit orbit-one" /><div className="visual-orbit orbit-two" />
-          <div className="idea-object"><span className="object-glow" /><span className="object-shape" /><span className="object-base" /><span className="object-detail" /></div>
-          <div className="floating-card floating-card-top"><span className="mini-icon mint-icon">✳</span><span><strong>Early idea</strong><small>Gathering support</small></span><span className="tiny-arrow">↗</span></div>
-          <div className="floating-card floating-card-bottom"><span className="mini-icon violet-icon">✓</span><span><strong>Verified & ready</strong><small>Available to buy</small></span><span className="tiny-arrow">↗</span></div>
-          <div className="visual-caption"><span>01 — 03</span><span>Every product has a journey</span></div>
+        <RegionalStorePreview />
+      </section>
+
+      <div aria-label="Product Store TN principles" className="store-principles">
+        <div className="page-shell store-principles-inner">
+          <span>PRODUCT STORE TN</span>
+          <span><i aria-hidden="true">⌖</i> Choose your city</span>
+          <span><i aria-hidden="true">◎</i> Discover regional vendors</span>
+          <span><i aria-hidden="true">↗</i> Support local discovery</span>
+        </div>
+      </div>
+
+      <section aria-labelledby="regional-growth-title" className="regional-growth-section">
+        <div className="page-shell regional-growth-layout">
+          <div className="regional-growth-mark" aria-hidden="true">
+            <span>TN</span><i>→</i><span className="regional-growth-dots">•••</span>
+          </div>
+          <div className="regional-growth-copy">
+            <span className="regional-growth-kicker">A LOCAL BEGINNING, WITH ROOM TO GROW</span>
+            <h2 id="regional-growth-title">Rooted in Tamil Nadu.<br /><em>Open to every community.</em></h2>
+            <p>
+              For Tamil Nadu vendors, the idea is one shared regional storefront: help nearby
+              shoppers discover local shops, while statewide exploration can make it easier to
+              find vendors beyond one city. Each shop keeps its own identity; InventStore may
+              help vendors notice what people are asking for, but it cannot promise reach, demand,
+              or sales.
+            </p>
+            <p>
+              Tamil Nadu is our starting point, not a boundary. If future MakeLifeEasy experiences
+              are built for Andhra Pradesh, Kerala, or other regions, each should be shaped with
+              its local vendors and communities—growing alongside Tamil Nadu, with respect for
+              every place’s language, culture, and identity.
+            </p>
+          </div>
+          <span className="regional-growth-status">STARTING IN TAMIL NADU</span>
         </div>
       </section>
 
-      <section className="trust-strip" aria-label="Platform values"><div className="trust-inner"><span>BUILT FOR THE WHOLE JOURNEY</span><span><i>✳</i> Ideas welcome</span><span><i>↗</i> Community powered</span><span><i>✓</i> Products reviewed</span></div></section>
-
-      <section className="section page-shell ideas-section" id="ideas">
-        <div className="section-heading"><div><div className="eyebrow"><span className="eyebrow-line" /> THE FIRST FOUR</div><h2>Our first ideas are in progress.</h2><p>All four initial MakeLifeEasy products are currently in prototype development. Browse by category and select an image to see each prototype from another view.</p></div><a className="text-link desktop-link" href="#join">Follow the journey <span aria-hidden="true">↗</span></a></div>
-        <InitialProducts />
+      <section aria-labelledby="local-store-title" className="store-overview page-shell" id="local-store">
+        <div className="store-section-heading">
+          <div>
+            <div className="store-eyebrow"><span /> PRODUCT STORE TN · THE SIMPLE GUIDE</div>
+            <h2 id="local-store-title">How it works, in three simple steps.</h2>
+          </div>
+          <p>
+            For shoppers looking for local products—and vendors introducing their shops to
+            people nearby—the journey starts with a city and grows from there.
+          </p>
+        </div>
+        <div className="store-feature-grid">
+          {storeFeatures.map((feature) => (
+            <article className="store-feature-card" key={feature.number}>
+              <span className="store-feature-number">{feature.number}</span>
+              <h3>{feature.title}</h3>
+              <p>{feature.text}</p>
+            </article>
+          ))}
+        </div>
       </section>
 
-      <section className="concept-funding-section" id="concepts"><div className="page-shell concept-funding-layout"><div className="concept-funding-copy"><div className="eyebrow"><span className="eyebrow-line" /> IDEAS CAN START ON PAPER</div><h2>A prototype is not<br />the price of entry.</h2><p>Designers and creators can share an original concept, sketch, or digital design before building a physical prototype. The community can respond for free; patrons may choose to explore sponsorship directly with the creator.</p><a className="text-link" href="#patrons">How patron backing works <span aria-hidden="true">↗</span></a><small>Funding is not guaranteed. Creators and patrons decide whether to work together.</small></div><article className="concept-only-preview"><div className="concept-only-art"><span className="sketch-orbit sketch-orbit-one"/><span className="sketch-orbit sketch-orbit-two"/><span className="sketch-object"><i/><b/></span><span className="sketch-label">DESIGN STUDY · CONCEPT ONLY</span></div><div className="concept-only-info"><div className="concept-meta"><span>CREATIVE CONCEPT</span><span className="progress-pill idea"><i/>Idea only</span></div><h3>Designer concept preview</h3><p>Sketch or digital design · no physical prototype yet</p><div className="concept-only-footer"><span>Community votes are free</span><span>Patron sponsorship may be available</span></div></div></article></div></section>
+      <MarketplacePagesPreview />
 
-      <section className="store-section" id="marketplace"><div className="page-shell"><div className="section-heading store-heading"><div><div className="eyebrow"><span className="eyebrow-line"/> THE MAKELIFEEASY STORE</div><h2>A store for more than the first four.</h2><p>MakeLifeEasy is also a multi-purpose marketplace. Sellers can list a range of approved finished products across categories—not only the founder’s initial prototypes.</p></div><span className="store-status">MARKETPLACE PREVIEW</span></div><div className="store-categories" aria-label="Example store categories"><span>Beauty</span><span>Home essentials</span><span>Trendy</span><span>More categories as the store grows</span></div><div className="store-preview"><div className="store-preview-art"><span className="store-spark">✳</span><span className="store-approval">✓ REVIEWED & APPROVED</span></div><div className="store-preview-copy"><div className="concept-meta"><span>SELLER LISTING · EXAMPLE</span><span className="progress-pill available"><i/>Available</span></div><h3>Completed product listing preview</h3><p>In the live store, each listing will show the seller’s product name, images, description, price, and availability.</p><div className="store-preview-bottom"><span><strong>Seller-set price</strong><small>Shown on the live listing</small></span><button className="store-buy-button" disabled type="button">Buy after launch</button></div></div></div><p className="store-disclaimer">This is a layout example, not a real listing. A buy option appears only after an admin approves a finished, available product. Checkout is not enabled yet.</p></div></section>
+      <section aria-labelledby="community-title" className="community-section" id="community">
+        <div className="page-shell">
+          <div className="store-section-heading community-heading">
+            <div>
+              <div className="store-eyebrow"><span /> CUSTOMER & VENDOR PROFILES</div>
+              <h2 id="community-title">Two ways to take part.<br /><em>One local community.</em></h2>
+            </div>
+            <p>
+              Everyone can browse as a customer. Vendors have a dedicated profile to introduce
+              their shop and build relationships over time.
+            </p>
+          </div>
+          <div className="community-card-grid">
+            <article className="community-card customer-card">
+              <div className="community-card-icon" aria-hidden="true">◎</div>
+              <span className="community-card-label">FOR CUSTOMERS</span>
+              <h3>Keep the things you care about close.</h3>
+              <p>
+                Follow vendors, see their latest products in your home feed, and shape your own
+                profile around the shops and ideas you want to keep up with.
+              </p>
+              <ul>
+                <li>Profile with followers and your shared activity</li>
+                <li>Planned InventScore for ideas, likes, and reposts—not spending</li>
+                <li>Needs and product suggestions have a place to be heard</li>
+              </ul>
+            </article>
+            <article className="community-card vendor-card">
+              <div className="community-card-icon" aria-hidden="true">↗</div>
+              <span className="community-card-label">FOR VENDORS</span>
+              <h3>Let your work and your community speak.</h3>
+              <p>
+                Build a vendor profile with products, followers, and a Seller Score based on
+                likes across your products. InventStore suggestions may also help you notice
+                what local shoppers are asking for—not guarantee demand or sales.
+              </p>
+              <ul>
+                <li>Show product counts and individual product performance</li>
+                <li>See product sales when that information is available</li>
+                <li>Reach local shoppers and grow across Tamil Nadu</li>
+              </ul>
+            </article>
+          </div>
+          <div className="verification-callout">
+            <span aria-hidden="true" className="verification-check">✓</span>
+            <div>
+              <strong>Trust should be easy to recognize.</strong>
+              <p>
+                Vendors who complete the required verification can display a green verified
+                tick. Incomplete verification means no tick—so the signal stays meaningful.
+              </p>
+            </div>
+            <span className="verification-preview-label">PLANNED EXPERIENCE</span>
+          </div>
+        </div>
+      </section>
 
-      <section className="journey-section" id="how-it-works"><div className="page-shell journey-inner"><div className="journey-intro"><div className="eyebrow eyebrow-light"><span className="eyebrow-line" /> SIMPLE BY DESIGN</div><h2>One idea.<br /><span>A few clear next steps.</span></h2><p>No matter where you join from, it’s easy to see what you can do—and what happens next.</p></div><div className="journey-steps"><article><span className="step-number">01</span><div><h3>Share the idea</h3><p>Creators post a concept, images, and a plain-language description of its progress.</p></div></article><article><span className="step-number">02</span><div><h3>Find its people</h3><p>Everyone can browse and vote. Community support helps ideas get noticed.</p></div></article><article><span className="step-number">03</span><div><h3>Build with backing</h3><p>Creators can connect with paid patrons who choose to explore sponsorship or contact.</p></div></article><article><span className="step-number">04</span><div><h3>Verify, then sell</h3><p>Admins review finished products before approved listings become available to buy.</p></div></article></div></div></section>
+      <ProfilePagesPreview />
 
-      <section className="section page-shell stakeholder-section" id="join"><div className="section-heading"><div><div className="eyebrow"><span className="eyebrow-line" /> FIND YOUR PLACE HERE</div><h2>There’s a role for you.</h2><p>Start with the part that feels right. You can explore the rest as you go.</p></div></div><div className="role-grid">{roles.map((role) => <article className="role-card" key={role.number}><span className="role-number">{role.number}</span><h3>{role.title}</h3><p>{role.text}</p><a href={role.href}>{role.action} <span aria-hidden="true">↗</span></a></article>)}</div></section>
+      <section aria-labelledby="inventstore-title" className="inventstore-section" id="inventstore">
+        <div className="page-shell inventstore-layout">
+          <div className="inventstore-copy">
+            <div className="store-eyebrow"><span /> A COMMUNITY SPACE INSIDE THE STORE</div>
+            <h2 id="inventstore-title">Your everyday needs could<br /><em>inspire what comes next.</em></h2>
+            <p>
+              InventStore is planned as a community space inside Product Store TN. Customers
+              could share a need, suggest an improvement, or describe something they wish existed.
+              Likes and reposts could help useful ideas reach more people.
+            </p>
+            <p>
+              Each person’s profile could bring contributions together. InventScore is intended
+              to reflect ideas, likes, and reposts—not purchasing power. Its scoring formula is
+              not finalized.
+            </p>
+            <div aria-label="Potential InventStore benefits" className="inventstore-benefits">
+              <article>
+                <span>FOR SHOPPERS</span>
+                <strong>Make your needs visible.</strong>
+                <p>Share ideas, find people who relate, and help useful suggestions travel.</p>
+              </article>
+              <article>
+                <span>FOR VENDORS</span>
+                <strong>Listen for local needs.</strong>
+                <p>Notice what people suggest as one possible signal—not a guarantee of demand or sales.</p>
+              </article>
+            </div>
+            <Link className="store-secondary-link" href="/ideastore">See the next chapter <span aria-hidden="true">↗</span></Link>
+          </div>
+          <div aria-label="Illustration of the InventStore idea feed" className="inventstore-preview">
+            <div className="inventstore-preview-top">
+              <div><span className="inventstore-preview-mark">i</span><strong>InventStore</strong></div>
+              <span>COMMUNITY PREVIEW</span>
+            </div>
+            <div className="inventstore-prompt">What would make your everyday easier?</div>
+            <div className="inventstore-suggestion">
+              <span className="suggestion-category">HYPOTHETICAL EXAMPLE · NOT A REAL POST</span>
+              <p>“I wish more everyday products were easier for people with limited grip strength to open.”</p>
+              <div><span>♡ Like</span><span>↻ Repost</span><span>Visible on your profile</span></div>
+            </div>
+            <div className="inventstore-score-row"><span>Planned InventScore</span><strong>Ideas · likes · reposts</strong></div>
+            <p className="inventstore-disclaimer">Illustrative concept only. No real post, member, vendor response, or score is shown. Score formula is not finalized.</p>
+          </div>
+        </div>
+      </section>
 
-      <section className="patron-section" id="patrons"><div className="page-shell patron-layout"><div className="patron-copy"><div className="eyebrow eyebrow-light"><span className="eyebrow-line" /> FOR PEOPLE WHO BACK WHAT’S NEXT</div><h2>More than a vote.<br /><span>A closer look.</span></h2><p>Community support is free. Patron membership helps you discover promising work—from a designer’s first concept to a prototype—and choose whether to contact or sponsor its creator.</p><a className="button button-cream" href="#patron-plan">Explore patron membership <span aria-hidden="true">↗</span></a><small>Membership is optional. You can browse and vote without paying. Sponsorship is a separate choice, arranged with the creator.</small></div><div className="patron-card" id="patron-plan"><div className="patron-card-top"><span className="patron-tag">PATRON ACCESS</span><span className="sparkle">✳</span></div><h3>Back the ideas<br />you believe in.</h3><p>Proposed membership</p><div className="price"><strong>$19</strong><span>/ month<br />illustrative</span></div><ul><li><span>✓</span> Everything in free community access</li><li><span>✓</span> Curated, top-supported ideas at any stage</li><li><span>✓</span> Direct creator contact, when enabled</li><li><span>✓</span> Explore sponsorship opportunities</li></ul><a className="button button-dark patron-button" href="#join">Become a patron <span aria-hidden="true">↗</span></a><small>Proposed pricing for the preview. No payment is collected yet.</small></div></div></section>
+      <section aria-labelledby="leaderboard-title" className="leaderboard-section">
+        <div className="page-shell leaderboard-layout">
+          <div>
+            <div className="store-eyebrow"><span /> VENDOR LEADERBOARDS · PLANNED</div>
+            <h2 id="leaderboard-title">Recognize vendors<br /><em>nearby and statewide.</em></h2>
+          </div>
+          <div>
+            <p>
+              Planned leaderboards will highlight the top three vendors in a selected region
+              and across Tamil Nadu. Seller Score is based on likes across a vendor’s products.
+              Rankings will appear when real community activity is available.
+            </p>
+            <span className="leaderboard-note">REGIONAL + STATEWIDE · PLANNED FEATURE</span>
+          </div>
+        </div>
+      </section>
 
-      <section className="verification-section"><div className="page-shell verification-layout"><div className="verification-icon" aria-hidden="true">✓</div><div><div className="eyebrow"><span className="eyebrow-line" /> A MARKETPLACE WITH A CHECKPOINT</div><h2>Finished means reviewed.</h2><p>Ideas and prototypes stay open for discovery. Only products reviewed and approved by the MakeLifeEasy team can display a buy button—so it’s clear what’s still developing and what’s ready to order.</p></div><a className="text-link" href="#how-it-works">See the product journey <span aria-hidden="true">↗</span></a></div></section>
+      <section aria-label="Explore IdeaStore" className="idea-store-teaser">
+        <div className="page-shell idea-store-teaser-inner">
+          <div>
+            <span className="idea-store-teaser-kicker">THE NEXT CHAPTER · IN DEVELOPMENT</span>
+            <h2>From a useful idea<br />to a prototype worth sharing.</h2>
+            <p>See how IdeaStore could connect community contributions, regional discovery, and voluntary sponsorship.</p>
+          </div>
+          <Link className="idea-store-teaser-link" href="/ideastore">Explore the IdeaStore preview <span aria-hidden="true">↗</span></Link>
+        </div>
+      </section>
 
-      <section className="creator-cta" id="creators"><div className="page-shell creator-cta-inner"><div><div className="eyebrow eyebrow-light"><span className="eyebrow-line" /> YOUR IDEA CAN START HERE</div><h2>Make room for<br />what you’re imagining.</h2></div><div><p>Share an early thought, a prototype in progress, or something you’re ready to sell. We’ll make the next step clear.</p><a className="button button-cream" href="#join">Join as a creator <span aria-hidden="true">↗</span></a></div></div></section>
-
-      <footer className="site-footer"><div className="page-shell footer-top"><a className="brand footer-brand" href="#top"><span className="brand-mark">m</span><span>make<span className="brand-light">life</span>easy</span></a><p>Better ideas, brought to life together.</p><div className="footer-links"><a href="#ideas">Explore</a><a href="#how-it-works">How it works</a><a href="#patrons">Patron membership</a><a href="#marketplace">Marketplace</a></div></div><div className="page-shell footer-bottom"><span>© 2026 MakeLifeEasy. All rights reserved.</span><span>Concepts are shared for discovery; protection and confidentiality are not guaranteed.</span></div></footer>
+      <footer className="store-footer">
+        <div className="page-shell store-footer-main">
+          <a aria-label="MakeLifeEasy home" className="store-brand store-footer-brand" href="#top">
+            <span aria-hidden="true" className="store-brand-mark">m</span>
+            <span>make<span>life</span>easy</span>
+          </a>
+          <p>Thoughtful products. Closer communities.</p>
+          <nav aria-label="Footer navigation">
+            <a href="#local-store">Product Store TN</a>
+            <a href="#community">Community</a>
+            <a href="#inventstore">InventStore</a>
+            <Link href="/ideastore">IdeaStore</Link>
+          </nav>
+        </div>
+        <div className="page-shell store-footer-bottom">
+          <span>© 2026 MakeLifeEasy India Pvt Ltd. All rights reserved.</span>
+          <span>Product Store TN and community features are presented as a product concept; live marketplace data and transactions are not connected.</span>
+        </div>
+      </footer>
     </main>
   );
 }
