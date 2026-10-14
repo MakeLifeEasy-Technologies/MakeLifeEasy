@@ -133,8 +133,10 @@ export default function GuidedTour() {
           <strong>Your needs could inspire what comes next.</strong>
           <p>Shoppers share what they need. Vendors discover what local people are looking for.</p>
         </div>
-        <button aria-label="See how InventStore could help customers and vendors" className="hero-inventstore-open" onClick={() => openTour(4)} type="button">See how it helps <span aria-hidden="true">↗</span></button>
-        <span className="hero-inventstore-status">PLANNED</span>
+        <div className="hero-inventstore-actions">
+          <button aria-label="See how InventStore could help customers and vendors" className="hero-inventstore-open" onClick={() => openTour(4)} type="button">See how it helps <span aria-hidden="true">↗</span></button>
+          <span className="hero-inventstore-status">PLANNED</span>
+        </div>
       </aside>
 
       <button aria-label="Open the Product Store TN guided tour" className="tour-floating-launcher" onClick={() => openTour()} type="button">

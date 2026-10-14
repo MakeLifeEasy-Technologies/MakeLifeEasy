@@ -1,11 +1,11 @@
 # Production deployment guide
 
-This guide deploys the current MakeLifeEasy Technologies India Private Limited company/concept website to Cloudflare Pages Free. It does not launch the marketplace or deploy the FastAPI backend. The current live site remains on Netlify until a Cloudflare preview and the custom domain have both been tested.
+This guide describes the current Cloudflare Pages Free deployment of the MakeLifeEasy Technologies India Private Limited company/concept website. It does not launch the marketplace or deploy the FastAPI backend.
 
 ## Hosting plan
 
 - **Frontend host:** Cloudflare Pages Free, using a static Next.js export.
-- **Current public site:** [www.makelifeeasy.co.in](https://www.makelifeeasy.co.in/) remains live on Netlify while migration is prepared.
+- **Current public site:** [www.makelifeeasy.co.in](https://www.makelifeeasy.co.in/) redirects to [makelifeeasy.co.in](https://makelifeeasy.co.in/), which is connected to Cloudflare Pages.
 - **Domain registrar:** Hostinger. Moving DNS management to Cloudflare does not transfer domain ownership or registrar.
 - **Backend/database:** not needed for this concept website. The frontend does not call the FastAPI API.
 - **Cost target:** ₹0 additional hosting cost on Cloudflare Pages Free, subject to current provider terms and quotas. Domain renewal is separate.
@@ -40,21 +40,17 @@ The Cloudflare build must finish successfully and produce the `out/` directory. 
 
 Do not push unreviewed changes or change DNS as part of local build preparation. A push to the currently configured Netlify production branch may automatically deploy there; the normal Netlify build command remains unchanged by the Cloudflare-specific script.
 
-## 3. Connect `makelifeeasy.co.in` after preview approval
+## 3. Custom-domain setup status
 
-Cloudflare Pages requires the apex domain to be a Cloudflare zone. To use both `makelifeeasy.co.in` and `www.makelifeeasy.co.in`, the domain's DNS nameservers will need to be changed from Hostinger to the exact Cloudflare nameservers shown for the zone. This changes DNS management, not domain registration or ownership.
+The cutover was completed on 14 October 2026. Hostinger remains the registrar, while Cloudflare manages DNS using the nameservers assigned to the zone. The apex `makelifeeasy.co.in` has an active Cloudflare Pages custom-domain status and SSL. `www.makelifeeasy.co.in` resolves to the site and currently redirects to the apex, although Pages still reports its custom-domain verification as pending.
 
-Before changing nameservers:
+The Cloudflare Pages project is `makelifeeasy` and its fallback hostname is `makelifeeasy.pages.dev`. The old Netlify deployment is retained as a rollback fallback. Before making future DNS changes:
 
-1. In Cloudflare Pages, add both the apex and `www` hostnames to the project's **Custom domains**.
-2. Copy any required non-website DNS records from Hostinger into the Cloudflare zone, especially email-related MX, SPF, DKIM, and verification records. Do not keep the old Netlify apex A record or `www` CNAME as the website records.
-3. Confirm Cloudflare displays the exact assigned nameservers and that the zone is ready.
-4. Change nameservers in Hostinger to those assigned by Cloudflare. Do not copy nameservers from an example or another account.
-5. Once Cloudflare DNS is active, follow the Pages custom-domain instructions to add the exact website DNS records it provides for the apex and `www`. Do not guess or reuse Netlify records.
-6. Wait for Cloudflare to issue HTTPS. Test both hostnames and the chosen canonical redirect over HTTPS.
-7. Keep the Netlify deployment available until DNS has propagated and the Cloudflare site is verified from a private browser session and a phone.
+1. Review the existing Cloudflare DNS records before editing them. The prior Netlify website records should not be restored unless intentionally rolling back.
+2. Hostinger email is configured for `info@makelifeeasy.co.in`. On 14 October 2026, Hostinger marked the MX, SPF, DKIM, and DMARC checks correct. Preserve the Hostinger mail records in Cloudflare and keep DKIM CNAMEs DNS-only. Test real inbound and outbound delivery before relying on the mailbox for business-critical messages.
+3. After any website DNS changes, test both hostnames, HTTPS, the canonical redirect, `/`, and `/ideastore`.
 
-If DNS records, email routing, or Cloudflare activation are uncertain, stop before changing nameservers and ask for help. Never delete the domain from Hostinger or cancel its registration.
+Never delete the domain from Hostinger or cancel its registration as part of a hosting change.
 
 ## 4. Ongoing operations and rollback
 
@@ -62,7 +58,7 @@ If DNS records, email routing, or Cloudflare activation are uncertain, stop befo
 - Use Cloudflare Pages deployment history to roll back a bad release.
 - Review Cloudflare account usage, quotas, and current terms; free plans do not promise indefinite availability or a production SLA.
 - Keep credentials and backend secrets out of frontend code and Git.
-- If reverting hosting, restore the prior DNS configuration only after checking the current Cloudflare and Hostinger records. The previous Netlify deployment remains available during the migration window.
+- If reverting hosting, restore the prior DNS configuration only after checking the current Cloudflare and Hostinger records. The previous Netlify deployment remains available as a fallback.
 
 ## Current product status
 

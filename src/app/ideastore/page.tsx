@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import InitialProducts from "../components/initial-products";
+import StoreMotion from "../components/store-motion";
 import FounderProfile from "../components/founder-profile";
 
 export const metadata: Metadata = {
@@ -30,7 +31,7 @@ const discoveryLevels = [
 
 export default function IdeaStorePage() {
   return (
-    <main>
+    <main className="store-homepage">
       <header className="store-site-header">
         <Link aria-label="MakeLifeEasy home" className="store-brand" href="/">
           <span aria-hidden="true" className="store-brand-mark">m</span>
@@ -39,6 +40,7 @@ export default function IdeaStorePage() {
         <nav aria-label="Main navigation" className="store-nav">
           <Link href="/">Product Store TN</Link>
           <Link href="/#inventstore">InventStore</Link>
+          <Link href="/about">About Us</Link>
           <a href="#how-it-could-work">How it could work</a>
           <a href="#prototype-preview">Prototype preview</a>
         </nav>
@@ -155,6 +157,7 @@ export default function IdeaStorePage() {
           <nav aria-label="Footer navigation">
             <Link href="/">Product Store TN</Link>
             <Link href="/#inventstore">InventStore</Link>
+            <Link href="/about">About Us</Link>
             <a href="#prototype-preview">Prototype preview</a>
           </nav>
         </div>
@@ -163,6 +166,7 @@ export default function IdeaStorePage() {
           <span>IdeaStore, InventScore rankings, prototype uploads, and sponsorship connections are not live.</span>
         </div>
       </footer>
+      <StoreMotion />
     </main>
   );
 }

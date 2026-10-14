@@ -2,6 +2,7 @@ import RegionalStorePreview from "./components/regional-store-preview";
 import MarketplacePagesPreview from "./components/marketplace-pages-preview";
 import ProfilePagesPreview from "./components/profile-pages-preview";
 import GuidedTour from "./components/guided-tour";
+import StoreMotion from "./components/store-motion";
 import Link from "next/link";
 
 const storeFeatures = [
@@ -24,13 +25,13 @@ const storeFeatures = [
 
 export default function Home() {
   return (
-    <main>
+    <main className="store-homepage">
       <header className="store-site-header">
         <a aria-label="MakeLifeEasy Technologies India Private Limited home" className="store-brand" href="#top">
           <span aria-hidden="true" className="store-brand-mark">m</span>
           <span className="store-brand-copy">
             <span className="store-brand-wordmark">make<span>life</span>easy</span>
-            <span aria-label="MakeLifeEasy Technologies India Private Limited" className="store-brand-company">Technologies India Pvt. Ltd.</span>
+            <span aria-label="MakeLifeEasy Technologies India Private Limited" className="store-brand-company">Technologies India Private Limited</span>
           </span>
         </a>
         <nav aria-label="Main navigation" className="store-nav">
@@ -40,6 +41,7 @@ export default function Home() {
           <a href="#inventstore">InventStore</a>
           <Link href="/ideastore">IdeaStore</Link>
           <a href="#profile-pages">Profiles</a>
+          <Link href="/about">About Us</Link>
         </nav>
         <a className="store-header-link" href="#local-store">
           Explore the experience
@@ -271,6 +273,7 @@ export default function Home() {
             <a href="#community">Community</a>
             <a href="#inventstore">InventStore</a>
             <Link href="/ideastore">IdeaStore</Link>
+            <Link href="/about">About Us</Link>
           </nav>
         </div>
         <div className="page-shell store-footer-bottom">
@@ -278,6 +281,7 @@ export default function Home() {
           <span>Product Store TN and community features are presented as a product concept; live marketplace data and transactions are not connected.</span>
         </div>
       </footer>
+      <StoreMotion />
     </main>
   );
 }
