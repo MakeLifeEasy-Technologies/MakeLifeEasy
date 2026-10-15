@@ -914,6 +914,13 @@
 .about-page .about-cofounder-image{width:76px;height:92px}
 .about-page .about-cofounder-card h3{margin:5px 0 0;color:#2c3c31;font-family:var(--font-display);font-size:20px;font-weight:500;letter-spacing:-.02em;line-height:1.25}
 .about-page .about-cofounder-card p{max-width:680px;margin:5px 0 0;color:#687166;font-size:12px;line-height:1.6}
+.about-page .about-careers-section{padding-block:clamp(60px,7vw,84px);border-top:1px solid #e8e9e1;background:#fff}
+.about-page .about-careers-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;align-items:start}
+.about-page .about-careers-layout h2{margin:16px 0 0;color:#293c30;font-family:var(--font-display);font-size:clamp(36px,4.6vw,52px);font-weight:400;letter-spacing:-.05em;line-height:1.07}
+.about-page .about-careers-layout h2 em{color:#728d70;font-weight:400}
+.about-page .about-careers-copy p{margin:0;color:#737b71;font-size:13px;line-height:1.8}
+.about-page .about-careers-copy p+p{margin-top:13px}
+.about-page .about-careers-copy .store-secondary-link{margin-top:19px}
 .about-page .about-cta-section{padding-block:clamp(47px,6vw,68px);background:#f1f3eb}
 .about-page .about-cta-content{display:flex;align-items:center;justify-content:space-between;gap:30px}
 .about-page .about-cta-content>div>span{color:#798772;font-size:8px;font-weight:700;letter-spacing:.15em}
@@ -924,6 +931,7 @@
 
 @media(max-width:1000px){
   .about-page .about-hero-grid{grid-template-columns:minmax(0,1fr);gap:34px;padding-block:64px}
+  .about-page .about-careers-layout{grid-template-columns:1fr;gap:23px}
   .about-page .about-northstar{min-height:340px;padding:28px}
   .about-page .about-section-heading{align-items:flex-start;flex-direction:column;gap:14px}
   .about-page .about-stakeholder-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -981,6 +989,8 @@
   .about-page .about-principles h3{font-size:20px}
   .about-page .about-project-card{padding:20px;min-height:310px}
   .about-page .about-people-section{padding-block:56px}
+  .about-page .about-careers-section{padding-block:56px}
+  .about-page .about-careers-layout h2{font-size:36px}
   .about-page .about-people-content{gap:23px}
   .about-page .founder-carousel-frame{min-height:710px}
   .about-page .founder-carousel .founder-carousel-image-rotated{transform:rotate(-90deg) scale(1.25)}

@@ -38,6 +38,7 @@ export default function Home() {
           <a href="#local-store">Product Store TN</a>
           <a href="#domainbridge">DomainBridge AI</a>
           <Link href="/ideastore">IdeaStore</Link>
+          <Link href="/about#careers">Work with us</Link>
           <Link href="/about">About Us</Link>
         </nav>
         <a className="store-header-link" href="#projects">
@@ -90,7 +91,8 @@ export default function Home() {
               A founder-originated concept exploring practical AI workflows shaped around
               domain-specific context, appropriately sourced data, and real operational needs.
               The current demonstrator focuses on purchase-order and supplier follow-up for
-              business operations; this is not a live, universal AI platform.
+              business operations; this is not a live, universal AI platform. We also plan a
+              free, general-purpose model for a future free pack; it is not released yet.
             </p>
             <p className="domainbridge-collaboration-note">
               We are open to scoping focused pilot collaborations with teams working through

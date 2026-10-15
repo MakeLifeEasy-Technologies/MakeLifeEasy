@@ -51,6 +51,7 @@ export default function DomainBridgePage() {
           <a href="#how-to-use">How to use</a>
           <a href="#architecture">Technical design</a>
           <a href="#plans">Demo &amp; plans</a>
+          <Link href="/about#careers">Work with us</Link>
           <Link href="/about">About Us</Link>
         </nav>
         <span className="idea-route-status"><i /> EARLY CONCEPT</span>
@@ -200,7 +201,11 @@ export default function DomainBridgePage() {
             <article>
               <span>03 · AI LAYER</span>
               <h3>Provider-neutral model gateway</h3>
-              <p>Adapters for approved model providers; structured, schema-checked outputs; prompt versions, retries, timeouts, and safe fallbacks.</p>
+              <p>
+                We plan to publish a free, general-purpose MakeLifeEasy model for the Free Pack;
+                it is not released or integrated yet. Domain-specific workflows would add their own
+                data, rules, and evaluation, with provider adapters as appropriate.
+              </p>
             </article>
             <article>
               <span>04 · BUSINESS DATA</span>
@@ -278,14 +283,15 @@ export default function DomainBridgePage() {
           <div className="domainbridge-plan-grid">
             <article className="domainbridge-plan-card">
               <span className="domainbridge-plan-label">LEARN THE WORKFLOW</span>
-              <h3>Sandbox</h3>
+              <h3>Free Pack</h3>
               <p className="domainbridge-plan-price">₹0 <span>/ month</span></p>
-              <p className="domainbridge-plan-summary">For an individual exploring the product with synthetic or sample data.</p>
+              <p className="domainbridge-plan-summary">For individuals exploring the workflow with synthetic or sample data.</p>
               <ul>
                 <li>1 user · 1 workspace</li>
-                <li>Up to 50 demo workflow runs / month</li>
+                <li>Planned access to our free, general-purpose model—not released yet</li>
+                <li>Proposed fair-use workflow limit, to be validated before launch</li>
                 <li>Manual entry and CSV import/export</li>
-                <li>Mock responses only; no live integrations</li>
+                <li>No domain-specific model, live integrations, or automated messaging</li>
                 <li>7-day run history</li>
               </ul>
             </article>
@@ -333,9 +339,11 @@ export default function DomainBridgePage() {
           </div>
           <p className="domainbridge-pricing-note">
             <strong>Pricing assumptions to validate:</strong> Indicative INR list prices, billed monthly
-            per workspace; applicable taxes extra. Model-provider/API charges are separate and paid
-            directly by the customer using bring-your-own-key. No automatic overage: pause new runs
-            at the plan limit and let the workspace owner upgrade or wait for reset. Annual discounts,
+            per workspace; applicable taxes extra. The Free Pack is intended to use a general-purpose
+            model published by MakeLifeEasy, subject to a fair-use limit; publication, hosting, license,
+            and quotas are future work, not available today. Paid tiers may use a customer-provided
+            model-provider key. No automatic overage: pause new runs at the plan limit and let the
+            workspace owner upgrade or wait for reset. Annual discounts,
             free trials, and final run definitions should be tested with pilot users before launch.
             If validated, begin with month-to-month billing and owner-controlled cancellation; publish
             the renewal and cancellation terms before collecting payment.
@@ -364,7 +372,8 @@ export default function DomainBridgePage() {
               There is no production billing, supplier messaging integration, persistent business
               workspace, or proof of performance claims in this prototype. The architecture and
               subscription tiers above are recommendations for future validation—not implemented
-              capabilities. A future deployment would need a clearly scoped use case, appropriate
+              capabilities. The planned free general-purpose model has not been published or
+              integrated. A future deployment would need a clearly scoped use case, appropriate
               data controls, and human review.
             </p>
           </div>

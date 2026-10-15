@@ -88,6 +88,7 @@ export default function AboutPage() {
           <Link href="/">Product Store TN</Link>
           <Link href="/#inventstore">InventStore</Link>
           <Link href="/ideastore">IdeaStore</Link>
+          <Link href="#careers">Work with us</Link>
           <Link aria-current="page" href="/about">About Us</Link>
         </nav>
         <Link className="store-header-link" href="/#local-store">
@@ -285,6 +286,32 @@ export default function AboutPage() {
               </p>
             </div>
           </section>
+        </div>
+      </section>
+
+      <section aria-labelledby="careers-title" className="about-careers-section" id="careers">
+        <div className="page-shell about-careers-layout">
+          <div>
+            <div className="store-eyebrow"><span /> OPEN TO TALENT ACROSS DISCIPLINES</div>
+            <h2 id="careers-title">Bring your skills.<br /><em>Grow with the work.</em></h2>
+          </div>
+          <div className="about-careers-copy">
+            <p>
+              We welcome freelance collaborators across the roles our products need—from product,
+              design, engineering, AI and data to research, quality, operations, communications,
+              business development, and other disciplines as needs arise. Opportunities may suit
+              junior and senior contributors alike.
+            </p>
+            <p>
+              We aim to assess people fairly on role-related skills, experience, and collaboration,
+              without bias based on age, gender, disability, caste, religion, or other non-role-related
+              characteristics. A freelance engagement may grow into employment when there is a
+              suitable role, business need, and mutual fit; a transition is not guaranteed.
+            </p>
+            <a className="store-secondary-link" href="mailto:info@makelifeeasy.co.in?subject=Freelance%20or%20career%20opportunity">
+              Share your profile or portfolio <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
       </section>
 
