@@ -16,9 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MakeLifeEasy Technologies India Private Limited — Product Store TN",
+  title: "MakeLifeEasy Technologies India Private Limited — Technology Startup Portfolio",
   description:
-    "Discover MakeLifeEasy’s Product Store TN concept: a city-led way to find regional vendors, explore products, and take part in a local community.",
+    "MakeLifeEasy Technologies India Private Limited is an early-stage technology startup. Product Store TN is our first project in development, with IdeaStore planned as our second project.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

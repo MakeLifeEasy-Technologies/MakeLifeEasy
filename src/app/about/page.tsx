@@ -1,12 +1,68 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import FounderCarousel from "../components/founder-carousel";
 import StoreMotion from "../components/store-motion";
 
 export const metadata: Metadata = {
   title: "About Us — MakeLifeEasy Technologies India Private Limited",
   description:
-    "Learn about MakeLifeEasy's mission to build useful products for everyday problems and help local vendors reach more customers.",
+    "MakeLifeEasy Technologies builds thoughtful digital products around real-world needs, with customers, local businesses, makers, and communities in mind.",
 };
+
+const stakeholders = [
+  {
+    number: "01",
+    label: "FOR PEOPLE",
+    title: "Make everyday choices easier.",
+    description:
+      "We want useful products to be easier to discover, understand, and access—without adding more noise to everyday life.",
+  },
+  {
+    number: "02",
+    label: "FOR LOCAL BUSINESSES",
+    title: "Give good work room to be seen.",
+    description:
+      "We are exploring better ways for local vendors to present their shops and products, keep their own identity, and reach beyond their immediate neighbourhood.",
+  },
+  {
+    number: "03",
+    label: "FOR MAKERS",
+    title: "Help promising ideas take a next step.",
+    description:
+      "Our future concepts are intended to make it easier to share an idea, find useful feedback, and explore a path toward a practical prototype.",
+  },
+  {
+    number: "04",
+    label: "FOR COMMUNITIES",
+    title: "Build with the place in mind.",
+    description:
+      "The best solutions grow from local context. We aim to learn from the people closest to a problem and create products that can improve with them.",
+  },
+];
+
+const principles = [
+  {
+    number: "01",
+    title: "Listen closely",
+    description: "Understand the people and the problem before choosing a solution.",
+  },
+  {
+    number: "02",
+    title: "Focus the idea",
+    description: "Make the first step useful, clear, and small enough to learn from.",
+  },
+  {
+    number: "03",
+    title: "Build thoughtfully",
+    description: "Use technology where it makes an experience genuinely better.",
+  },
+  {
+    number: "04",
+    title: "Keep improving",
+    description: "Use what we learn to make the next version more helpful.",
+  },
+];
 
 export default function AboutPage() {
   return (
@@ -36,50 +92,201 @@ export default function AboutPage() {
         </nav>
         <Link className="store-header-link" href="/#local-store">
           Explore Product Store TN
-          <svg aria-hidden="true" className="store-header-link-arrow" fill="none" viewBox="0 0 16 16">
+          <svg aria-hidden="true" className="store-header-link-arrow" fill="none" focusable="false" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg">
             <path d="M4.5 11.5 11.5 4.5M5 4.5h6.5V11" />
           </svg>
         </Link>
       </header>
 
-      <section aria-labelledby="founder-story-title" className="founder-story-section">
-        <div className="page-shell founder-story-layout">
-          <div className="founder-story-copy">
-            <div className="store-eyebrow"><span /> THE PERSON AND PURPOSE BEHIND THE PRODUCT</div>
-            <h1 id="founder-story-title">Built by listening to everyday life.</h1>
+      <section aria-labelledby="about-hero-title" className="about-hero-section">
+        <div className="page-shell about-hero-grid">
+          <div className="about-hero-copy">
+            <div className="store-eyebrow"><span /> A TECHNOLOGY COMPANY BUILT AROUND PEOPLE</div>
+            <h1 id="about-hero-title">Good technology starts with real life.</h1>
             <p>
-              I’m <strong>Aravindh Raam M.</strong>, Founder and CEO of MakeLifeEasy Technologies
-              India Private Limited. After studying computer science with an Information
-              Technology specialization at SRM Institute of Science and Technology, I worked as a
-              Generative AI Developer at KPIT Technologies in Pune, building experience in Python,
-              model validation, and full-stack engineering.
+              MakeLifeEasy Technologies India Private Limited is an early-stage technology company
+              creating thoughtful digital products for everyday needs. We look for real points of
+              friction, listen to the people closest to them, and build practical solutions—one
+              focused idea at a time.
             </p>
+            <div className="about-hero-actions">
+              <Link className="about-primary-link" href="#projects">
+                Explore what we are building <span aria-hidden="true">↗</span>
+              </Link>
+              <a className="about-secondary-link" href="mailto:info@makelifeeasy.co.in">
+                Start a conversation
+              </a>
+            </div>
+            <div className="about-founder-note">
+              <span>FOUNDED BY</span>
+              <strong>Aravindh Raam M.</strong>
+              <span>Founder, CEO &amp; CTO</span>
+            </div>
+          </div>
+
+          <aside aria-label="How we turn real needs into useful products" className="about-northstar">
+            <div className="about-northstar-topline">
+              <span>OUR NORTH STAR</span>
+              <span aria-hidden="true" className="about-northstar-mark">m</span>
+            </div>
+            <p className="about-northstar-quote">Make everyday progress feel possible.</p>
+            <p className="about-northstar-copy">
+              People first. Clear thinking. Useful technology. Real problems are our starting point.
+            </p>
+            <div aria-label="Our approach: notice, understand, build, improve" className="about-build-loop">
+              <span>Notice</span><i aria-hidden="true">→</i>
+              <span>Understand</span><i aria-hidden="true">→</i>
+              <span>Build</span><i aria-hidden="true">→</i>
+              <span>Improve</span>
+            </div>
+            <span className="about-northstar-caption">A PRACTICAL WAY FORWARD</span>
+          </aside>
+        </div>
+      </section>
+
+      <section aria-labelledby="stakeholder-title" className="about-stakeholder-section">
+        <div className="page-shell">
+          <div className="about-section-heading">
+            <div>
+              <div className="store-eyebrow"><span /> WHO WE BUILD WITH IN MIND</div>
+              <h2 id="stakeholder-title">Different lives. Shared opportunity.</h2>
+            </div>
             <p>
-              Moving between places, working in Pune, and meeting people from different
-              backgrounds has shaped how I think about products. I enjoy listening to people and
-              noticing the practical problems they face—from daily needs to small local businesses
-              that have good products but limited ways to reach more customers.
+              Technology matters most when it helps people move forward. We keep the needs of the
+              whole ecosystem in view—not just the product.
             </p>
+          </div>
+          <div className="about-stakeholder-grid">
+            {stakeholders.map((stakeholder) => (
+              <article className="about-stakeholder-card" key={stakeholder.number}>
+                <div className="about-stakeholder-card-top">
+                  <span>{stakeholder.label}</span>
+                  <span aria-hidden="true">{stakeholder.number}</span>
+                </div>
+                <h3>{stakeholder.title}</h3>
+                <p>{stakeholder.description}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="approach-title" className="about-approach-section">
+        <div className="page-shell">
+          <div className="about-approach-heading">
+            <div className="store-eyebrow"><span /> HOW WE THINK AND WORK</div>
+            <h2 id="approach-title">Start with the problem. <em>Stay close to the people.</em></h2>
             <p>
-              Our mission is to build useful products around real, everyday problems—not only
-              problems faced by large companies. Product Store TN is our first planned product: a
-              regional platform intended to help customers discover local vendors and give those
-              vendors a clearer way to present their products.
+              We believe lasting progress comes from curiosity, collaboration, and honest learning.
+              We are building step by step, with care for the people each product is meant to serve.
             </p>
-            <div className="founder-product-approach">
-              <strong>Why start product-first?</strong>
+          </div>
+          <ol className="about-principles">
+            {principles.map((principle) => (
+              <li key={principle.number}>
+                <span>{principle.number}</span>
+                <h3>{principle.title}</h3>
+                <p>{principle.description}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section aria-labelledby="projects-title" className="about-projects-section" id="projects">
+        <div className="page-shell">
+          <div className="about-section-heading">
+            <div>
+              <div className="store-eyebrow"><span /> A PORTFOLIO IN PROGRESS</div>
+              <h2 id="projects-title">Focused ideas. Built in chapters.</h2>
+            </div>
+            <p>
+              We are an early-stage team. Each project is a chance to explore a real need, test an
+              idea, and learn what would make it more useful.
+            </p>
+          </div>
+          <div className="about-project-grid">
+            <article className="about-project-card about-project-card-primary">
+              <div className="about-project-meta">
+                <span>01 / FIRST PROJECT</span>
+                <span>IN DEVELOPMENT</span>
+              </div>
+              <div className="about-project-monogram" aria-hidden="true">P</div>
+              <h3>Product Store TN</h3>
               <p>
-                With a small team and limited early resources, we’re focusing on one product at a
-                time, learning from the people it is meant to serve, and improving it in stages.
-                IdeaStore and prototype development are possible future chapters. Services may be
-                considered later if the team and resources are there; they are not our initial
-                focus.
+                A regional product-discovery concept designed to help people explore local vendors
+                and help businesses present their shops and products across Tamil Nadu.
+              </p>
+              <Link href="/#local-store">Explore the concept <span aria-hidden="true">↗</span></Link>
+            </article>
+            <article className="about-project-card about-project-card-secondary">
+              <div className="about-project-meta">
+                <span>02 / UPCOMING CONCEPT</span>
+                <span>EARLY EXPLORATION</span>
+              </div>
+              <div className="about-project-monogram" aria-hidden="true">I</div>
+              <h3>IdeaStore</h3>
+              <p>
+                A future-facing idea exploring how community ideas might find feedback, collaborators,
+                and a path toward practical prototypes.
+              </p>
+              <Link href="/ideastore">See the IdeaStore preview <span aria-hidden="true">↗</span></Link>
+            </article>
+          </div>
+          <p className="about-project-disclaimer">
+            These are product concepts in development. Features, timing, and availability may change
+            as we learn; marketplace transactions are not connected.
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="about-people-title" className="about-people-section">
+        <div className="page-shell about-people-content">
+          <div className="about-section-heading about-people-heading">
+            <div>
+              <div className="store-eyebrow"><span /> THE PEOPLE BEHIND THE PURPOSE</div>
+              <h2 id="about-people-title">Built with curiosity. Made stronger together.</h2>
+            </div>
+            <p>
+              A small founding team, a broad set of perspectives, and a shared belief in solving
+              useful problems with care.
+            </p>
+          </div>
+          <FounderCarousel />
+          <section aria-labelledby="cofounder-title" className="about-cofounder-card">
+            <Image
+              alt="Portrait of the MakeLifeEasy Co-Founder and Business Head"
+              className="about-cofounder-image"
+              height={1350}
+              src="/images/founder/co-founder-business-head.jpeg"
+              width={1050}
+            />
+            <div>
+              <span>FOUNDING LEADERSHIP</span>
+              <h3 id="cofounder-title">Co-Founder &amp; Business Head</h3>
+              <p>
+                Helping shape MakeLifeEasy’s business direction as the founding team develops its
+                first projects.
               </p>
             </div>
-            <a className="founder-contact-link" href="mailto:info@makelifeeasy.co.in">
-              Contact MakeLifeEasy <span aria-hidden="true">↗</span>
-            </a>
+          </section>
+        </div>
+      </section>
+
+      <section aria-labelledby="about-cta-title" className="about-cta-section">
+        <div className="page-shell about-cta-content">
+          <div>
+            <span>THOUGHTFUL PROGRESS, BUILT TOGETHER</span>
+            <h2 id="about-cta-title">The next step is better when we take it together.</h2>
+            <p>
+              As an early-stage team, we are building carefully and focusing on one meaningful step
+              at a time. If our direction resonates, we would welcome a conversation about shared
+              ideas, perspectives, or opportunities to collaborate.
+            </p>
           </div>
+          <a className="about-cta-link" href="mailto:info@makelifeeasy.co.in">
+            Start a conversation <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </section>
 

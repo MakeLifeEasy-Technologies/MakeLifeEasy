@@ -5,7 +5,7 @@ import StoreMotion from "../components/store-motion";
 import FounderProfile from "../components/founder-profile";
 
 export const metadata: Metadata = {
-  title: "IdeaStore — The next chapter at MakeLifeEasy",
+  title: "IdeaStore — Upcoming Project at MakeLifeEasy",
   description:
     "Explore MakeLifeEasy's IdeaStore concept for community ideas, prototype discovery, and voluntary creator sponsorship.",
 };
@@ -49,10 +49,10 @@ export default function IdeaStorePage() {
 
       <section className="idea-route-hero">
         <div className="page-shell idea-route-hero-inner">
-          <div className="store-eyebrow"><span /> A SEPARATE PRODUCT IN DEVELOPMENT</div>
+          <div className="store-eyebrow"><span /> MAKE LIFE EASY · UPCOMING SECOND PROJECT</div>
           <h1>Ideas deserve<br />a path to <em>becoming.</em></h1>
           <p>
-            IdeaStore is a future MakeLifeEasy product, imagined as a place to discover
+            IdeaStore is MakeLifeEasy’s planned second project, imagined as a future product and a place to discover
             community ideas, see ready prototypes, and help creators connect with people
             interested in voluntary sponsorship.
           </p>

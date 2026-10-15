@@ -1,7 +1,6 @@
 import RegionalStorePreview from "./components/regional-store-preview";
 import MarketplacePagesPreview from "./components/marketplace-pages-preview";
 import ProfilePagesPreview from "./components/profile-pages-preview";
-import GuidedTour from "./components/guided-tour";
 import StoreMotion from "./components/store-motion";
 import Link from "next/link";
 
@@ -35,17 +34,14 @@ export default function Home() {
           </span>
         </a>
         <nav aria-label="Main navigation" className="store-nav">
+          <a href="#projects">Our projects</a>
           <a href="#local-store">Product Store TN</a>
-          <a href="#store-screens">Store screens</a>
-          <a href="#community">Community</a>
-          <a href="#inventstore">InventStore</a>
           <Link href="/ideastore">IdeaStore</Link>
-          <a href="#profile-pages">Profiles</a>
           <Link href="/about">About Us</Link>
         </nav>
-        <a className="store-header-link" href="#local-store">
-          Explore the experience
-          <svg aria-hidden="true" className="store-header-link-arrow" fill="none" viewBox="0 0 16 16">
+        <a className="store-header-link" href="#projects">
+          Explore our projects
+          <svg aria-hidden="true" className="store-header-link-arrow" fill="none" focusable="false" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg">
             <path d="M4.5 11.5 11.5 4.5M5 4.5h6.5V11" />
           </svg>
         </a>
@@ -53,23 +49,47 @@ export default function Home() {
 
       <section className="store-hero page-shell" id="top">
         <div className="store-hero-copy">
-          <p className="store-company-attribution">By MakeLifeEasy Technologies India Private Limited</p>
-          <div className="store-eyebrow"><span /> MADE FOR TAMIL NADU</div>
-          <h1>Your city.<br />Your finds.<br /><em>Your local store.</em></h1>
+          <p className="store-company-attribution">MakeLifeEasy Technologies India Private Limited · Technology startup</p>
+          <div className="store-eyebrow"><span /> COMPANY PORTFOLIO</div>
+          <h1>We turn ideas<br />into useful<br /><em>technology products.</em></h1>
           <p>
-            <strong className="store-hero-promise">Share what you need today. Help inspire what local shops might offer tomorrow.</strong>
-            Product Store TN brings shoppers and Tamil Nadu vendors closer—with InventStore planned as a place to share needs and suggestions.
+            <strong className="store-hero-promise">An early-stage technology company building products around everyday needs.</strong>
+            Product Store TN is our first project, currently in development. IdeaStore is an upcoming second project. This website introduces our company, the ideas behind our products, and the work in progress.
           </p>
           <div className="store-hero-actions">
-            <GuidedTour />
-            <a className="store-secondary-link" href="#community">See how people take part <span aria-hidden="true">↓</span></a>
+            <a className="store-primary-button" href="#projects">Meet our projects <span aria-hidden="true">↓</span></a>
+            <Link className="store-secondary-link" href="/about">About the company <span aria-hidden="true">↗</span></Link>
           </div>
-          <div className="store-hero-note"><span aria-hidden="true">✳</span> A more connected way to discover what’s close to home.</div>
+          <div className="store-hero-note"><span aria-hidden="true">✳</span> Company portfolio · Products in development</div>
         </div>
         <RegionalStorePreview />
       </section>
 
-      <div aria-label="Product Store TN principles" className="store-principles">
+      <section aria-labelledby="projects-title" className="store-overview page-shell" id="projects">
+        <div className="store-section-heading">
+          <div>
+            <div className="store-eyebrow"><span /> OUR PRODUCT PORTFOLIO</div>
+            <h2 id="projects-title">A company building one project at a time.</h2>
+          </div>
+          <p>MakeLifeEasy is the startup. These are our projects at different stages of development.</p>
+        </div>
+        <div className="store-feature-grid">
+          <article className="store-feature-card">
+            <span className="store-feature-number">01 · IN DEVELOPMENT</span>
+            <h3>Product Store TN</h3>
+            <p>Our first project: a regional product discovery concept connecting customers with local vendors across Tamil Nadu.</p>
+            <a className="store-secondary-link" href="#local-store">Explore the project <span aria-hidden="true">↓</span></a>
+          </article>
+          <article className="store-feature-card">
+            <span className="store-feature-number">02 · UPCOMING</span>
+            <h3>IdeaStore</h3>
+            <p>Our planned second project: a concept for helping community ideas find a path toward prototypes and creators.</p>
+            <Link className="store-secondary-link" href="/ideastore">View the concept <span aria-hidden="true">↗</span></Link>
+          </article>
+        </div>
+      </section>
+
+      <div aria-label="Product Store TN principles" className="store-principles" id="local-store">
         <div className="page-shell store-principles-inner">
           <span>PRODUCT STORE TN</span>
           <span><i aria-hidden="true">⌖</i> Choose your city</span>
@@ -104,7 +124,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section aria-labelledby="local-store-title" className="store-overview page-shell" id="local-store">
+      <section aria-labelledby="local-store-title" className="store-overview page-shell">
         <div className="store-section-heading">
           <div>
             <div className="store-eyebrow"><span /> PRODUCT STORE TN · THE SIMPLE GUIDE</div>
