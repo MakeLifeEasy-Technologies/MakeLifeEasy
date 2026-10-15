@@ -114,9 +114,9 @@ export default function Home() {
         <div className="store-section-heading">
           <div>
             <div className="store-eyebrow"><span /> MENTORSHIP</div>
-            <h2 id="mentor-network-title">Supported by 3 mentors.</h2>
+            <h2 id="mentor-network-title">Supported by 10+ mentors.</h2>
           </div>
-          <p>Founder-led work is supported by a network of three mentors.</p>
+          <p>Founder-led work is supported by a network of 10+ mentors.</p>
         </div>
       </section>
 
