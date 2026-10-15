@@ -36,6 +36,7 @@ export default function Home() {
         <nav aria-label="Main navigation" className="store-nav">
           <a href="#projects">Our projects</a>
           <a href="#local-store">Product Store TN</a>
+          <a href="#domainbridge">DomainBridge AI</a>
           <Link href="/ideastore">IdeaStore</Link>
           <Link href="/about">About Us</Link>
         </nav>
@@ -54,7 +55,7 @@ export default function Home() {
           <h1>We turn ideas<br />into useful<br /><em>technology products.</em></h1>
           <p>
             <strong className="store-hero-promise">An early-stage technology company building products around everyday needs.</strong>
-            Product Store TN is our first project, currently in development. IdeaStore is an upcoming second project. This website introduces our company, the ideas behind our products, and the work in progress.
+            Product Store TN is our first project, and DomainBridge AI is an early-stage second concept. IdeaStore remains a future concept. This website introduces our company, the ideas behind our products, and the work in progress.
           </p>
           <div className="store-hero-actions">
             <a className="store-primary-button" href="#projects">Meet our projects <span aria-hidden="true">↓</span></a>
@@ -69,22 +70,70 @@ export default function Home() {
         <div className="store-section-heading">
           <div>
             <div className="store-eyebrow"><span /> OUR PRODUCT PORTFOLIO</div>
-            <h2 id="projects-title">A company building one project at a time.</h2>
+            <h2 id="projects-title">Ideas grounded in real needs.</h2>
           </div>
-          <p>MakeLifeEasy is the startup. These are our projects at different stages of development.</p>
+          <p>Our portfolio connects practical ideas with real needs, each at its own stage of exploration.</p>
         </div>
-        <div className="store-feature-grid">
+        <div className="store-feature-grid portfolio-project-grid">
           <article className="store-feature-card">
-            <span className="store-feature-number">01 · IN DEVELOPMENT</span>
+            <span className="store-feature-number">01</span>
+            <span className="portfolio-stage-label">IN DEVELOPMENT</span>
             <h3>Product Store TN</h3>
             <p>Our first project: a regional product discovery concept connecting customers with local vendors across Tamil Nadu.</p>
             <a className="store-secondary-link" href="#local-store">Explore the project <span aria-hidden="true">↓</span></a>
           </article>
-          <article className="store-feature-card">
-            <span className="store-feature-number">02 · UPCOMING</span>
-            <h3>IdeaStore</h3>
-            <p>Our planned second project: a concept for helping community ideas find a path toward prototypes and creators.</p>
-            <Link className="store-secondary-link" href="/ideastore">View the concept <span aria-hidden="true">↗</span></Link>
+          <article className="store-feature-card domainbridge-card" id="domainbridge">
+            <span className="store-feature-number">02</span>
+            <span className="portfolio-stage-label">EARLY EXPLORATION</span>
+            <h3>DomainBridge AI</h3>
+            <p>
+              A founder-originated concept exploring practical AI workflows shaped around
+              domain-specific context, appropriately sourced data, and real operational needs.
+              The current demonstrator focuses on purchase-order and supplier follow-up for
+              business operations; this is not a live, universal AI platform.
+            </p>
+            <p className="domainbridge-collaboration-note">
+              We are open to scoping focused pilot collaborations with teams working through
+              similar problems.
+            </p>
+            <Link className="store-secondary-link domainbridge-preview-link" href="/domainbridge">
+              Explore the project preview <span aria-hidden="true">↗</span>
+            </Link>
+          </article>
+        </div>
+        <p className="portfolio-future-note">
+          <strong>Looking further ahead:</strong> IdeaStore remains a future concept for helping
+          community ideas find feedback, collaborators, and a path toward prototypes.{" "}
+          <Link href="/ideastore">Explore the concept <span aria-hidden="true">↗</span></Link>
+        </p>
+      </section>
+
+      <section aria-labelledby="mentor-network-title" className="store-overview mentor-network-section">
+        <div className="store-section-heading">
+          <div>
+            <div className="store-eyebrow"><span /> MENTORSHIP ACROSS DISCIPLINES</div>
+            <h2 id="mentor-network-title">Grounded in experience. Curious about what’s next.</h2>
+          </div>
+          <p>
+            Founder-led work is strengthened by mentor guidance and academic perspectives across
+            architecture, engineering, and core computer science.
+          </p>
+        </div>
+        <div className="store-feature-grid mentor-guidance-grid">
+          <article className="store-feature-card mentor-guidance-card">
+            <span className="mentor-guidance-label">SOLUTION ARCHITECTURE</span>
+            <h3>Think in systems.</h3>
+            <p>Mentor guidance informed by 25 years of IT experience.</p>
+          </article>
+          <article className="store-feature-card mentor-guidance-card">
+            <span className="mentor-guidance-label">TECHNICAL ARCHITECTURE</span>
+            <h3>Build with depth.</h3>
+            <p>Five years of experience in technical architecture and Python backend development.</p>
+          </article>
+          <article className="store-feature-card mentor-guidance-card">
+            <span className="mentor-guidance-label">M.TECH FACULTY GUIDANCE</span>
+            <h3>Learn the fundamentals.</h3>
+            <p>Academic guidance spanning software engineering, data structures and algorithms, and frontend engineering.</p>
           </article>
         </div>
       </section>

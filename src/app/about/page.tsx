@@ -221,8 +221,22 @@ export default function AboutPage() {
             </article>
             <article className="about-project-card about-project-card-secondary">
               <div className="about-project-meta">
-                <span>02 / UPCOMING CONCEPT</span>
-                <span>EARLY EXPLORATION</span>
+                <span>02 / EARLY EXPLORATION</span>
+                <span>FOUNDER-ORIGINATED</span>
+              </div>
+              <div className="about-project-monogram" aria-hidden="true">D</div>
+              <h3>DomainBridge AI</h3>
+              <p>
+                A founder-originated concept exploring practical AI workflows shaped around
+                domain-specific context, appropriately sourced data, and real operational needs.
+                This is not a live, universal AI platform.
+              </p>
+              <Link href="/#domainbridge">Explore the concept <span aria-hidden="true">↗</span></Link>
+            </article>
+            <article className="about-project-card about-project-card-future">
+              <div className="about-project-meta">
+                <span>FUTURE CONCEPT</span>
+                <span>NOT IN DEVELOPMENT</span>
               </div>
               <div className="about-project-monogram" aria-hidden="true">I</div>
               <h3>IdeaStore</h3>
@@ -234,8 +248,9 @@ export default function AboutPage() {
             </article>
           </div>
           <p className="about-project-disclaimer">
-            These are product concepts in development. Features, timing, and availability may change
-            as we learn; marketplace transactions are not connected.
+            Product Store TN is in development, DomainBridge AI is at an early concept stage, and
+            IdeaStore is a future concept. Scope, timing, and availability may change as we learn;
+            marketplace transactions are not connected.
           </p>
         </div>
       </section>

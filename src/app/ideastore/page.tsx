@@ -5,9 +5,9 @@ import StoreMotion from "../components/store-motion";
 import FounderProfile from "../components/founder-profile";
 
 export const metadata: Metadata = {
-  title: "IdeaStore — Upcoming Project at MakeLifeEasy",
+  title: "IdeaStore — Future Concept at MakeLifeEasy",
   description:
-    "Explore MakeLifeEasy's IdeaStore concept for community ideas, prototype discovery, and voluntary creator sponsorship.",
+    "Explore MakeLifeEasy's future IdeaStore concept for community ideas, prototype discovery, and voluntary creator sponsorship.",
 };
 
 const discoveryLevels = [
@@ -44,17 +44,17 @@ export default function IdeaStorePage() {
           <a href="#how-it-could-work">How it could work</a>
           <a href="#prototype-preview">Prototype preview</a>
         </nav>
-        <span className="idea-route-status"><i /> IN DEVELOPMENT</span>
+        <span className="idea-route-status"><i /> FUTURE CONCEPT</span>
       </header>
 
       <section className="idea-route-hero">
         <div className="page-shell idea-route-hero-inner">
-          <div className="store-eyebrow"><span /> MAKE LIFE EASY · UPCOMING SECOND PROJECT</div>
+          <div className="store-eyebrow"><span /> MAKE LIFE EASY · A FUTURE CONCEPT</div>
           <h1>Ideas deserve<br />a path to <em>becoming.</em></h1>
           <p>
-            IdeaStore is MakeLifeEasy’s planned second project, imagined as a future product and a place to discover
-            community ideas, see ready prototypes, and help creators connect with people
-            interested in voluntary sponsorship.
+            IdeaStore is a future concept we are exploring: a place to discover community ideas,
+            see ready prototypes, and help creators connect with people interested in voluntary
+            sponsorship.
           </p>
           <div className="idea-route-actions">
             <a className="store-primary-button" href="#how-it-could-work">Explore the concept <span aria-hidden="true">↓</span></a>
