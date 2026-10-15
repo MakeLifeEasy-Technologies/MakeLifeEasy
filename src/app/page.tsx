@@ -113,30 +113,10 @@ export default function Home() {
       <section aria-labelledby="mentor-network-title" className="store-overview mentor-network-section">
         <div className="store-section-heading">
           <div>
-            <div className="store-eyebrow"><span /> MENTORSHIP ACROSS DISCIPLINES</div>
-            <h2 id="mentor-network-title">Grounded in experience. Curious about what’s next.</h2>
+            <div className="store-eyebrow"><span /> MENTORSHIP</div>
+            <h2 id="mentor-network-title">Supported by 3 mentors.</h2>
           </div>
-          <p>
-            Founder-led work is strengthened by mentor guidance and academic perspectives across
-            architecture, engineering, and core computer science.
-          </p>
-        </div>
-        <div className="store-feature-grid mentor-guidance-grid">
-          <article className="store-feature-card mentor-guidance-card">
-            <span className="mentor-guidance-label">SOLUTION ARCHITECTURE</span>
-            <h3>Think in systems.</h3>
-            <p>Mentor guidance informed by 25 years of IT experience.</p>
-          </article>
-          <article className="store-feature-card mentor-guidance-card">
-            <span className="mentor-guidance-label">TECHNICAL ARCHITECTURE</span>
-            <h3>Build with depth.</h3>
-            <p>Five years of experience in technical architecture and Python backend development.</p>
-          </article>
-          <article className="store-feature-card mentor-guidance-card">
-            <span className="mentor-guidance-label">M.TECH FACULTY GUIDANCE</span>
-            <h3>Learn the fundamentals.</h3>
-            <p>Academic guidance spanning software engineering, data structures and algorithms, and frontend engineering.</p>
-          </article>
+          <p>Founder-led work is supported by a network of three mentors.</p>
         </div>
       </section>
 
