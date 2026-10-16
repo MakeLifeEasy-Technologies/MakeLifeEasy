@@ -83,19 +83,20 @@ export default function Home() {
               <span>OUR MISSION</span>
               <h3>Bring people, ideas, and technical intelligence together.</h3>
               <p>
-                As an Indian technology company, we aim to understand real-world needs and build
-                useful, responsible digital solutions with people and communities—starting in
-                Tamil Nadu and learning with communities across Bharat.
+                As an Indian technology company, our mission is to apply technical intelligence
+                and technology to real-world needs—building useful, responsible solutions with
+                people and communities, starting in Tamil Nadu and contributing across Bharat.
               </p>
             </article>
             <article>
               <span>OUR VISION</span>
-              <h3>Improve everyday life. Help every talent find room to contribute.</h3>
+              <h3>Support India’s progress. Make room for talent across Bharat.</h3>
               <p>
-                We envision technology that can contribute to a better quality of life and help
-                people discover, develop, and apply their abilities across IT—from software,
-                design, data, and AI to research, product, and beyond. We welcome perspectives
-                across regions, languages, backgrounds, and career stages.
+                We aspire to grow a technical team and collaborator network across India, bringing
+                together talent from different states, regions, and backgrounds to develop
+                technology that supports people and improves quality of life. We want people to
+                discover, develop, and contribute their abilities across IT—from software,
+                engineering, design, data, and AI to research, product, and beyond.
               </p>
             </article>
           </div>
