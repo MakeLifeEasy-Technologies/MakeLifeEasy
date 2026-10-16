@@ -73,6 +73,7 @@ export default function Home() {
           <div className="company-purpose-intro">
             <div className="store-eyebrow"><span /> OUR MISSION &amp; VISION</div>
             <h2 id="company-purpose-title">Technology with purpose.<br /><em>Opportunity for everyone.</em></h2>
+            <p className="company-purpose-tagline">Inspired by Bharath. Building for everyday progress.</p>
             <p>
               Rooted in Tamil Nadu and connected to the wider India, we want progress to feel
               practical, inclusive, and shaped by the people it serves.
@@ -90,7 +91,7 @@ export default function Home() {
             </article>
             <article>
               <span>OUR VISION</span>
-              <h3>Support Bharat’s progress. Make room for talent everywhere.</h3>
+              <h3>Improve everyday life. Make room for talent everywhere.</h3>
               <p>
                 We aspire to grow a technical team and collaborator network across the country,
                 bringing together talent from different states, regions, and backgrounds to develop
