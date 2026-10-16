@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 const slides = [
   {
     image: "/images/founder/founder-ceo-cto-portrait.jpeg",
-    alt: "Portrait of MakeLifeEasy founder Aravindh Raam M.",
+    alt: "Portrait of MakeLifeEasy founder Aravindh Raam Maharajan.",
     label: "OUR PURPOSE",
     title: "Building technology that makes life easier.",
     description: "We are an early-stage technology company focused on practical ideas and real-world needs.",
@@ -14,9 +14,9 @@ const slides = [
   },
   {
     image: "/images/founder/co-founder-business-head.jpeg",
-    alt: "Portrait of the MakeLifeEasy Co-Founder and Business Head.",
+    alt: "Portrait of MakeLifeEasy Co-Founder and Business Head Pavin Sankar.",
     label: "FOUNDING LEADERSHIP",
-    title: "Co-Founder & Business Head.",
+    title: "Pavin Sankar · Co-Founder & Business Head.",
     description: "A member of the founding leadership team at MakeLifeEasy Technologies India Private Limited.",
     position: "center 38%",
   },
@@ -138,7 +138,7 @@ export default function FounderCarousel() {
             <span className="founder-carousel-label">{slide.label}</span>
             <h2>{slide.title}</h2>
             <p>{slide.description}</p>
-            {activeIndex === 0 && <span className="founder-carousel-role">ARAVINDH RAAM M. <i>·</i> FOUNDER, CEO &amp; CTO</span>}
+            {activeIndex === 0 && <span className="founder-carousel-role">ARAVINDH RAAM MAHARAJAN <i>·</i> FOUNDER, CEO &amp; CTO</span>}
           </div>
         </div>
         <button

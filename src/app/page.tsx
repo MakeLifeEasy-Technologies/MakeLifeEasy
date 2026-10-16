@@ -218,7 +218,7 @@ export default function Home() {
           <div className="home-team-grid">
             <article>
               <span>FOUNDING LEADERSHIP</span>
-              <h3>Aravindh Raam M.</h3>
+              <h3>Aravindh Raam Maharajan</h3>
               <strong>Founder, CEO &amp; CTO</strong>
               <p className="home-team-experience">
                 Full-Stack Engineer · Generative AI Developer · Frontend Developer
@@ -232,7 +232,7 @@ export default function Home() {
             </article>
             <article>
               <span>FOUNDING LEADERSHIP</span>
-              <h3>Co-Founder</h3>
+              <h3>Pavin Sankar</h3>
               <strong>Business Head</strong>
               <p>
                 Helps shape MakeLifeEasy’s business direction as the founding team develops its

@@ -121,7 +121,7 @@ export default function AboutPage() {
             </div>
             <div className="about-founder-note">
               <span>FOUNDED BY</span>
-              <strong>Aravindh Raam M.</strong>
+              <strong>Aravindh Raam Maharajan</strong>
               <span>Founder, CEO &amp; CTO</span>
             </div>
           </div>
@@ -272,7 +272,7 @@ export default function AboutPage() {
           <FounderCarousel />
           <section aria-labelledby="cofounder-title" className="about-cofounder-card">
             <Image
-              alt="Portrait of the MakeLifeEasy Co-Founder and Business Head"
+              alt="Portrait of MakeLifeEasy Co-Founder and Business Head Pavin Sankar"
               className="about-cofounder-image"
               height={1350}
               src="/images/founder/co-founder-business-head.jpeg"
@@ -280,7 +280,7 @@ export default function AboutPage() {
             />
             <div>
               <span>FOUNDING LEADERSHIP</span>
-              <h3 id="cofounder-title">Co-Founder &amp; Business Head</h3>
+              <h3 id="cofounder-title">Pavin Sankar · Co-Founder &amp; Business Head</h3>
               <p>
                 Helping shape MakeLifeEasy’s business direction as the founding team develops its
                 first projects.
