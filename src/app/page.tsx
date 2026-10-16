@@ -85,15 +85,15 @@ export default function Home() {
               <p>
                 As an Indian technology company, our mission is to apply technical intelligence
                 and technology to real-world needs—building useful, responsible solutions with
-                people and communities, starting in Tamil Nadu and contributing across Bharat.
+                people and communities, starting in Tamil Nadu and contributing across India.
               </p>
             </article>
             <article>
               <span>OUR VISION</span>
-              <h3>Support India’s progress. Make room for talent across Bharat.</h3>
+              <h3>Support Bharat’s progress. Make room for talent everywhere.</h3>
               <p>
-                We aspire to grow a technical team and collaborator network across India, bringing
-                together talent from different states, regions, and backgrounds to develop
+                We aspire to grow a technical team and collaborator network across the country,
+                bringing together talent from different states, regions, and backgrounds to develop
                 technology that supports people and improves quality of life. We want people to
                 discover, develop, and contribute their abilities across IT—from software,
                 engineering, design, data, and AI to research, product, and beyond.
