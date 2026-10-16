@@ -55,7 +55,7 @@ export default function Home() {
           <p className="store-company-attribution">MakeLifeEasy Technologies India Private Limited · Technology startup</p>
           <div className="store-eyebrow"><span /> COMPANY PORTFOLIO</div>
           <h1>We turn ideas<br />into useful<br /><em>technology products.</em></h1>
-          <p className="store-hero-bharat-tagline">Inspired by Bharat. Building for everyday progress.</p>
+          <p className="store-hero-india-tagline">Together, advancing India through technology.</p>
           <p>
             <strong className="store-hero-promise">An early-stage technology company building products around everyday needs.</strong>
             Product Store TN is our first project, and DomainBridge AI is an early-stage second concept. IdeaStore remains a future concept. This website introduces our company, the ideas behind our products, and the work in progress.
@@ -145,6 +145,60 @@ export default function Home() {
           community ideas find feedback, collaborators, and a path toward prototypes.{" "}
           <Link href="/ideastore">Explore the concept <span aria-hidden="true">↗</span></Link>
         </p>
+      </section>
+
+      <section aria-labelledby="why-us-title" className="why-us-section">
+        <div className="page-shell">
+          <div className="store-section-heading why-us-heading">
+            <div>
+              <div className="store-eyebrow"><span /> WHY MAKE LIFE EASY</div>
+              <h2 id="why-us-title">Why MakeLifeEasy?</h2>
+            </div>
+            <p>
+              We bring a people-first, India-rooted approach to developing useful technology. These
+              principles guide our projects, partnerships, and the products we aspire to build.
+            </p>
+          </div>
+          <div className="why-us-grid">
+            <article>
+              <span>01 · PROBLEM FIRST</span>
+              <h3>Begin with a real-world need.</h3>
+              <p>
+                We seek to understand the challenge before choosing an approach, then explore
+                focused technology intended to make a practical difference.
+              </p>
+            </article>
+            <article>
+              <span>02 · PEOPLE IN VIEW</span>
+              <h3>Consider everyone affected.</h3>
+              <p>
+                Customers, local businesses, teams, makers, and communities all have perspectives
+                that can shape a more useful solution.
+              </p>
+            </article>
+            <article>
+              <span>03 · FIT-FOR-PURPOSE TECHNOLOGY</span>
+              <h3>Apply technical intelligence thoughtfully.</h3>
+              <p>
+                We explore technology in the context of the work, with clear limits and human
+                judgement where it matters.
+              </p>
+            </article>
+            <article>
+              <span>04 · INDIA-WIDE POSSIBILITY</span>
+              <h3>Make room for talent from everywhere.</h3>
+              <p>
+                We welcome perspectives across regions, languages, backgrounds, disciplines, and
+                career stages, and aspire to build with talent from across India.
+              </p>
+            </article>
+          </div>
+          <p className="why-us-note">
+            These are the principles behind our work, not a claim that every concept is already
+            available. See each project for its current stage and what is still being explored.
+            <Link href="/how-we-differ"> How we differ <span aria-hidden="true">↗</span></Link>
+          </p>
+        </div>
       </section>
 
       <section aria-labelledby="mentor-network-title" className="store-overview mentor-network-section">
