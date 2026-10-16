@@ -1,6 +1,7 @@
 import RegionalStorePreview from "./components/regional-store-preview";
 import MarketplacePagesPreview from "./components/marketplace-pages-preview";
 import ProfilePagesPreview from "./components/profile-pages-preview";
+import SiteNavigation from "./components/site-navigation";
 import StoreMotion from "./components/store-motion";
 import Link from "next/link";
 
@@ -24,7 +25,7 @@ const storeFeatures = [
 
 export default function Home() {
   return (
-    <main className="store-homepage">
+    <main className="store-homepage homepage-page">
       <header className="store-site-header">
         <a aria-label="MakeLifeEasy Technologies India Private Limited home" className="store-brand" href="#top">
           <span aria-hidden="true" className="store-brand-mark">m</span>
@@ -33,16 +34,18 @@ export default function Home() {
             <span aria-label="MakeLifeEasy Technologies India Private Limited" className="store-brand-company">Technologies India Private Limited</span>
           </span>
         </a>
-        <nav aria-label="Main navigation" className="store-nav">
-          <a href="#projects">Our projects</a>
-          <a href="#our-team">Our team</a>
-          <Link href="/how-we-differ">How we differ</Link>
-          <a href="#why-product-store">Product Store TN</a>
-          <a href="#domainbridge">DomainBridge AI</a>
-          <Link href="/ideastore">IdeaStore</Link>
-          <Link href="/about#careers">Work with us</Link>
-          <Link href="/about">About Us</Link>
-        </nav>
+        <SiteNavigation
+          items={[
+            { href: "#projects", label: "Our projects" },
+            { href: "#our-team", label: "Our team" },
+            { href: "/how-we-differ", label: "How we differ" },
+            { href: "#why-product-store", label: "Product Store TN" },
+            { href: "#domainbridge", label: "DomainBridge AI" },
+            { href: "/ideastore", label: "IdeaStore" },
+            { href: "/about#careers", label: "Work with us" },
+            { href: "/about", label: "About Us" },
+          ]}
+        />
         <Link className="store-header-link" href="/how-we-differ">
           How we differ
           <svg aria-hidden="true" className="store-header-link-arrow" fill="none" focusable="false" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg">
@@ -109,7 +112,7 @@ export default function Home() {
       <section aria-labelledby="projects-title" className="store-overview page-shell" id="projects">
         <div className="store-section-heading">
           <div>
-            <div className="store-eyebrow"><span /> OUR PRODUCT PORTFOLIO</div>
+            <div className="store-eyebrow"><span /> OUR PROJECT PORTFOLIO</div>
             <h2 id="projects-title">Ideas grounded in real needs.</h2>
           </div>
           <p>Our portfolio connects practical ideas with real needs, each at its own stage of exploration.</p>

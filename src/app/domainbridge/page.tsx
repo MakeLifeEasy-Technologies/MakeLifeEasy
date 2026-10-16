@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SiteNavigation from "../components/site-navigation";
 
 export const metadata: Metadata = {
   title: "DomainBridge AI — Project Preview | MakeLifeEasy",
@@ -45,16 +46,18 @@ export default function DomainBridgePage() {
             <span className="store-brand-company">Technologies India Private Limited</span>
           </span>
         </Link>
-        <nav aria-label="Main navigation" className="store-nav">
-          <Link href="/#projects">Our projects</Link>
-          <Link href="/how-we-differ">How we differ</Link>
-          <a href="#business-workflow">Business workflow</a>
-          <a href="#how-to-use">How to use</a>
-          <a href="#architecture">Technical design</a>
-          <a href="#plans">Demo &amp; plans</a>
-          <Link href="/about#careers">Work with us</Link>
-          <Link href="/about">About Us</Link>
-        </nav>
+        <SiteNavigation
+          items={[
+            { href: "/#projects", label: "Our projects" },
+            { href: "/how-we-differ", label: "How we differ" },
+            { href: "#business-workflow", label: "Business workflow" },
+            { href: "#how-to-use", label: "How to use" },
+            { href: "#architecture", label: "Technical design" },
+            { href: "#plans", label: "Demo & plans" },
+            { href: "/about#careers", label: "Work with us" },
+            { href: "/about", label: "About Us" },
+          ]}
+        />
         <span className="idea-route-status"><i /> EARLY CONCEPT</span>
       </header>
 

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SiteNavigation from "../components/site-navigation";
 
 export const metadata: Metadata = {
   title: "How We Differ — MakeLifeEasy Technologies",
@@ -102,12 +103,14 @@ export default function HowWeDifferPage() {
             <span className="store-brand-company">Technologies India Private Limited</span>
           </span>
         </Link>
-        <nav aria-label="Main navigation" className="store-nav">
-          <Link href="/">Home</Link>
-          <Link href="/#projects">Our projects</Link>
-          <Link aria-current="page" href="/how-we-differ">How we differ</Link>
-          <Link href="/about">About Us</Link>
-        </nav>
+        <SiteNavigation
+          items={[
+            { href: "/", label: "Home" },
+            { href: "/#projects", label: "Our projects" },
+            { href: "/how-we-differ", label: "How we differ", current: true },
+            { href: "/about", label: "About Us" },
+          ]}
+        />
         <Link className="store-header-link" href="/about#careers">
           Work with us <span aria-hidden="true">↗</span>
         </Link>

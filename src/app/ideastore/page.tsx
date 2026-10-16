@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SiteNavigation from "../components/site-navigation";
 import InitialProducts from "../components/initial-products";
 import StoreMotion from "../components/store-motion";
 import FounderProfile from "../components/founder-profile";
@@ -37,14 +38,16 @@ export default function IdeaStorePage() {
           <span aria-hidden="true" className="store-brand-mark">m</span>
           <span>make<span>life</span>easy</span>
         </Link>
-        <nav aria-label="Main navigation" className="store-nav">
-          <Link href="/">Product Store TN</Link>
-          <Link href="/how-we-differ">How we differ</Link>
-          <Link href="/#inventstore">InventStore</Link>
-          <Link href="/about">About Us</Link>
-          <a href="#how-it-could-work">How it could work</a>
-          <a href="#prototype-preview">Prototype preview</a>
-        </nav>
+        <SiteNavigation
+          items={[
+            { href: "/", label: "Product Store TN" },
+            { href: "/how-we-differ", label: "How we differ" },
+            { href: "/#inventstore", label: "InventStore" },
+            { href: "/about", label: "About Us" },
+            { href: "#how-it-could-work", label: "How it could work" },
+            { href: "#prototype-preview", label: "Prototype preview" },
+          ]}
+        />
         <span className="idea-route-status"><i /> FUTURE CONCEPT</span>
       </header>
 

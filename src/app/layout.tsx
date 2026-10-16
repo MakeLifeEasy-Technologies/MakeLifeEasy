@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { AuthDemoProvider } from "./components/auth-demo-provider";
 import BackToTop from "./components/back-to-top";
+import SiteScrollProgress from "./components/site-scroll-progress";
 import "./globals.css";
 import "./storefront.css";
 
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <SiteScrollProgress />
         <AuthDemoProvider>
           {children}
           <BackToTop />

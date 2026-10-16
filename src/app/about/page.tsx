@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import FounderCarousel from "../components/founder-carousel";
+import SiteNavigation from "../components/site-navigation";
 import StoreMotion from "../components/store-motion";
 
 export const metadata: Metadata = {
@@ -84,14 +85,16 @@ export default function AboutPage() {
             </span>
           </span>
         </Link>
-        <nav aria-label="Main navigation" className="store-nav">
-          <Link href="/">Product Store TN</Link>
-          <Link href="/how-we-differ">How we differ</Link>
-          <Link href="/#inventstore">InventStore</Link>
-          <Link href="/ideastore">IdeaStore</Link>
-          <Link href="#careers">Work with us</Link>
-          <Link aria-current="page" href="/about">About Us</Link>
-        </nav>
+        <SiteNavigation
+          items={[
+            { href: "/", label: "Product Store TN" },
+            { href: "/how-we-differ", label: "How we differ" },
+            { href: "/#inventstore", label: "InventStore" },
+            { href: "/ideastore", label: "IdeaStore" },
+            { href: "#careers", label: "Work with us" },
+            { href: "/about", label: "About Us", current: true },
+          ]}
+        />
         <Link className="store-header-link" href="/#local-store">
           Explore Product Store TN
           <svg aria-hidden="true" className="store-header-link-arrow" fill="none" focusable="false" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg">
