@@ -219,14 +219,15 @@ export default function Home() {
             <article>
               <span>FOUNDING LEADERSHIP</span>
               <h3>Aravindh Raam M.</h3>
-              <strong>Founder, CEO &amp; CTO · Vibe Coder</strong>
+              <strong>Founder, CEO &amp; CTO</strong>
               <p className="home-team-experience">
                 Full-Stack Engineer · Generative AI Developer · Frontend Developer
               </p>
               <p>
-                Brings hands-on experience across multiple projects in full-stack engineering,
-                generative AI development, and frontend development, alongside rapid,
-                AI-assisted prototyping.
+                With a computer science background, he brings hands-on experience across multiple
+                projects in full-stack engineering, generative AI development, and frontend
+                development. A technology enthusiast with a deep passion for coding, he loves
+                turning ideas into useful digital experiences.
               </p>
             </article>
             <article>
