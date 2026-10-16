@@ -16,6 +16,7 @@ The About Us and homepage team copy has been shortened to reduce repeated readin
   direct studio portraits and concise role summaries take their place.
 - The Product Store TN delivery estimate is expressed as a calendar date (16 December 2026)
   rather than a relative “two months” duration, so the public timeline is unambiguous.
+- The 16 December 2026 estimate applies to the MVP prototype, not a full product launch.
 
 No project scope, role, mentor attribution, delivery target, or prototype limitation was
 removed from the project information. Longer personal anecdotes and repeated explanations

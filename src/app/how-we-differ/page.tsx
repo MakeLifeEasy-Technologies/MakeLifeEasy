@@ -243,7 +243,7 @@ export default function HowWeDifferPage() {
             <article>
               <span>{productStoreProject.status.toUpperCase()} · EST. {productStoreProject.targetDate.toUpperCase()}</span>
               <h3>{productStoreProject.name}</h3>
-              <p>A regional product-discovery project led by its founder, CEO and CTO, with project mentoring. Estimated target: {productStoreProject.targetDate}. Live listings, ordering, and seller delivery settings are not connected.</p>
+              <p>A regional product-discovery project led by its founder, CEO and CTO, with project mentoring. Estimated MVP prototype delivery: {productStoreProject.targetDate}; this is not a full product launch date. Live listings, ordering, and seller delivery settings are not connected.</p>
             </article>
             <article>
               <span>{domainBridgeProject.status.toUpperCase()} · DELIVERY TARGET NOT SET</span>

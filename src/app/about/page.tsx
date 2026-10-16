@@ -262,7 +262,7 @@ export default function AboutPage() {
             </article>
           </div>
           <p className="about-project-disclaimer">
-            {productStoreProject.name} is in product development; its estimated target is {productStoreProject.targetDate}. {domainBridgeProject.name} is in prototype development with no delivery target set. IdeaStore remains a future concept, and marketplace transactions are not connected.
+            {productStoreProject.name} is in product development; its estimated MVP prototype delivery target is {productStoreProject.targetDate}, not a full product launch date. {domainBridgeProject.name} is in prototype development with no delivery target set. IdeaStore remains a future concept, and marketplace transactions are not connected.
           </p>
         </div>
       </section>

@@ -7,7 +7,7 @@ export const productStoreProject = {
   leadName: "Aravindh Raam Maharajan",
   leadRole: "Founder, CEO & CTO",
   leadFocus: "Project lead · Full-stack product engineering",
-  delivery: `Estimated target delivery: ${productStoreTargetDate}`,
+  delivery: `Estimated MVP prototype delivery: ${productStoreTargetDate}`,
   targetDate: productStoreTargetDate,
   mentorName: "Subash R.",
   mentorProfile:
