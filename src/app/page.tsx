@@ -62,6 +62,7 @@ export default function Home() {
           </p>
           <div className="store-hero-actions">
             <a className="store-primary-button" href="#projects">Meet our projects <span aria-hidden="true">↓</span></a>
+            <a className="store-secondary-link" href="#why-us-title">Why MakeLifeEasy? <span aria-hidden="true">↓</span></a>
             <Link className="store-secondary-link" href="/about">About the company <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="store-hero-note"><span aria-hidden="true">✳</span> Company portfolio · Products in development</div>
