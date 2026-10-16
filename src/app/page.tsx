@@ -68,6 +68,40 @@ export default function Home() {
         <RegionalStorePreview />
       </section>
 
+      <section aria-labelledby="company-purpose-title" className="company-purpose-section">
+        <div className="page-shell company-purpose-layout">
+          <div className="company-purpose-intro">
+            <div className="store-eyebrow"><span /> OUR MISSION &amp; VISION</div>
+            <h2 id="company-purpose-title">Technology with purpose.<br /><em>Opportunity for everyone.</em></h2>
+            <p>
+              Rooted in Tamil Nadu and connected to the wider India, we want progress to feel
+              practical, inclusive, and shaped by the people it serves.
+            </p>
+          </div>
+          <div className="company-purpose-cards">
+            <article>
+              <span>OUR MISSION</span>
+              <h3>Bring people, ideas, and technical intelligence together.</h3>
+              <p>
+                As an Indian technology company, we aim to understand real-world needs and build
+                useful, responsible digital solutions with people and communities—starting in
+                Tamil Nadu and learning with communities across Bharat.
+              </p>
+            </article>
+            <article>
+              <span>OUR VISION</span>
+              <h3>Improve everyday life. Help every talent find room to contribute.</h3>
+              <p>
+                We envision technology that can contribute to a better quality of life and help
+                people discover, develop, and apply their abilities across IT—from software,
+                design, data, and AI to research, product, and beyond. We welcome perspectives
+                across regions, languages, backgrounds, and career stages.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section aria-labelledby="projects-title" className="store-overview page-shell" id="projects">
         <div className="store-section-heading">
           <div>
