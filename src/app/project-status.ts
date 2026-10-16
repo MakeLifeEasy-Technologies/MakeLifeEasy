@@ -1,3 +1,5 @@
+const productStoreTargetDate = "16 December 2026";
+
 export const productStoreProject = {
   name: "Product Store TN",
   status: "In development",
@@ -5,7 +7,8 @@ export const productStoreProject = {
   leadName: "Aravindh Raam Maharajan",
   leadRole: "Founder, CEO & CTO",
   leadFocus: "Project lead · Full-stack product engineering",
-  delivery: "Target delivery: 2 months",
+  delivery: `Estimated target delivery: ${productStoreTargetDate}`,
+  targetDate: productStoreTargetDate,
   mentorName: "Subash R.",
   mentorProfile:
     "https://scholar.google.com/citations?user=LxUecAEAAAAJ&hl=en",

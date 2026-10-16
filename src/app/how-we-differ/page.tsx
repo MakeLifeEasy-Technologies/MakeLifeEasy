@@ -241,9 +241,9 @@ export default function HowWeDifferPage() {
           </div>
           <div className="difference-stage-grid">
             <article>
-              <span>{productStoreProject.status.toUpperCase()} · 2-MONTH TARGET</span>
+              <span>{productStoreProject.status.toUpperCase()} · EST. {productStoreProject.targetDate.toUpperCase()}</span>
               <h3>{productStoreProject.name}</h3>
-              <p>A regional product-discovery project led by its founder, CEO and CTO, with project mentoring. Live listings, ordering, and seller delivery settings are not connected.</p>
+              <p>A regional product-discovery project led by its founder, CEO and CTO, with project mentoring. Estimated target: {productStoreProject.targetDate}. Live listings, ordering, and seller delivery settings are not connected.</p>
             </article>
             <article>
               <span>{domainBridgeProject.status.toUpperCase()} · DELIVERY TARGET NOT SET</span>

@@ -14,6 +14,8 @@ The About Us and homepage team copy has been shortened to reduce repeated readin
   unsupported claims about constant availability or guaranteed outcomes.
 - The founder carousel’s extended personal anecdotes are no longer used on the About page;
   direct studio portraits and concise role summaries take their place.
+- The Product Store TN delivery estimate is expressed as a calendar date (16 December 2026)
+  rather than a relative “two months” duration, so the public timeline is unambiguous.
 
 No project scope, role, mentor attribution, delivery target, or prototype limitation was
 removed from the project information. Longer personal anecdotes and repeated explanations

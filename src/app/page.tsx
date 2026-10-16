@@ -66,7 +66,7 @@ export default function Home() {
           <div aria-label="Current project teams and delivery outlook" className="store-hero-build-preview">
             <div>
               <strong>01 · {productStoreProject.name}</strong>
-              <span>{productStoreProject.leadName} · Founder, CEO &amp; CTO · 2-month target</span>
+              <span>{productStoreProject.leadName} · Founder, CEO &amp; CTO · {productStoreProject.delivery}</span>
             </div>
             <div>
               <strong>02 · {domainBridgeProject.name}</strong>
