@@ -13,7 +13,7 @@ const storeFeatures = [
   {
     number: "02",
     title: "Find shops and products",
-    text: "See local vendors, learn about their shops, and browse their products. Explore is designed to help you look beyond your city across Tamil Nadu.",
+    text: "See local vendors, learn about their shops, and browse their products. Explore beyond your city, with delivery availability shown according to each seller’s coverage.",
   },
   {
     number: "03",
@@ -35,18 +35,19 @@ export default function Home() {
         </a>
         <nav aria-label="Main navigation" className="store-nav">
           <a href="#projects">Our projects</a>
-          <a href="#local-store">Product Store TN</a>
+          <Link href="/how-we-differ">How we differ</Link>
+          <a href="#why-product-store">Product Store TN</a>
           <a href="#domainbridge">DomainBridge AI</a>
           <Link href="/ideastore">IdeaStore</Link>
           <Link href="/about#careers">Work with us</Link>
           <Link href="/about">About Us</Link>
         </nav>
-        <a className="store-header-link" href="#projects">
-          Explore our projects
+        <Link className="store-header-link" href="/how-we-differ">
+          How we differ
           <svg aria-hidden="true" className="store-header-link-arrow" fill="none" focusable="false" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg">
             <path d="M4.5 11.5 11.5 4.5M5 4.5h6.5V11" />
           </svg>
-        </a>
+        </Link>
       </header>
 
       <section className="store-hero page-shell" id="top">
@@ -81,7 +82,7 @@ export default function Home() {
             <span className="portfolio-stage-label">IN DEVELOPMENT</span>
             <h3>Product Store TN</h3>
             <p>Our first project: a regional product discovery concept connecting customers with local vendors across Tamil Nadu.</p>
-            <a className="store-secondary-link" href="#local-store">Explore the project <span aria-hidden="true">↓</span></a>
+            <a className="store-secondary-link" href="#why-product-store">Why it’s different <span aria-hidden="true">↓</span></a>
           </article>
           <article className="store-feature-card domainbridge-card" id="domainbridge">
             <span className="store-feature-number">02</span>
@@ -120,7 +121,7 @@ export default function Home() {
         </div>
       </section>
 
-      <div aria-label="Product Store TN principles" className="store-principles" id="local-store">
+      <div aria-label="Product Store TN principles" className="store-principles">
         <div className="page-shell store-principles-inner">
           <span>PRODUCT STORE TN</span>
           <span><i aria-hidden="true">⌖</i> Choose your city</span>
@@ -152,6 +153,67 @@ export default function Home() {
             </p>
           </div>
           <span className="regional-growth-status">STARTING IN TAMIL NADU</span>
+        </div>
+      </section>
+
+      <section aria-labelledby="product-store-difference-title" className="product-store-difference-section" id="local-store">
+        <div className="page-shell" id="why-product-store">
+          <div className="store-section-heading product-store-difference-heading">
+            <div>
+              <div className="store-eyebrow"><span /> WHY PRODUCT STORE TN</div>
+              <h2 id="product-store-difference-title">A local-first way to discover.<br /><em>More choice in how sellers deliver.</em></h2>
+            </div>
+            <p>
+              We are not trying to build another endless national catalogue or promise one-size-fits-all
+              shipping. Product Store TN is being designed around local shops, small makers, and the
+              communities around them.
+            </p>
+          </div>
+
+          <div className="product-store-difference-grid">
+            <article>
+              <span>01 · FOR SHOPPERS</span>
+              <h3>Find the people behind the products.</h3>
+              <p>
+                Discover local vendors through their own shop profiles, follow what they make, and
+                share the needs and ideas that matter to your community—not just browse a product tile.
+              </p>
+            </article>
+            <article>
+              <span>02 · FOR SMALL SELLERS</span>
+              <h3>Start with delivery you can manage.</h3>
+              <p>
+                Our planned Free seller pack lets a seller choose a nearby delivery radius, up to a
+                maximum distance we will define before launch. Products would be shown as locally
+                deliverable only to shoppers whose delivery location falls within that radius—helping
+                small sellers avoid taking on long-distance shipping they cannot support.
+              </p>
+            </article>
+            <article>
+              <span>03 · WHEN A SELLER IS READY</span>
+              <h3>Grow delivery reach on your terms.</h3>
+              <p>
+                A planned paid seller option is intended to let vendors offer delivery beyond their
+                local radius, including across Tamil Nadu or farther wherever they can fulfil orders.
+                Sellers decide where they can serve; broader reach is not a promise of sales.
+              </p>
+            </article>
+          </div>
+
+          <div className="product-store-difference-answer">
+            <span>THE SHORT ANSWER</span>
+            <p>
+              Broad e-commerce platforms are built for large-scale catalogue shopping. Product Store TN
+              is being shaped as a complementary, community-led storefront: local discovery first,
+              seller-owned identity, delivery reach that can fit a small business, and a place for
+              customers’ needs to inform what comes next.
+            </p>
+          </div>
+          <p className="product-store-difference-note">
+            Seller packs, delivery-radius controls, distance cap, and paid delivery reach are planned
+            concepts—not live features. The distance limit and operating terms still need to be
+            validated; marketplace orders and payments are not connected.
+          </p>
         </div>
       </section>
 
@@ -324,6 +386,7 @@ export default function Home() {
             <a href="#community">Community</a>
             <a href="#inventstore">InventStore</a>
             <Link href="/ideastore">IdeaStore</Link>
+            <Link href="/how-we-differ">How we differ</Link>
             <Link href="/about">About Us</Link>
           </nav>
         </div>

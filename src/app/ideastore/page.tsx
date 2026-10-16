@@ -39,6 +39,7 @@ export default function IdeaStorePage() {
         </Link>
         <nav aria-label="Main navigation" className="store-nav">
           <Link href="/">Product Store TN</Link>
+          <Link href="/how-we-differ">How we differ</Link>
           <Link href="/#inventstore">InventStore</Link>
           <Link href="/about">About Us</Link>
           <a href="#how-it-could-work">How it could work</a>
@@ -156,6 +157,7 @@ export default function IdeaStorePage() {
           <p>Thoughtful products. Closer communities.</p>
           <nav aria-label="Footer navigation">
             <Link href="/">Product Store TN</Link>
+            <Link href="/how-we-differ">How we differ</Link>
             <Link href="/#inventstore">InventStore</Link>
             <Link href="/about">About Us</Link>
             <a href="#prototype-preview">Prototype preview</a>

@@ -86,6 +86,7 @@ export default function AboutPage() {
         </Link>
         <nav aria-label="Main navigation" className="store-nav">
           <Link href="/">Product Store TN</Link>
+          <Link href="/how-we-differ">How we differ</Link>
           <Link href="/#inventstore">InventStore</Link>
           <Link href="/ideastore">IdeaStore</Link>
           <Link href="#careers">Work with us</Link>
@@ -341,6 +342,7 @@ export default function AboutPage() {
           <p>Thoughtful products. Closer communities.</p>
           <nav aria-label="Footer navigation">
             <Link href="/">Product Store TN</Link>
+            <Link href="/how-we-differ">How we differ</Link>
             <Link href="/#inventstore">InventStore</Link>
             <Link href="/ideastore">IdeaStore</Link>
             <Link href="/about">About Us</Link>

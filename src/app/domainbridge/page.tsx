@@ -47,6 +47,7 @@ export default function DomainBridgePage() {
         </Link>
         <nav aria-label="Main navigation" className="store-nav">
           <Link href="/#projects">Our projects</Link>
+          <Link href="/how-we-differ">How we differ</Link>
           <a href="#business-workflow">Business workflow</a>
           <a href="#how-to-use">How to use</a>
           <a href="#architecture">Technical design</a>
@@ -400,6 +401,7 @@ export default function DomainBridgePage() {
           <p>Thoughtful products. Closer communities.</p>
           <nav aria-label="Footer navigation">
             <Link href="/">Company home</Link>
+            <Link href="/how-we-differ">How we differ</Link>
             <a href="#business-workflow">Business workflow</a>
             <a href="#plans">Demo &amp; plans</a>
             <Link href="/about">About Us</Link>
