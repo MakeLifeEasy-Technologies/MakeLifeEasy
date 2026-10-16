@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import SiteNavigation from "../components/site-navigation";
 
@@ -175,6 +176,36 @@ export default function DomainBridgePage() {
             the data you submit under that provider’s terms; no security review, production
             deployment, or data-retention controls are represented here.
           </p>
+        </div>
+      </section>
+
+      <section
+        aria-labelledby="domainbridge-contributor-name"
+        className="domainbridge-contribution-section"
+      >
+        <div className="page-shell">
+          <div className="domainbridge-contribution-card">
+            <div className="domainbridge-contributor-portrait">
+              <Image
+                alt="Arun Pandian J, Solution Architect for the Bridge AI project"
+                height={531}
+                sizes="(max-width: 760px) calc(100vw - 72px), 360px"
+                src="/images/naveenpandian_solutionarchitect.jpeg"
+                width={413}
+              />
+            </div>
+            <div className="domainbridge-contributor-copy">
+              <div className="store-eyebrow"><span /> BRIDGE AI · PROJECT TEAM</div>
+              <h2 id="domainbridge-contributor-name">Arun Pandian J</h2>
+              <p className="domainbridge-contributor-role">Solution Architect — Bridge AI</p>
+              <p>
+                Contributes to Bridge AI’s solution architecture, helping shape its technical
+                structure, component interactions, and implementation approach. His focus is
+                translating the project’s goals into a coherent, practical, and maintainable
+                technical solution.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
