@@ -219,10 +219,11 @@ export default function Home() {
             <article>
               <span>FOUNDING LEADERSHIP</span>
               <h3>Aravindh Raam M.</h3>
-              <strong>Founder, CEO &amp; CTO</strong>
+              <strong>Founder, CEO &amp; CTO · Vibe Coder</strong>
               <p>
-                Leads the company’s direction and technology, bringing ideas from real-world
-                needs toward thoughtful product concepts and prototypes.
+                A highly creative, hands-on vibe coder leading the company’s direction and
+                technology—using AI-assisted development and rapid prototyping to shape ideas
+                into useful product experiences.
               </p>
             </article>
             <article>
