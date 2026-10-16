@@ -472,6 +472,9 @@ export default function Home() {
             <span>make<span>life</span>easy</span>
           </a>
           <p>Thoughtful products. Closer communities.</p>
+          <p className="store-footer-public-email">
+            Public email: <a href="mailto:info@makelifeeasy.co.in">info@makelifeeasy.co.in</a>
+          </p>
           <nav aria-label="Footer navigation">
             <a href="#local-store">Product Store TN</a>
             <a href="#community">Community</a>
