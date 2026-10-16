@@ -1,0 +1,20 @@
+CONTENT CONDENSED FOR CLARITY
+
+The About Us and homepage team copy has been shortened to reduce repeated reading.
+
+- The long founder-story carousel and separate co-founder biography are replaced by two
+  concise, consistent founding-team profiles with professional portraits and roles.
+- The four stakeholder descriptions and four working-principle explanations are shortened
+  to brief statements; their people-first, inclusive, responsible intent is retained.
+- Repeated company, project, and team explanations across the homepage and About page are
+  consolidated. Project ownership and current project details remain in their project cards.
+- Career invitation and closing copy are shortened while retaining the invitation to
+  collaborators and the fair-opportunity message.
+- Individual personality traits are expressed as a shared set of values rather than
+  unsupported claims about constant availability or guaranteed outcomes.
+- The founder carousel’s extended personal anecdotes are no longer used on the About page;
+  direct studio portraits and concise role summaries take their place.
+
+No project scope, role, mentor attribution, delivery target, or prototype limitation was
+removed from the project information. Longer personal anecdotes and repeated explanations
+were intentionally omitted from the website presentation.

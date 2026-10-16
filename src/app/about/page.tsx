@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
-import FounderCarousel from "../components/founder-carousel";
+import TeamProfiles from "../components/team-profiles";
 import SiteNavigation from "../components/site-navigation";
 import StoreMotion from "../components/store-motion";
 import { domainBridgeProject, productStoreProject } from "../project-status";
@@ -16,53 +15,49 @@ const stakeholders = [
   {
     number: "01",
     label: "FOR PEOPLE",
-    title: "Make everyday choices easier.",
-    description:
-      "We want useful products to be easier to discover, understand, and access—without adding more noise to everyday life.",
+    title: "Simpler everyday choices.",
+    description: "Useful technology, shaped around everyday realities.",
   },
   {
     number: "02",
     label: "FOR LOCAL BUSINESSES",
-    title: "Give good work room to be seen.",
-    description:
-      "We are exploring better ways for local vendors to present their shops and products, keep their own identity, and reach beyond their immediate neighbourhood.",
+    title: "Room to be discovered.",
+    description: "Tools that respect each local seller’s identity and reach.",
   },
   {
     number: "03",
     label: "FOR MAKERS",
-    title: "Help promising ideas take a next step.",
-    description:
-      "Our future concepts are intended to make it easier to share an idea, find useful feedback, and explore a path toward a practical prototype.",
+    title: "Space to take ideas forward.",
+    description: "Ideas grow through feedback, collaboration, and practical steps.",
   },
   {
     number: "04",
     label: "FOR COMMUNITIES",
-    title: "Build with the place in mind.",
-    description:
-      "The best solutions grow from local context. We aim to learn from the people closest to a problem and create products that can improve with them.",
+    title: "Progress rooted in place.",
+    description: "Listen locally. Build with the people closest to each need.",
   },
 ];
 
 const principles = [
   {
     number: "01",
-    title: "Listen closely",
-    description: "Understand the people and the problem before choosing a solution.",
+    title: "Bold in purpose",
+    description: "Choose meaningful problems.",
   },
   {
     number: "02",
-    title: "Focus the idea",
-    description: "Make the first step useful, clear, and small enough to learn from.",
+    title: "Calm in judgement",
+    description: "Think clearly. Build deliberately.",
   },
   {
     number: "03",
-    title: "Build thoughtfully",
-    description: "Use technology where it makes an experience genuinely better.",
+    title: "Kind in action",
+    description: "Treat people with care and respect.",
   },
   {
     number: "04",
-    title: "Keep improving",
-    description: "Use what we learn to make the next version more helpful.",
+    title: "Committed to community",
+    description: "Act responsibly. Keep learning.",
   },
 ];
 
@@ -110,10 +105,8 @@ export default function AboutPage() {
             <div className="store-eyebrow"><span /> A TECHNOLOGY COMPANY BUILT AROUND PEOPLE</div>
             <h1 id="about-hero-title">Good technology starts with real life.</h1>
             <p>
-              MakeLifeEasy Technologies India Private Limited is an early-stage technology company
-              creating thoughtful digital products for everyday needs. We look for real points of
-              friction, listen to the people closest to them, and build practical solutions—one
-              focused idea at a time.
+              We are a people-first technology team, building practical answers to real-world needs
+              with confidence, care, and responsibility.
             </p>
             <div className="about-hero-actions">
               <Link className="about-primary-link" href="#projects">
@@ -155,11 +148,10 @@ export default function AboutPage() {
           <div className="about-section-heading">
             <div>
               <div className="store-eyebrow"><span /> WHO WE BUILD WITH IN MIND</div>
-              <h2 id="stakeholder-title">Different lives. Shared opportunity.</h2>
+              <h2 id="stakeholder-title">Different needs. Shared progress.</h2>
             </div>
             <p>
-              Technology matters most when it helps people move forward. We keep the needs of the
-              whole ecosystem in view—not just the product.
+              People, local businesses, makers, and communities all belong in the conversation.
             </p>
           </div>
           <div className="about-stakeholder-grid">
@@ -181,10 +173,10 @@ export default function AboutPage() {
         <div className="page-shell">
           <div className="about-approach-heading">
             <div className="store-eyebrow"><span /> HOW WE THINK AND WORK</div>
-            <h2 id="approach-title">Start with the problem. <em>Stay close to the people.</em></h2>
+            <h2 id="approach-title">Bold ideas. <em>Calm, thoughtful action.</em></h2>
             <p>
-              We believe lasting progress comes from curiosity, collaboration, and honest learning.
-              We are building step by step, with care for the people each product is meant to serve.
+              Our ambition is matched by kindness, steady effort, and responsibility to the people
+              our work touches.
             </p>
           </div>
           <ol className="about-principles">
@@ -280,31 +272,21 @@ export default function AboutPage() {
           <div className="about-section-heading about-people-heading">
             <div>
               <div className="store-eyebrow"><span /> THE PEOPLE BEHIND THE PURPOSE</div>
-              <h2 id="about-people-title">Built with curiosity. Made stronger together.</h2>
+              <h2 id="about-people-title">One team. One family. A comfortable space for all.</h2>
             </div>
             <p>
-              A small founding team, a broad set of perspectives, and a shared belief in solving
-              useful problems with care.
+              Founders, mentors, teachers, supporters, collaborators—and everyone our work is here
+              to serve, learning and building side by side.
             </p>
           </div>
-          <FounderCarousel />
-          <section aria-labelledby="cofounder-title" className="about-cofounder-card">
-            <Image
-              alt="Portrait of MakeLifeEasy Co-Founder and Business Head Pavin Sankar"
-              className="about-cofounder-image"
-              height={1350}
-              src="/images/founder/co-founder-business-head.jpeg"
-              width={1050}
-            />
-            <div>
-              <span>FOUNDING LEADERSHIP</span>
-              <h3 id="cofounder-title">Pavin Sankar · Co-Founder &amp; Business Head</h3>
-              <p>
-                Helping shape MakeLifeEasy’s business direction as the founding team develops its
-                first projects.
-              </p>
-            </div>
-          </section>
+          <TeamProfiles />
+          <p className="team-values-ribbon">
+            <span>Bold in ambition</span>
+            <span>Calm in judgement</span>
+            <span>Kind in action</span>
+            <span>Steady in effort</span>
+            <span>Rooted in community</span>
+          </p>
         </div>
       </section>
 
@@ -316,16 +298,9 @@ export default function AboutPage() {
           </div>
           <div className="about-careers-copy">
             <p>
-              We welcome freelance collaborators across the roles our products need—from product,
-              design, engineering, AI and data to research, quality, operations, communications,
-              business development, and other disciplines as needs arise. Opportunities may suit
-              junior and senior contributors alike.
-            </p>
-            <p>
-              We aim to assess people fairly on role-related skills, experience, and collaboration,
-              without bias based on age, gender, disability, caste, religion, or other non-role-related
-              characteristics. A freelance engagement may grow into employment when there is a
-              suitable role, business need, and mutual fit; a transition is not guaranteed.
+              We welcome contributors across product, design, engineering, AI, research, and more,
+              from every background and career stage. We assess role-related skills fairly;
+              engagements depend on project needs and mutual fit.
             </p>
             <a className="store-secondary-link" href="mailto:info@makelifeeasy.co.in?subject=Freelance%20or%20career%20opportunity">
               Share your profile or portfolio <span aria-hidden="true">↗</span>
@@ -337,12 +312,10 @@ export default function AboutPage() {
       <section aria-labelledby="about-cta-title" className="about-cta-section">
         <div className="page-shell about-cta-content">
           <div>
-            <span>THOUGHTFUL PROGRESS, BUILT TOGETHER</span>
-            <h2 id="about-cta-title">The next step is better when we take it together.</h2>
+            <span>ONE TEAM · SHARED PURPOSE</span>
+            <h2 id="about-cta-title">There is room to build something meaningful together.</h2>
             <p>
-              As an early-stage team, we are building carefully and focusing on one meaningful step
-              at a time. If our direction resonates, we would welcome a conversation about shared
-              ideas, perspectives, or opportunities to collaborate.
+              If this way of working feels like yours, let’s start a conversation.
             </p>
           </div>
           <a className="about-cta-link" href="mailto:info@makelifeeasy.co.in">

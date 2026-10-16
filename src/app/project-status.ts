@@ -20,5 +20,5 @@ export const domainBridgeProject = {
   architectSummary:
     "Contributes to the solution architecture, technical structure, and implementation approach.",
   delivery: "Delivery target: Not set",
-  portrait: "/images/naveenpandian_solutionarchitect.jpeg",
+  portrait: "/images/arun-pandian-solution-architect.jpeg",
 } as const;

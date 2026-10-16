@@ -3,6 +3,7 @@ import MarketplacePagesPreview from "./components/marketplace-pages-preview";
 import ProfilePagesPreview from "./components/profile-pages-preview";
 import SiteNavigation from "./components/site-navigation";
 import StoreMotion from "./components/store-motion";
+import TeamProfiles from "./components/team-profiles";
 import Image from "next/image";
 import Link from "next/link";
 import { domainBridgeProject, productStoreProject } from "./project-status";
@@ -296,43 +297,18 @@ export default function Home() {
           <div className="home-team-heading">
             <div>
               <div className="store-eyebrow"><span /> THE PEOPLE BUILDING MAKELIFEEASY</div>
-              <h2 id="our-team-title">A founding team, building with purpose.</h2>
-            </div>
-            <p>
-              We are an early-stage company shaped by entrepreneurial, technical, and business
-              leadership—with a wider circle of mentors and collaborators supporting the journey.
-            </p>
-          </div>
-          <div className="home-team-grid">
-            <article>
-              <span>FOUNDING LEADERSHIP</span>
-              <h3>Aravindh Raam Maharajan</h3>
-              <strong>Founder, CEO &amp; CTO</strong>
-              <p className="home-team-experience">
-                Full-Stack Engineer · Generative AI Developer · Frontend Developer
-              </p>
+                <h2 id="our-team-title">One team. Built around real needs.</h2>
+              </div>
               <p>
-                With a computer science background, he brings hands-on experience across multiple
-                projects in full-stack engineering, generative AI development, and frontend
-                development. A technology enthusiast with a deep passion for coding, he loves
-                turning ideas into useful digital experiences.
+                Different strengths. Shared purpose. A comfortable space for all.
               </p>
-            </article>
-            <article>
-              <span>FOUNDING LEADERSHIP</span>
-              <h3>Pavin Sankar</h3>
-              <strong>Business Head</strong>
-              <p>
-                Helps shape MakeLifeEasy’s business direction as the founding team develops its
-                early projects.
-              </p>
-            </article>
           </div>
+          <TeamProfiles />
           <div className="home-team-support">
-            <p><strong>Supported by 10+ mentors.</strong> Their guidance is distinct from the company’s employee and founding-team roles.</p>
-            <Link className="store-secondary-link" href="/about#about-people-title">
-              More about our people <span aria-hidden="true">↗</span>
-            </Link>
+              <p><strong>Bold in ambition.</strong> Calm in judgement. Kind in action. Steady in effort. Rooted in community.</p>
+              <Link className="store-secondary-link" href="/about#about-people-title">
+                Meet the team <span aria-hidden="true">↗</span>
+              </Link>
           </div>
         </div>
       </section>
