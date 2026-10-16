@@ -4,6 +4,7 @@ import Link from "next/link";
 import FounderCarousel from "../components/founder-carousel";
 import SiteNavigation from "../components/site-navigation";
 import StoreMotion from "../components/store-motion";
+import { domainBridgeProject, productStoreProject } from "../project-status";
 
 export const metadata: Metadata = {
   title: "About Us — MakeLifeEasy Technologies India Private Limited",
@@ -214,28 +215,44 @@ export default function AboutPage() {
             <article className="about-project-card about-project-card-primary">
               <div className="about-project-meta">
                 <span>01 / FIRST PROJECT</span>
-                <span>IN DEVELOPMENT</span>
+                <span>{productStoreProject.status.toUpperCase()}</span>
               </div>
               <div className="about-project-monogram" aria-hidden="true">P</div>
-              <h3>Product Store TN</h3>
+              <h3>{productStoreProject.name}</h3>
               <p>
                 A regional product-discovery concept designed to help people explore local vendors
                 and help businesses present their shops and products across Tamil Nadu.
               </p>
+              <div className="about-project-attribution">
+                <span>PROJECT LEAD · {productStoreProject.phase.toUpperCase()}</span>
+                <strong>{productStoreProject.leadName}</strong>
+                <p>{productStoreProject.leadRole} · Full-stack product engineering</p>
+                <a href={productStoreProject.mentorProfile} rel="noreferrer" target="_blank">
+                  Project mentor: {productStoreProject.mentorName} · Google Scholar <span aria-hidden="true">↗</span>
+                </a>
+                <p>{productStoreProject.delivery}</p>
+              </div>
               <Link href="/#local-store">Explore the concept <span aria-hidden="true">↗</span></Link>
             </article>
             <article className="about-project-card about-project-card-secondary">
               <div className="about-project-meta">
-                <span>02 / EARLY EXPLORATION</span>
+                <span>02 / SECOND PROJECT</span>
                 <span>FOUNDER-ORIGINATED</span>
               </div>
               <div className="about-project-monogram" aria-hidden="true">D</div>
-              <h3>DomainBridge AI</h3>
+              <h3>{domainBridgeProject.name}</h3>
               <p>
-                A founder-originated concept exploring practical AI workflows shaped around
+                An in-development prototype exploring practical AI workflows shaped around
                 domain-specific context, appropriately sourced data, and real operational needs.
                 This is not a live, universal AI platform.
               </p>
+              <div className="about-project-attribution">
+                <span>{domainBridgeProject.status.toUpperCase()} · {domainBridgeProject.phase.toUpperCase()}</span>
+                <strong>{domainBridgeProject.architectName}</strong>
+                <p>{domainBridgeProject.architectRole}</p>
+                <p>{domainBridgeProject.architectSummary}</p>
+                <p>{domainBridgeProject.delivery}</p>
+              </div>
               <Link href="/#domainbridge">Explore the concept <span aria-hidden="true">↗</span></Link>
             </article>
             <article className="about-project-card about-project-card-future">
@@ -253,9 +270,7 @@ export default function AboutPage() {
             </article>
           </div>
           <p className="about-project-disclaimer">
-            Product Store TN is in development, DomainBridge AI is at an early concept stage, and
-            IdeaStore is a future concept. Scope, timing, and availability may change as we learn;
-            marketplace transactions are not connected.
+            {productStoreProject.name} is in product development with a two-month target; {domainBridgeProject.name} is in prototype development with no delivery target set. IdeaStore remains a future concept, and marketplace transactions are not connected.
           </p>
         </div>
       </section>

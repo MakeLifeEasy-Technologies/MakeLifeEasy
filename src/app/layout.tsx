@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { AuthDemoProvider } from "./components/auth-demo-provider";
 import BackToTop from "./components/back-to-top";
 import SiteScrollProgress from "./components/site-scroll-progress";
+import { domainBridgeProject, productStoreProject } from "./project-status";
 import "./globals.css";
 import "./storefront.css";
 
@@ -19,7 +20,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "MakeLifeEasy Technologies India Private Limited — Technology Startup Portfolio",
   description:
-    "MakeLifeEasy Technologies India Private Limited is an early-stage technology startup. Product Store TN is our first project, DomainBridge AI is an early-stage concept, and IdeaStore is a future concept.",
+    `MakeLifeEasy Technologies India Private Limited is an early-stage technology startup. ${productStoreProject.name} is our first project in development, ${domainBridgeProject.name} is in prototype development, and IdeaStore is a future concept.`,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

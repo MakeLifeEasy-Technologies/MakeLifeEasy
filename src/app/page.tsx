@@ -3,7 +3,9 @@ import MarketplacePagesPreview from "./components/marketplace-pages-preview";
 import ProfilePagesPreview from "./components/profile-pages-preview";
 import SiteNavigation from "./components/site-navigation";
 import StoreMotion from "./components/store-motion";
+import Image from "next/image";
 import Link from "next/link";
+import { domainBridgeProject, productStoreProject } from "./project-status";
 
 const storeFeatures = [
   {
@@ -60,9 +62,20 @@ export default function Home() {
           <div className="store-eyebrow"><span /> COMPANY PORTFOLIO</div>
           <h1>We turn ideas<br />into useful<br /><em>technology products.</em></h1>
           <p className="store-hero-india-tagline">Together, advancing India through technology.</p>
+          <div aria-label="Current project teams and delivery outlook" className="store-hero-build-preview">
+            <div>
+              <strong>01 · {productStoreProject.name}</strong>
+              <span>{productStoreProject.leadName} · Founder, CEO &amp; CTO · 2-month target</span>
+            </div>
+            <div>
+              <strong>02 · {domainBridgeProject.name}</strong>
+              <span>{domainBridgeProject.architectName} · Solution Architect · delivery target not set</span>
+            </div>
+            <a href="#behind-the-build-title">Meet the people behind the projects <span aria-hidden="true">↘</span></a>
+          </div>
           <p>
             <strong className="store-hero-promise">An early-stage technology company building products around everyday needs.</strong>
-            Product Store TN is our first project, and DomainBridge AI is an early-stage second concept. IdeaStore remains a future concept. This website introduces our company, the ideas behind our products, and the work in progress.
+            Product Store TN is our first project, and DomainBridge AI is our second project, now in prototype development. IdeaStore remains a future concept. This website introduces our company, the ideas behind our projects, and the people building them.
           </p>
           <div className="store-hero-actions">
             <a className="store-primary-button" href="#projects">Meet our projects <span aria-hidden="true">↓</span></a>
@@ -72,6 +85,78 @@ export default function Home() {
           <div className="store-hero-note"><span aria-hidden="true">✳</span> Company portfolio · Products in development</div>
         </div>
         <RegionalStorePreview />
+      </section>
+
+      <section aria-labelledby="behind-the-build-title" className="behind-build-section">
+        <div className="page-shell">
+          <div className="behind-build-heading">
+            <div>
+              <div className="store-eyebrow"><span /> BEHIND THE BUILD</div>
+              <h2 id="behind-the-build-title">The people and progress behind each project.</h2>
+            </div>
+            <p>See who is guiding the work, the phase each project is in, and what is known about timing.</p>
+          </div>
+          <div className="behind-build-grid">
+            <article className="behind-build-card">
+              <div className="behind-build-card-top">
+                <span>PROJECT 01</span>
+                <span>{productStoreProject.status}</span>
+              </div>
+              <h3>{productStoreProject.name}</h3>
+              <p className="behind-build-phase">Phase · {productStoreProject.phase}</p>
+              <dl>
+                <div>
+                  <dt>Project lead</dt>
+                  <dd>{productStoreProject.leadName}<span>{productStoreProject.leadRole} · Full-stack engineer</span></dd>
+                </div>
+                <div>
+                  <dt>Mentor</dt>
+                  <dd>
+                    <a href={productStoreProject.mentorProfile} rel="noreferrer" target="_blank">
+                      {productStoreProject.mentorName} · Google Scholar <span aria-hidden="true">↗</span>
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Timing</dt>
+                  <dd>{productStoreProject.delivery}</dd>
+                </div>
+              </dl>
+            </article>
+            <article className="behind-build-card behind-build-card-domain">
+              <div className="behind-build-card-top">
+                <span>PROJECT 02</span>
+                <span>{domainBridgeProject.status}</span>
+              </div>
+              <div className="behind-build-domain-intro">
+                <Image
+                  alt="Arun Pandian J, Solution Architect for the Bridge AI project"
+                  height={531}
+                  sizes="46px"
+                  src={domainBridgeProject.portrait}
+                  width={413}
+                />
+                <div>
+                  <h3>{domainBridgeProject.name}</h3>
+                  <p className="behind-build-phase">Phase · {domainBridgeProject.phase}</p>
+                </div>
+              </div>
+              <dl>
+                <div>
+                  <dt>Project architect</dt>
+                  <dd>{domainBridgeProject.architectName}<span>{domainBridgeProject.architectRole}</span></dd>
+                </div>
+                <div>
+                  <dt>Timing</dt>
+                  <dd>{domainBridgeProject.delivery}</dd>
+                </div>
+              </dl>
+              <Link className="store-secondary-link" href="/domainbridge">
+                Meet the project <span aria-hidden="true">↗</span>
+              </Link>
+            </article>
+          </div>
+        </div>
       </section>
 
       <section aria-labelledby="company-purpose-title" className="company-purpose-section">
@@ -120,17 +205,17 @@ export default function Home() {
         <div className="store-feature-grid portfolio-project-grid">
           <article className="store-feature-card">
             <span className="store-feature-number">01</span>
-            <span className="portfolio-stage-label">IN DEVELOPMENT</span>
-            <h3>Product Store TN</h3>
+            <span className="portfolio-stage-label">{productStoreProject.status}</span>
+            <h3>{productStoreProject.name}</h3>
             <p>Our first project: a regional product discovery concept connecting customers with local vendors across Tamil Nadu.</p>
             <a className="store-secondary-link" href="#why-product-store">Why it’s different <span aria-hidden="true">↓</span></a>
           </article>
           <article className="store-feature-card domainbridge-card" id="domainbridge">
             <span className="store-feature-number">02</span>
-            <span className="portfolio-stage-label">EARLY EXPLORATION</span>
-            <h3>DomainBridge AI</h3>
+            <span className="portfolio-stage-label">{domainBridgeProject.status}</span>
+            <h3>{domainBridgeProject.name}</h3>
             <p>
-              A founder-originated concept exploring practical AI workflows shaped around
+              A prototype in development exploring practical AI workflows shaped around
               domain-specific context, appropriately sourced data, and real operational needs.
               The current demonstrator focuses on purchase-order and supplier follow-up for
               business operations; this is not a live, universal AI platform. We also plan a

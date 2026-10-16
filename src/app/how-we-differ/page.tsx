@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SiteNavigation from "../components/site-navigation";
+import { domainBridgeProject, productStoreProject } from "../project-status";
 
 export const metadata: Metadata = {
   title: "How We Differ — MakeLifeEasy Technologies",
@@ -240,14 +241,14 @@ export default function HowWeDifferPage() {
           </div>
           <div className="difference-stage-grid">
             <article>
-              <span>IN DEVELOPMENT</span>
-              <h3>Product Store TN</h3>
-              <p>A regional product-discovery concept. Live listings, ordering, and seller delivery settings are not connected.</p>
+              <span>{productStoreProject.status.toUpperCase()} · 2-MONTH TARGET</span>
+              <h3>{productStoreProject.name}</h3>
+              <p>A regional product-discovery project led by its founder, CEO and CTO, with project mentoring. Live listings, ordering, and seller delivery settings are not connected.</p>
             </article>
             <article>
-              <span>EARLY DEMONSTRATOR</span>
-              <h3>DomainBridge AI</h3>
-              <p>A prototype exploring procurement follow-up. It is not a production service, and the proposed model and plans are not live.</p>
+              <span>{domainBridgeProject.status.toUpperCase()} · DELIVERY TARGET NOT SET</span>
+              <h3>{domainBridgeProject.name}</h3>
+              <p>A procurement workflow prototype in development with {domainBridgeProject.architectName} as solution architect. It is not a production service, and the proposed model and plans are not live.</p>
             </article>
             <article>
               <span>FUTURE CONCEPT</span>

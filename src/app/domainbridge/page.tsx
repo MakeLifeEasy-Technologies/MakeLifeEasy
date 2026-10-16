@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import SiteNavigation from "../components/site-navigation";
+import { domainBridgeProject } from "../project-status";
 
 export const metadata: Metadata = {
   title: "DomainBridge AI — Project Preview | MakeLifeEasy",
   description:
-    "Explore the DomainBridge AI concept, its procurement workflow prototype, a recommended technical architecture, and proposed subscription tiers.",
+    "Explore DomainBridge AI, an in-development procurement workflow prototype with its project team, proposed technical architecture, and subscription concepts.",
 };
 
 const workflowSteps = [
@@ -59,17 +60,17 @@ export default function DomainBridgePage() {
             { href: "/about", label: "About Us" },
           ]}
         />
-        <span className="idea-route-status"><i /> EARLY CONCEPT</span>
+        <span className="idea-route-status"><i /> IN DEVELOPMENT</span>
       </header>
 
       <section className="idea-route-hero domainbridge-hero">
         <div className="page-shell idea-route-hero-inner">
-          <div className="store-eyebrow"><span /> MAKE LIFE EASY · FOUNDER-ORIGINATED CONCEPT</div>
+          <div className="store-eyebrow"><span /> PROJECT 02 · FOUNDER-ORIGINATED</div>
           <h1>DomainBridge AI<br /><em>workflows shaped around real work.</em></h1>
           <p>
-            DomainBridge AI is a working name for an early concept: build focused AI-assisted
-            workflows around a team’s domain, context, and operating data. The current demonstrator
-            explores one practical business problem—purchase-order and supplier follow-up.
+            DomainBridge AI is in development as a focused AI-assisted workflow project shaped
+            around a team’s domain, context, and operating data. Its current prototype explores one
+            practical business problem—purchase-order and supplier follow-up.
           </p>
           <div className="idea-route-actions">
             <a className="store-primary-button" href="#business-workflow">Explore the business workflow <span aria-hidden="true">↓</span></a>
@@ -78,6 +79,34 @@ export default function DomainBridgePage() {
           <span className="idea-route-disclaimer">
             Prototype walkthrough · Not a live production service · No subscription checkout
           </span>
+        </div>
+      </section>
+
+      <section
+        aria-labelledby="domainbridge-contributor-name"
+        className="domainbridge-contribution-section"
+      >
+        <div className="page-shell">
+          <article className="domainbridge-contribution-card">
+            <div className="domainbridge-contributor-portrait">
+              <Image
+                alt={`${domainBridgeProject.architectName}, ${domainBridgeProject.architectRole}`}
+                height={531}
+                sizes="(max-width: 760px) 64px, 76px"
+                src={domainBridgeProject.portrait}
+                width={413}
+              />
+            </div>
+            <div className="domainbridge-contributor-copy">
+              <div className="store-eyebrow"><span /> PROJECT 02 · PROJECT TEAM</div>
+              <h2 id="domainbridge-contributor-name">{domainBridgeProject.architectName}</h2>
+              <p className="domainbridge-contributor-role">{domainBridgeProject.architectRole}</p>
+              <p className="domainbridge-project-contribution">{domainBridgeProject.architectSummary}</p>
+              <p className="domainbridge-project-phase">
+                Phase · {domainBridgeProject.phase} <span aria-hidden="true">·</span> {domainBridgeProject.delivery}
+              </p>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -176,36 +205,6 @@ export default function DomainBridgePage() {
             the data you submit under that provider’s terms; no security review, production
             deployment, or data-retention controls are represented here.
           </p>
-        </div>
-      </section>
-
-      <section
-        aria-labelledby="domainbridge-contributor-name"
-        className="domainbridge-contribution-section"
-      >
-        <div className="page-shell">
-          <div className="domainbridge-contribution-card">
-            <div className="domainbridge-contributor-portrait">
-              <Image
-                alt="Arun Pandian J, Solution Architect for the Bridge AI project"
-                height={531}
-                sizes="(max-width: 760px) calc(100vw - 72px), 360px"
-                src="/images/naveenpandian_solutionarchitect.jpeg"
-                width={413}
-              />
-            </div>
-            <div className="domainbridge-contributor-copy">
-              <div className="store-eyebrow"><span /> BRIDGE AI · PROJECT TEAM</div>
-              <h2 id="domainbridge-contributor-name">Arun Pandian J</h2>
-              <p className="domainbridge-contributor-role">Solution Architect — Bridge AI</p>
-              <p>
-                Contributes to Bridge AI’s solution architecture, helping shape its technical
-                structure, component interactions, and implementation approach. His focus is
-                translating the project’s goals into a coherent, practical, and maintainable
-                technical solution.
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -418,7 +417,7 @@ export default function DomainBridgePage() {
       <section className="domainbridge-cta-section">
         <div className="page-shell domainbridge-cta-inner">
           <div>
-            <span className="idea-route-status"><i /> EARLY CONCEPT</span>
+            <span className="idea-route-status"><i /> IN DEVELOPMENT</span>
             <h2>Have a similar workflow<br />worth exploring?</h2>
             <p>We are open to conversations about a small, clearly scoped pilot with a real operational problem.</p>
           </div>
@@ -443,7 +442,7 @@ export default function DomainBridgePage() {
         </div>
         <div className="page-shell store-footer-bottom">
           <span>© 2026 MakeLifeEasy Technologies India Private Limited. All rights reserved.</span>
-          <span>DomainBridge AI is a working name. Architecture and subscription tiers are proposed only; no plans are available for purchase.</span>
+          <span>DomainBridge AI is in prototype development; its delivery target is not set. Architecture and subscription tiers are proposed only, and no plans are available for purchase.</span>
         </div>
       </footer>
     </main>
