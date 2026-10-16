@@ -1,0 +1,305 @@
+MakeLifeEasy Technologies India Private Limited
+Product Store TN
+FINAL MVP RESEARCH AND DEPLOYMENT-COST STRATEGY
+
+Prepared: 17 October 2026
+Scope: Research MVP deployment costs and domain decision only
+Current company domain: makelifeeasy.co.in (already owned)
+Proposed product domain: productstore.tn
+Status: Cost-planning note; provider prices and availability must be rechecked at checkout
+
+1. Executive decision
+
+Recommended first deployment:
+
+    https://productstore.makelifeeasy.co.in
+
+Use the existing makelifeeasy.co.in domain, create a product subdomain in the existing
+Cloudflare DNS zone, and deploy the static research/usability MVP using the existing
+Cloudflare Pages Free project or a separate Pages project. The estimated additional
+domain and static hosting/deployment cash cost is:
+
+    New domain purchase:             ₹0
+    Static website hosting:          ₹0/month
+    Founder technical/deployment fee: ₹0 cash expense (founder performs this work)
+    Estimated incremental total:      ₹0
+
+This is the lowest-cost option and keeps Product Store TN visibly associated with
+MakeLifeEasy. It does not mean the founder's time has no economic value; it means no
+external technical labour invoice is included in this deployment-only cash budget.
+
+Do not buy productstore.tn for the first research cycle unless the business has a
+specific branding reason and has first confirmed registration eligibility, name
+availability, final checkout price, taxes, and any trustee/local-contact fee.
+
+2. The domain name question: productstore.tn
+
+Important geographic meaning:
+
+- The .tn country-code top-level domain is assigned to Tunisia, not Tamil Nadu.
+- A visitor may reasonably interpret productstore.tn as a Tunisia-focused service.
+- The name does not by itself establish that the service is for Tamil Nadu.
+- The exact productstore.tn availability was not confirmed during this research.
+
+Public registrar price observed:
+
+- Netim's publicly indexed .tn domain pricing showed USD 28.50 per year, excluding VAT.
+- An indicative conversion at approximately ₹94.92 per USD gives:
+
+      USD 28.50 x ₹94.92/USD = approximately ₹2,705.22
+
+- For planning, treat this as approximately ₹2,706 for one year before VAT, card or
+  foreign-exchange charges, registrar fees not visible in the price snippet, or any
+  eligibility/trustee service.
+- This is a third-party registrar indication, not an ATI/registry quote or a guaranteed
+  amount at checkout. Netim's domain page could not be independently loaded during this
+  browser check; confirm the live price directly before purchase.
+
+Registration eligibility:
+
+- The Tunisian Internet Agency (ATI) is the official national internet authority
+  associated with .tn registration. Its rules and registrar process must be checked
+  directly before ordering.
+- Search results for ATI charter guidance indicate restrictions may apply to foreign
+  registrants, including local presence or a matching Tunisian trademark, and some
+  registrars may offer a paid trustee/proxy service. This detail was not fully verified
+  from the official charter in this browser session; do not rely on it as legal advice.
+- Obtain written eligibility confirmation from an ATI-accredited registrar before
+  paying. Ask who will legally appear as registrant, what rights MakeLifeEasy retains,
+  whether the domain can be transferred, the trustee's annual fee, renewal pricing,
+  taxes, and what happens if the service ends.
+- Do not register through a proxy if the company would not retain clear, enforceable
+  control of the name.
+
+Conclusion on .tn:
+
+The observed registration price is about ₹2,706/year before additional charges, but
+the more important concerns are geographic meaning and eligibility/registrant control.
+This cost buys only the domain name; it does not buy hosting, backend infrastructure,
+transactions, or a marketing advantage that proves Tamil Nadu demand.
+
+3. Cost comparison of domain options
+
+Option A — use the existing company domain (recommended)
+
+    productstore.makelifeeasy.co.in
+    New domain fee:                ₹0
+    Static hosting on Pages Free:  ₹0/month
+    Initial incremental total:    ₹0
+
+The domain is already owned and its DNS is managed through Cloudflare. A subdomain
+normally requires a DNS/custom-domain configuration, not a second domain purchase.
+Confirm the project's custom-domain configuration and retain the existing company
+website's DNS records. Cloudflare Pages supports custom domains; the current account
+has ample free-plan custom-domain capacity according to its published limit.
+
+Option B — buy productstore.tn
+
+    Observed domain price:         approximately ₹2,706/year before VAT/FX/etc.
+    Static hosting on Pages Free:  ₹0/month
+    Estimated known first-year cost: approximately ₹2,706
+    Unknown/additional:            eligibility, availability, VAT, FX, trustee service
+
+Use only after written eligibility, control, and final price checks. The .tn suffix
+represents Tunisia and may create confusion for a Tamil Nadu marketplace.
+
+Option C — buy another dedicated domain
+
+Examples to check: productstoretn.in or productstoretn.com.
+
+Availability and prices are registrar-specific and were not confirmed in this research.
+Obtain a live first-year and renewal quote including GST/taxes, privacy options, and
+transfer rules before comparing. A dedicated domain is optional: the existing
+productstore.makelifeeasy.co.in subdomain is sufficient for testing.
+
+Existing domain renewal:
+
+The prior company publishing estimate recorded approximately ₹799/year as an earlier
+Hostinger quote for makelifeeasy.co.in. That is not a new purchase cost and is not
+included in the incremental deployment estimate. Verify the actual renewal date and
+invoice with Hostinger; do not treat an old quote as a current price.
+
+4. Deployment cost by MVP capability
+
+The term “MVP” can mean materially different technical things. Select the row that
+matches the required functions; do not budget backend services for a static research
+test unless the test needs them.
+
+A. Static discovery/usability prototype
+
+Capabilities:
+- Public project pages and interface previews.
+- Prototype-only listings and sample data.
+- Interviews and usability tasks performed with participants.
+- No production accounts, live seller data, checkout, orders, payments, or personal-data
+  collection in the marketplace.
+
+Deployment:
+- Next.js static export on the existing Cloudflare Pages Free setup.
+- New domain: none; use productstore.makelifeasy.co.in.
+- Estimated additional hosting/deployment: ₹0/month.
+- Estimated initial cash cost: ₹0.
+
+This best fits low-cost research and the current public product status. If feedback is
+collected with a separate form service, inspect that provider's privacy and retention
+settings; the form is outside the marketplace hosting cost.
+
+B. Backend-connected closed test
+
+Possible capabilities:
+- Real test accounts, saved seller profiles, structured research records, and limited
+  authenticated workflows.
+- No payment collection or public transactional marketplace.
+
+Pricing evidence:
+- Supabase currently lists a Free tier with a 500 MB database and 5 GB egress, and notes
+  free projects may pause after one week of inactivity. This can be useful for
+  development or a non-critical test but may interrupt an always-available pilot.
+- Supabase Pro currently starts at USD 25/month, approximately ₹2,373/month using the
+  indicative exchange rate above, before card FX and applicable taxes. The plan includes
+  specified platform allowances; check the live plan and compute details before use.
+- Supabase hosts the database and related services; it does not host this repository's
+  FastAPI application. A separate FastAPI hosting cost is therefore additional.
+
+Budget conclusion:
+- A dependable backend-connected pilot cannot responsibly be assigned one exact monthly
+  total from the information currently available.
+- If using Supabase Pro, database/platform alone starts at approximately ₹2,373/month
+  before taxes/FX, plus a separately priced FastAPI host if the current Python API is
+  retained.
+- Free-tier backend hosting may lower cash cost but can pause, sleep, impose limits, or
+  lack production support. Do not present a sleeping/free test service as a reliable
+  production launch.
+
+C. Cloudflare-native API approach (requires technical change)
+
+Possible capabilities:
+- Static Pages frontend plus API endpoints implemented as Cloudflare Workers/Pages
+  Functions, with a compatible data store such as D1.
+
+Published pricing:
+- Cloudflare Workers Free includes up to 100,000 requests per day under the published
+  plan limits (with execution constraints).
+- Cloudflare's Workers Paid plan has a USD 5/month minimum account charge. At the
+  indicative rate used here this is about ₹475/month before FX/taxes, with included
+  quotas and additional usage charges under the pricing terms.
+- Cloudflare D1 and related product limits/prices must be reviewed for the actual
+  schema and workload before relying on this path.
+
+Important architecture caveat:
+- The repository's API is FastAPI/Python. Cloudflare Pages static hosting does not
+  execute a conventional FastAPI server.
+- Moving to a Worker-based API may require porting or rewriting backend routes and
+  adapting persistence. Do not assume that a Python FastAPI service can simply be
+  uploaded to the static Pages deployment.
+- The Worker option may keep initial infrastructure costs low but has engineering and
+  compatibility costs in founder time.
+
+5. Recommended architecture and funding budget now
+
+For the proposed first research stage (21 participants: 6 sellers and 15 shoppers):
+
+1. Keep the existing makelifeeasy.co.in registration.
+2. Configure productstore.makelifeeasy.co.in as a subdomain.
+3. Deploy a static Next.js research/usability build on Cloudflare Pages Free.
+4. Keep sample data illustrative and avoid collecting sensitive personal or payment
+   data in a prototype.
+5. Use interviews and moderated usability tests to validate discovery and seller
+   delivery-area comprehension.
+6. Do not connect real payments, delivery dispatch, or production seller accounts for
+   this first research deployment.
+7. Record deployment spend as ₹0 incremental; record any optional travel, participant
+   materials, or research expenses separately and only from actual quotes/receipts.
+
+Current amount to request specifically for deployment of this static research MVP:
+
+    ₹0 (excluding existing domain renewal, already-owned infrastructure, founder time,
+    optional research expenses, and future backend/commercial-service costs)
+
+Do not ask for ₹2,706 for productstore.tn unless you elect to buy that domain after
+eligibility and final checkout checks. The stronger low-risk choice is the existing
+branded subdomain. A new domain is a branding decision, not a technical deployment need.
+
+6. Items excluded from all static-deployment totals
+
+- A production FastAPI server, database, backups, monitoring, or security response.
+- Seller/customer accounts using real personal data.
+- Payment gateway onboarding, transaction fees, refunds, chargebacks, or taxes.
+- SMS/OTP, transactional email, maps/geocoding, analytics, and customer support tools.
+- Delivery-partner charges, rider availability, seller fulfilment, or insurance.
+- Domain renewal (existing domain) and any optional new domain's renewal.
+- Legal/accounting advice, compliance, marketing, travel, or participant compensation.
+- Founder development/deployment labour as a cash expense.
+
+If any excluded item is required, define its expected usage and obtain a current provider
+quote before updating the budget. Variable fees must not be confused with hosting costs.
+
+7. Evidence and assurance
+
+This document is a deployment-cost strategy, not a product demand study, funding
+eligibility opinion, or guarantee of any loan. A low-cost prototype can support
+interviews and usability evidence; it does not by itself prove sales, company profit,
+repayment capacity, or eligibility for government funds.
+
+Keep separate:
+- GMV: total value of verified completed orders.
+- Seller proceeds: amount actually received by sellers.
+- MakeLifeEasy revenue: fees/subscriptions actually collected by the company.
+- Deployment expense: actual hosting, domain, infrastructure, and service invoices.
+- Founder contribution: cash personally paid and founder time contributed.
+
+Do not claim that a static prototype has customers, active sellers, transactions, or
+sales analytics unless those functions and the underlying evidence actually exist.
+
+8. Source register (browser research checked 17 October 2026)
+
+Existing website and product status:
+- MakeLifeEasy public website: https://www.makelifeeasy.co.in/
+- Internal deployment cost baseline: PUBLISHING_COST_ESTIMATE.md in this repository.
+- Internal deployment instructions: PRODUCTION_DEPLOYMENT_GUIDE.md in this repository.
+
+Cloudflare:
+- Static Next.js site on Pages:
+  https://developers.cloudflare.com/pages/framework-guides/nextjs/deploy-a-static-nextjs-site/
+- Pages Free limits and custom domains:
+  https://developers.cloudflare.com/pages/platform/limits/
+- Pages custom domains:
+  https://developers.cloudflare.com/pages/configuration/custom-domains/
+- Workers pricing:
+  https://developers.cloudflare.com/workers/platform/pricing/
+
+Database:
+- Supabase pricing and Free/Pro tier details:
+  https://supabase.com/pricing
+
+.tn domain:
+- IANA root-zone record for .tn:
+  https://www.iana.org/domains/root/db/tn.html
+- Tunisian Internet Agency (ATI) domain information:
+  https://www.ati.tn/nom-de-domaine/
+- Netim .tn registrar listing (USD 28.50/year excluding VAT was surfaced in browser
+  search results; verify live checkout price and registration conditions):
+  https://www.netim.com/en/domain-name/tn-domain
+- Indicative USD/INR source reviewed:
+  https://wise.com/us/currency-converter/usd-to-inr-rate
+
+Research limitations:
+
+The current website and internal deployment files were reviewed, and public browser
+research was performed on 17 October 2026. Cloudflare and Supabase price/limit details
+were read from their published documentation/pricing pages. The Netim domain page
+returned a connection error when directly fetched; its USD 28.50/year figure was
+visible in browser search results and should be treated as an indicative registrar
+listing, not a confirmed checkout quote. .tn domain availability, legal eligibility,
+trustee cost, VAT, foreign-exchange fee, and renewal price were not confirmed. The
+₹94.92/USD conversion is indicative only and may differ from the card or bank rate.
+Confirm all prices and rules before payment.
+
+Final recommendation:
+
+Deploy the static research MVP at productstore.makelifeeasy.co.in for ₹0 incremental
+domain/hosting cost. Do not purchase productstore.tn for the first research deployment:
+it is a Tunisia-coded domain, has additional eligibility/price uncertainty, and is not
+needed to test the Tamil Nadu product concept.
+
+End of document.

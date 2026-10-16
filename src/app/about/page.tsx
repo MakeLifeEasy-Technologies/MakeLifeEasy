@@ -223,6 +223,11 @@ export default function AboutPage() {
                   Project mentor: {productStoreProject.mentorName} · Google Scholar <span aria-hidden="true">↗</span>
                 </a>
                 <p>{productStoreProject.delivery}</p>
+                <div className="about-project-research">
+                  <strong>Proposed research cohort · {productStoreProject.researchCohort.total} participants</strong>
+                  <p>{productStoreProject.researchCohort.sellers} sellers and {productStoreProject.researchCohort.shoppers} shoppers across selected city tiers ({productStoreProject.researchCohort.sellersPerTier} sellers and {productStoreProject.researchCohort.shoppersPerTier} shoppers per tier).</p>
+                  <p>Planned targets only—not current users, sellers, or sales.</p>
+                </div>
               </div>
               <Link href="/#local-store">Explore the concept <span aria-hidden="true">↗</span></Link>
             </article>

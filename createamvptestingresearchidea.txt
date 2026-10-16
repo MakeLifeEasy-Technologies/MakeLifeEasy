@@ -1,0 +1,466 @@
+MakeLifeEasy Technologies India Private Limited
+Product Store TN — MVP market research and funding-evidence plan
+
+Document type: Internal research concept and loan-readiness work plan
+Prepared: 16 October 2026
+Product: Product Store TN
+Status: MVP prototype in development; estimated MVP prototype delivery target: 16 December 2026
+
+1. Executive purpose
+
+This document sets out a disciplined, evidence-led research plan for Product Store TN and
+for a future application for suitable Indian startup or micro/small-enterprise financing.
+It is not a loan application, a sanction, a sales forecast, or evidence that the product
+has launched.
+
+Product Store TN is being designed as a local-first product-discovery experience. It aims
+to help people discover local shops and products, while allowing each seller to choose a
+delivery area that the seller can serve. The initial product question is whether a small,
+well-defined group of local businesses and shoppers finds this model useful enough to
+justify further development. The concept is intended to be tested before any claim is
+made about demand, sales, delivery performance, or commercial viability.
+
+The public project description says that live marketplace listings, ordering, payments,
+and sales analytics are not connected. Accordingly, this research plan reports no
+Product Store TN buyers, purchases, or sales as achieved traction. A prototype preview,
+interview, expression of interest, or forecast must never be reported as a completed sale.
+
+2. Research objectives
+
+The proposed work is to:
+
+1. Test whether local shoppers can find relevant shops and products through city-led
+   discovery.
+2. Test whether small sellers can maintain an accurate shop and product profile and
+   select a delivery area they can fulfil.
+3. Establish the practical operating requirements, including seller onboarding,
+   product information, customer support, fulfilment responsibility, and dispute handling.
+4. Identify a narrowly scoped MVP whose cost, timeline, and risks can be evidenced.
+5. Prepare a lender-ready record that distinguishes historical actuals, verified
+   commitments, market observations, and assumptions.
+
+The research should measure problems and behaviour, not collect favourable quotations
+only. Record negative responses, non-participation, operational objections, and reasons
+for rejecting the concept.
+
+3. Publicly verifiable position at the date of this document
+
+The existing MakeLifeEasy product materials describe Product Store TN as a product
+concept in development, with no connected vendor listings, live marketplace search,
+orders, payments, or sales analytics. On that disclosed basis:
+
+- Product Store TN live paid buyers: 0.
+- Product Store TN completed paid orders: 0.
+- Product Store TN marketplace sales revenue: ₹0.
+- Verified live marketplace sellers: 0.
+
+These are product-platform figures, not a statement about any other company activity or
+income. They describe the current disclosed Product Store TN platform position. No
+published company evidence was found for a count of prospective shoppers, interested
+sellers, or completed interviews. Those figures must be collected and evidenced before
+being presented as actual market traction.
+
+4. Lean MVP research cohort — proposed, not achieved
+
+To keep the first research cycle small, the following is a proposed fixed cohort. These
+are planning targets, not observed facts, commitments, or statistically representative
+market estimates.
+
+External discovery participants:
+
+- Local sellers: 10 businesses.
+- Shoppers / potential consumers: 30 people.
+- Total external participants: 40 people.
+- Proposed shopper-to-seller interview ratio: 3 shoppers per seller (30 ÷ 10).
+- Initial core stakeholder groups: 2 (sellers and shoppers).
+
+Internal research oversight:
+
+- Product owner / founder: 1.
+- Project mentor / reviewer: 1, subject to availability and consent.
+- Internal oversight count: 2.
+- Total proposed research participants including internal oversight: 42.
+
+The founder and mentor are not included in customer or seller sample sizes. Delivery
+providers, investors, sponsors, and additional community groups should not be counted as
+participants unless they are actually interviewed. For the first research cycle, seller-
+managed fulfilment is a product hypothesis to test; it is not a confirmed operating
+arrangement. The proposed sample is a focused qualitative discovery cohort, not a
+statistical survey of Tamil Nadu and not proof of market size.
+
+Participant log requirements:
+
+- Assign a unique participant ID; do not publish personal information without consent.
+- Record role, locality, interview date, consent, questions asked, and coded findings.
+- Record the number invited, responses received, completed interviews, withdrawals, and
+  unusable responses as separate exact counts.
+- Retain source records such as dated interview notes, consent records, survey exports,
+  and evidence of any test transaction.
+- Do not convert stated purchase interest into a buyer, order, or revenue count.
+
+5. Exact counts, maximums, and averages: reporting rules
+
+Use exact integer counts when the underlying record supports them. For a defined reporting
+period, report the denominator, period, geography, metric definition, and source alongside
+each count. For example, “30 completed shopper interviews in the first discovery cycle”
+is a verifiable count only after 30 interviews are completed and logged.
+
+For a measured sample:
+
+- Minimum observed count: the lowest value among the defined comparable observations.
+- Maximum observed count: the highest value among those observations.
+- Arithmetic mean: sum of the comparable observations divided by the number of
+  observations. State the sample size and period.
+- If an underlying source says “over,” “more than,” “approximately,” or gives a rounded
+  figure, preserve that qualification. Do not relabel it as an exact count.
+- Do not calculate a mean across unlike metrics, different periods, or incompatible
+  definitions. Do not average buyers, orders, sellers, employees, and revenue together.
+- Do not present a proposed cohort size as an industry average or as actual users.
+
+For the proposed cohort only, the planned arithmetic ratio is 3 shopper interviews per
+seller interview (30 shoppers divided by 10 sellers). This is a study-design ratio; it
+does not estimate how many consumers will buy from each seller. The actual completed
+interview counts and any eventual purchases must be reported separately.
+
+6. Public company experience: useful evidence, with limits
+
+Public annual reports demonstrate the level of financial and operating detail that a
+commercial business can disclose. The following FY2024–25 figures are scale references,
+not direct forecasts or comparable early-stage performance targets for Product Store TN.
+Both businesses operate at a far larger scale and in different markets.
+
+Company: Meesho
+Period: FY2024–25
+Reported operating revenue: ₹9,389.9 crore.
+Reported annual transacting users: 199 million.
+Reported placed orders: 1.83 billion.
+Interpretation: Revenue, transacting-user, and order measures describe different things.
+The user and order values are published headline metrics and are rounded; preserve the
+company's reporting precision when quoting them. They are not a suitable sales target for
+an unlaunched local MVP.
+
+Company: Nykaa / FSN E-Commerce Ventures
+Period: FY2024–25
+Reported revenue: ₹7,950 crore.
+Reported annual unique transacting customers: 19 million+.
+Interpretation: “19 million+” is a threshold-style company disclosure, not an exact
+integer count. The company's customer definition and business mix differ from Meesho's.
+Do not silently convert this figure to an exact count.
+
+Two-company revenue illustration:
+
+- Lowest of the two published FY2024–25 revenue figures: ₹7,950 crore (Nykaa).
+- Highest of the two published FY2024–25 revenue figures: ₹9,389.9 crore (Meesho).
+- Arithmetic mean of the two published figures: ₹8,669.95 crore (approximately
+  ₹8,670 crore).
+- Sample size: 2 companies.
+
+This calculation is only the arithmetic mean of two rounded, large-company reported
+revenue figures. It is not an industry average, startup benchmark, likely Product Store TN
+revenue, or a defensible basis for loan sizing. The source precision limits the precision
+of the calculated mean.
+
+No exact, like-for-like average of annual buyers is reported here. Meesho's annual
+transacting-user metric and Nykaa's “19 million+” annual unique transacting-customer
+metric are not exact to the same precision or necessarily defined identically. A precise
+mean would imply unsupported comparability. No verified public count was found in the
+reviewed materials for the comparable companies' complete stakeholder headcounts by
+customer, active seller, supplier, employee, delivery partner, and community role. Do
+not invent such counts.
+
+What a relevant company case can teach:
+
+- Established commerce businesses report historical revenue and operating activity
+  separately; a startup funding pack should do the same.
+- User counts, orders, gross merchandise value (GMV), and recognised revenue are not
+  interchangeable. GMV is not company revenue.
+- Historical figures belong to their stated reporting period and business definition.
+- Public filings can inform how to present evidence, but do not establish that the same
+  scale, economics, costs, or financing terms are achievable by this company.
+- Public disclosures do not reveal private borrower-bank discussions or guarantee loan
+  approval. No claim about another startup's loan experience is made here without
+  attributable documentary evidence.
+
+7. Indian funding routes to investigate
+
+There is no single government loan that every Indian startup automatically qualifies for.
+Funding may be a loan, a credit guarantee to a lender, a grant, an incubator-supported
+instrument, or equity; these are different products. A guarantee is not cash paid to the
+startup and does not remove the borrower's repayment obligation. The lender or scheme
+administrator must confirm current eligibility, limits, pricing, security, and status
+before an application is prepared.
+
+Credit Guarantee Scheme for Startups (CGSS):
+Investigate if the company has valid DPIIT startup recognition and is seeking debt from
+an eligible member lending institution. The guarantee supports eligible lender exposure;
+it is not a direct government loan or automatic sanction. Confirm the current scheme
+guidelines and guarantee ceiling with SIDBI and the proposed lender. Public SIDBI
+materials in 2025 described an enhanced guarantee ceiling of ₹20 crore for eligible
+startup loans; treat this as a scheme ceiling reported in that source, not the amount this
+company can borrow or will receive. Recheck the latest circular before relying on it.
+
+Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE):
+Investigate if the company and proposed borrowing qualify as a micro or small enterprise.
+CGTMSE provides credit-guarantee support through eligible lenders; it does not itself
+lend directly to the business. Ask the bank whether the proposed facility and borrower
+qualify under current CGTMSE rules. Do not assume that DPIIT startup recognition alone
+establishes MSME eligibility.
+
+Pradhan Mantri MUDRA Yojana (PMMY):
+Ask a participating bank or financial institution whether the business activity and
+borrower qualify for a MUDRA-backed facility. It is lender-originated credit, not a grant.
+Eligibility, categories, caps, and repayment conditions must be checked against the
+current official scheme and the lender's policy. Do not assume that a technology
+prototype automatically qualifies.
+
+Startup India Seed Fund Scheme and incubator funding:
+Check the official Startup India portal and approved incubator for whether the scheme is
+currently accepting applications, whether the company meets the applicable recognition
+and age requirements, and whether the instrument is a grant, debt, or convertible
+security. Historical scheme limits must not be presented as currently available funding
+without confirmation.
+
+Practical sequence:
+
+1. Confirm the company's current legal status, incorporation documents, DPIIT recognition
+   (if applicable), Udyam registration (if applicable), PAN, GST position, and statutory
+   filings with a qualified company secretary or accountant.
+2. Ask an incubator or the relevant scheme office to confirm current open calls and
+   eligibility in writing.
+3. Speak to a bank or eligible lender about the appropriate facility, required promoter
+   contribution, repayment capacity, security/guarantee route, and documentary checklist.
+4. Seek only the amount supported by a bottom-up, itemised MVP budget and a credible
+   repayment plan. A scheme's maximum ceiling is not a recommended borrowing amount.
+5. Have a chartered accountant review historical accounts, tax filings, projections, and
+   cash-flow assumptions before submission.
+
+8. Loan-readiness evidence pack
+
+Prepare the following from primary company records. Mark unavailable items clearly rather
+than filling gaps with estimates presented as facts.
+
+Corporate and compliance evidence:
+
+- Certificate of incorporation, company PAN, constitutional documents, director/KYC
+  details, cap table, and board approvals relevant to borrowing.
+- DPIIT recognition certificate, if held; Udyam certificate, if eligible and held.
+- GST registration and filed returns, if registered; explain any non-registration
+  position with the company's tax adviser.
+- Filed financial statements, income-tax returns, bank statements, and an explanation
+  reconciling revenue across accounts, GST, invoices, and the ledger.
+
+Product and market evidence:
+
+- Dated MVP scope, prototype screens, technical plan, delivery milestones, and itemised
+  development budget.
+- Interview protocol, participant counts, anonymised raw findings, survey export, and
+  evidence of consent.
+- Local seller validation: number approached, number interviewed, number agreeing to
+  test, and number with signed letters of intent. Keep these as separate exact counts.
+- Consumer validation: number interviewed, number completing usability tests, number
+  who explicitly expressed purchase intent, and number who later completed a verified
+  paid order. Do not combine intent with purchase.
+- Competitor comparison with links, reporting period, definitions, and source captures.
+- Addressable local market calculation with the geographic boundary, primary data, and
+  formula shown. Do not substitute a national e-commerce market figure for a local
+  serviceable market.
+
+Commercial evidence after transactions are live:
+
+- Unique paying buyers, completed orders, cancellations, returns/refunds, repeat buyers,
+  and average order value, each with period and definition.
+- GMV, platform revenue, seller revenue, delivery charges, discounts, and taxes recorded
+  separately.
+- Gross margin/contribution per order and customer acquisition cost only when measured
+  from real costs and attributable cohorts.
+- Bank settlement statements and invoices that reconcile to recorded orders and revenue.
+
+Financial and repayment evidence:
+
+- Use-of-funds schedule tied to the MVP milestone plan.
+- Monthly cash-flow forecast and downside case, with assumptions explicitly identified.
+- Expected revenue model, pricing tests, variable costs, fixed costs, tax, working capital,
+  repayment schedule, and debt-service capacity.
+- A clear explanation of how the company will repay if launch is delayed or adoption is
+  below plan. Do not use the loan ceiling as the ask amount.
+
+9. Suggested market-research execution
+
+Phase A — Desk research:
+Build a dated source register of Indian local-commerce and marketplace operators, state
+and national programmes, comparable product features, and relevant market data. Prefer
+audited reports, filings, official scheme guidelines, and government datasets. For every
+number record the source, reporting period, definition, publication date, and whether it
+is exact, rounded, estimated, or a threshold.
+
+Phase B — Problem interviews:
+Conduct the proposed 10 seller and 30 shopper interviews. Ask about current behaviour:
+how people discover local sellers, how sellers currently receive enquiries, what
+information is missing, how delivery is arranged, what costs or risks prevent
+participation, and what evidence would make the experience useful. Avoid leading
+questions and record dissenting views.
+
+Phase C — Prototype usability:
+Test a clickable prototype with the same defined roles only after recording consent.
+Measure task completion, time to find a relevant local shop/product, confusion points,
+seller ability to understand the profile and delivery-radius concept, and accessibility
+issues. Report raw counts and the task denominator, not just a percentage.
+
+Phase D — Controlled commercial test:
+Do not report a purchase experiment until the legal, tax, payment, seller, fulfilment,
+consumer-protection, and support arrangements are operationally reviewed. Once enabled,
+record only verified paid orders and reconcile to payment settlements. A prototype
+demonstration, mock listing, unpaid reservation, or verbal interest is not a sale.
+
+10. Feasibility for a single full-stack developer and a low-cost research budget
+
+Feasibility assessment:
+
+A two-month period can be a credible target for a narrow MVP prototype and a carefully
+limited pilot if the founder is the sole developer and keeps the scope small. It is not a
+credible promise of a fully optimized, production-scale marketplace serving Tier 1,
+Tier 2, and Tier 3 cities at once. City-selection options in a prototype do not establish
+that sellers, products, fulfilment, support, or demand are available in those cities.
+Each city adds onboarding, operational, support, data-quality, and testing work.
+
+For planning, 16 December 2026 is two calendar months after 16 October 2026. 25 December
+2026 is 70 days after 16 October 2026, not exactly two months. Treat either date as a
+target, not a guarantee; protect time for testing and correct the public target if the
+scope or evidence changes.
+
+Recommended first pilot boundary:
+
+- Select one actual locality with accessible, willing sellers instead of publicly
+  launching across all city tiers.
+- Keep the research discovery cohort at the proposed 10 sellers and 30 shoppers; these
+  are interview targets, not a commitment to onboard 10 active marketplace sellers.
+- Build only the validated core: a small local vendor/product discovery experience,
+  clear product and seller details, and a seller-approved way to contact or transact
+  directly with the seller.
+- Do not build multi-city operations, complex recommendations, delivery dispatch,
+  automated payouts, advanced analytics, or broad growth infrastructure for this
+  research MVP unless evidence and budget justify them.
+- If payments, orders, or platform commissions are not implemented and reviewed, call
+  the release a discovery/usability pilot, not a transactional marketplace.
+- If buyers pay sellers directly, count those only as independently verified
+  seller-direct transactions attributable to the pilot. They are not MakeLifeEasy
+  platform revenue. Record the evidence and obtain seller consent before reporting it.
+
+Illustrative calendar:
+
+- 17–23 October: freeze the narrow test question, locality, consent process, metrics,
+  MVP boundary, and spend cap.
+- 24 October–7 November: conduct the planned seller and shopper interviews; keep exact
+  invitation, response, and completed-interview counts.
+- 8–21 November: prototype and usability-test the core discovery tasks; record test
+  counts and issues.
+- 22 November–12 December: implement only the validated core and perform basic
+  accessibility, mobile, privacy, security, and data-integrity checks.
+- 13–16 December: resolve launch-blocking issues and decide whether a limited pilot is
+  safe and lawful to begin.
+- 17–25 December: if readiness checks, seller consent, and operating arrangements are
+  complete, run a small monitored pilot; otherwise use the time to fix issues and report
+  research evidence without claiming sales.
+
+The schedule is an execution hypothesis. Available hours, existing code quality,
+integration work, legal review, and participant availability may change it. Do not
+shorten testing or compliance checks to meet a date.
+
+Proposed maximum family-funded research spend: ₹3,000:
+
+- Local travel for interviews or seller visits: maximum ₹1,200.
+- Mobile data / essential calls: maximum ₹400.
+- Printing or basic consent / test materials: maximum ₹200.
+- Prototype test materials or small necessary supplies: maximum ₹400.
+- Unallocated reserve: maximum ₹800; spend only with prior agreement and retain receipts.
+- Total not to exceed: ₹3,000.
+
+This is a proposed cap, not a quote from vendors or a guarantee of actual costs. First
+use existing devices, free survey/forms and spreadsheet tools, the existing website,
+free-tier services where their terms and privacy controls are appropriate, and remote
+interviews. If a line item is unnecessary, leave it unspent. Do not spend this budget on
+advertising, incentives that bias answers, paid hosting upgrades, or features outside
+the defined research test without a revised plan. Do not incur debt or promise repayment
+unless the family member and company have clearly agreed to those terms.
+
+A transparent request to a family member can describe ₹3,000 as the maximum one-time
+research contribution, list the proposed uses above, state that all spending will be
+logged with receipts, and make clear that it does not guarantee a loan, sales, or return.
+Only ask if the person is comfortable and can afford to provide it; accept a refusal
+without pressure. If the full cap is not affordable or supported, reduce the scope and
+use only free channels.
+
+Sales and funnel evidence to record if a lawful pilot proceeds:
+
+- Exact number of sellers invited, interviewed, agreeing to participate, and publishing
+  an approved listing; report each separately.
+- Exact number of shoppers who visit, search, view a seller, contact a seller, and
+  complete a purchase, with the event definition, period, and privacy-safe source.
+- Exact count of seller-confirmed paid transactions, cancelled transactions, refunds,
+  and repeat buyers. Reconcile paid transactions to seller records or payment evidence
+  with permission; do not infer purchases from clicks or messages.
+- Gross transaction value (if verified), seller proceeds, platform revenue, discounts,
+  delivery charges, refunds, and taxes as separate amounts. If the platform did not
+  collect a fee, report platform revenue as ₹0 even if a seller made a sale.
+- State clearly whether a metric is an observed actual, a research target, a projection,
+  or unavailable. Never turn the proposed 10-seller / 30-shopper sample into buyer or
+  sales counts.
+
+11. Risk controls and research integrity
+
+- Do not claim that a government scheme has approved or earmarked funds unless a formal
+  written sanction says so.
+- Do not state that another company received a specific loan or guarantee without a
+  source that documents that specific financing event.
+- Do not describe projected users, GMV, revenue, or jobs as current actuals.
+- Do not use celebrity, partner, mentor, seller, or customer names as endorsements without
+  permission.
+- Protect interview participants' personal and business information; use anonymised IDs
+  in reports and obtain consent for any quotation or photograph.
+- Preserve negative and inconclusive results. Update the product or stop a hypothesis
+  when evidence does not support it.
+- Have an accountant, company secretary, lawyer, and the proposed lending institution
+  review relevant portions before any external submission.
+
+12. Source register and evidence notes
+
+Product scope and current product status:
+- MakeLifeEasy company/product materials: https://www.makelifeeasy.co.in/
+- Internal product description: repository README.md and the Product Store TN project
+  pages, checked 16 October 2026. The materials state that marketplace listings,
+  orders, payments, and sales analytics are not connected.
+
+Company operating and financial disclosures:
+- Meesho Investor Relations / annual reports: https://investor.meesho.com/
+  FY2024–25 figures used above were surfaced in web research alongside the company's
+  investor-relations financials portal. Before external use, verify each figure against
+  the FY2024–25 annual report and preserve the report's exact definitions and rounding.
+- Nykaa investor relations / annual reports:
+  https://www.nykaa.com/investor-relations
+  FY2024–25 figures used above were surfaced in web research with the company's
+  Integrated Annual Report. Verify from the primary report before external use.
+
+Government and institutional scheme sources:
+- SIDBI, official website and publications: https://www.sidbi.in/
+  Search the current Credit Guarantee Scheme for Startups (CGSS) guidelines and latest
+  circulars; the 2025 enhanced-ceiling reference must be rechecked before application.
+- CGTMSE, official website: https://www.cgtmse.in/
+  Confirm current eligibility, guarantee coverage, and lender process.
+- MUDRA, official website: https://www.mudra.org.in/
+  Confirm current product categories, eligibility, and lender process.
+- Startup India, official website and scheme directory:
+  https://www.startupindia.gov.in/
+  Confirm current startup recognition rules, open schemes, and incubator availability.
+
+Research method and limitations:
+
+Public web search and browser review were performed on 16 October 2026. The review is
+selective, not an exhaustive crawl of the internet. Official scheme sites can be dynamic,
+temporarily inaccessible, or updated after this document date. Search-result snippets
+were used only to identify relevant primary disclosures; they are not a substitute for
+the underlying annual report, scheme notification, or lender confirmation. No private
+bank records, company internal sales records, interviews, or customer purchases were
+available for this document. Refresh the source register and verify all cited figures
+before submitting an application.
+
+End of document.

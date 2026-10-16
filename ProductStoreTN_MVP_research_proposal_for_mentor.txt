@@ -1,0 +1,297 @@
+MakeLifeEasy Technologies India Private Limited
+
+PROPOSAL FOR GUIDANCE
+Product Store TN: Lean MVP Research and Pilot Feasibility
+
+Prepared for: Subash R.
+Prepared by: Aravindh Raam Maharajan
+Date: 17 October 2026
+Proposed MVP prototype target: 16 December 2026
+Document status: Draft for academic and research-method feedback
+
+Dear Subash Sir,
+
+I would value your guidance on a small, evidence-led research study for Product Store TN
+before I proceed with broader market research or a live pilot.
+
+I am developing Product Store TN as a local-first product-discovery concept. The idea is
+to help people discover local shops and products, while allowing sellers to choose a
+delivery area they believe they can serve. The broader concept includes a basic free
+seller presence and a possible paid option for additional reach or tools. These are
+hypotheses to test, not demonstrated benefits or an established commercial model.
+
+The current public website describes the product as a concept in development. It does
+not have connected marketplace listings, orders, payments, or sales analytics. I will
+therefore distinguish research observations and intentions from actual seller adoption,
+transactions, and company revenue.
+
+1. Why I am seeking your guidance
+
+As the founder and sole person handling the technical work, including deployment, I am
+considering whether a focused research and prototype cycle can be completed by
+16 December 2026. I already own the makelifeeasy.co.in domain and the existing company
+website uses Cloudflare Pages Free. I would like to avoid building too broadly before
+understanding seller and shopper needs, while also creating useful evidence to guide
+the business team’s future decisions.
+
+I would appreciate your assessment of:
+
+- Whether the research questions and proposed methods are appropriate.
+- Whether the participant numbers and city-tier allocation are sufficient for
+  exploratory learning, and how they should be described.
+- Whether the MVP and timeline are achievable without compromising research quality,
+  participant consent, privacy, accessibility, or safety.
+- What additional evidence, analysis, or ethical review would be needed before a wider
+  study, a live commercial pilot, or any funding application.
+
+2. Proposed research objective
+
+Explore whether a small, deliberately selected group of shoppers can use a local-first
+prototype to discover relevant sellers, and whether a small group of sellers sees value
+in presenting shop and product information with control over the delivery area they
+choose to serve.
+
+The study will identify usability issues, operational needs, perceived value, concerns,
+and reasons participants may not use the concept. It is not designed to estimate the
+total Tamil Nadu market, prove demand, establish financial viability, or predict loan
+approval.
+
+3. Research questions for review
+
+1. How do shoppers in selected Tier 1, Tier 2, and Tier 3 cities currently discover
+   nearby shops and products?
+2. What information do shoppers need before contacting or buying from a local seller?
+3. Can participants complete a defined local-discovery task in the prototype, and what
+   barriers or misunderstandings arise?
+4. How do sellers currently receive customer enquiries and arrange fulfilment?
+5. What do sellers understand about a seller-selected delivery area, and what would make
+   that feature useful or impractical?
+6. Which proposed features, if any, would sellers consider paying for, and what evidence
+   would they require before making that decision?
+7. What operational, regulatory, privacy, or support issues must be resolved before a
+   commercial transaction is enabled?
+
+4. Proposed design for an initial exploratory cycle
+
+Geographic approach:
+
+Select named cities from the three tiers for research. Tier labels alone do not define
+seller size, customer behaviour, or delivery conditions; record the actual city and
+selection rationale. Research across selected cities does not mean the service is
+operational across Tamil Nadu.
+
+Seller participants:
+
+Two possible six-seller samples are offered for your guidance:
+
+Option A — 1 Tier 1 seller, 2 Tier 2 sellers, 3 Tier 3 sellers (6 total). This preserves
+my initial allocation and may expose varied cases, but it is not balanced. One seller
+cannot represent a city tier, and tier-level averages would not be meaningful.
+
+Option B — 2 sellers per tier (6 total). This is more balanced for descriptive
+comparison, but remains a small purposive sample and cannot support statewide or
+statistical claims.
+
+My provisional recommendation is Option B if comparing tiers is a central research
+question. If the main aim is low-cost problem discovery, Option A is also possible as
+long as every case is reported individually and not generalized to its tier. I will
+finalize the sample only after receiving your advice.
+
+Shopper participants:
+
+Proposed initial usability cohort: 5 shoppers in each selected tier (15 total). This is
+for exploratory interviews and prototype tasks only. It is not a representative consumer
+survey, a forecast of buyers, or proof of market demand. Please advise whether this is
+appropriate or whether the sample should be changed.
+
+Recruitment and participant records:
+
+Recruitment will be based on clear inclusion criteria and voluntary participation.
+Proposed records include the number invited, responses received, interviews completed,
+withdrawals, and unusable responses, each counted separately. Participants will be
+assigned IDs in the research record. Personal information, quotations, recordings, and
+images will not be published without appropriate consent. I will seek guidance on
+whether any additional institutional ethics review is needed, particularly if results
+may be published or presented as academic research.
+
+5. Proposed methods
+
+Stage 1 — Desk research:
+Review the product concept, local alternatives, public company disclosures, relevant
+official programme guidance, and applicable legal or operating questions. Keep a dated
+source register with links, metric definitions, reporting periods, and limitations.
+Prioritize primary sources and do not treat search-result snippets as final evidence.
+
+Stage 2 — Problem interviews:
+Conduct semi-structured interviews with the approved seller and shopper participants.
+Ask about actual recent behaviour, not only whether participants like the idea. Record
+disagreements, objections, and negative responses as well as positive feedback.
+
+Stage 3 — Prototype usability:
+Give participants consistent tasks, such as finding a relevant local shop or explaining
+how they would interpret a seller’s delivery area. Record task success, observed errors,
+questions, and time using a consistent method. Report raw counts with denominators.
+
+Stage 4 — Feasibility decision:
+Use the findings to recommend whether to revise the concept, build a narrow MVP, conduct
+more research, or pause. Do not run a paid transaction experiment until the company has
+reviewed seller consent, fulfilment, payment, tax, consumer protection, privacy, support,
+and dispute-handling requirements.
+
+6. Proposed MVP boundary and development feasibility
+
+I am the only full-stack developer currently working on this product. The two-month
+target may be achievable for a narrow prototype and a limited, monitored pilot if the
+existing work is reusable and the scope is controlled. It is not a promise that a
+production-scale marketplace, optimized for statewide use across all city tiers, will
+be ready by that date.
+
+Proposed first scope:
+
+- Mobile-friendly local discovery and a clear location selection.
+- A small set of seller-approved profiles and product examples.
+- Clear product and seller information.
+- A seller-selected delivery area presented as seller-provided information, not a
+  MakeLifeEasy delivery guarantee.
+- Basic accessibility, privacy, security, error handling, and research-event recording.
+
+Defer complex dispatch, automated payouts, advanced recommendations, extensive
+analytics, and statewide operations unless research and resources justify them. If the
+prototype has no connected orders or payments, describe it as a discovery/usability
+prototype, not a transactional marketplace.
+
+7. Commercial-model hypotheses to test
+
+The intended benefit should be expressed as improving local discovery and giving sellers
+more control over their shop identity and delivery choices. I should not claim that the
+product “eliminates the middleman”: a marketplace is also an intermediary. The research
+should test whether the concept reduces a specific discovery or operating friction, and
+whether that change matters to participants.
+
+The free seller offering might test basic discovery and a seller-controlled local
+delivery area. A possible paid offering could test willingness to pay for defined extra
+features such as wider-area visibility or useful seller tools. A paid plan must not be
+presented as guaranteeing sales.
+
+Free listing does not mean free delivery. The research should identify who arranges and
+pays for fulfilment, the actual cost, and responsibility for delays or failed delivery.
+I should not assume that Swiggy, Zomato, or Blinkit riders are available for independent
+orders; any such model would require confirmation of an appropriate service, terms,
+coverage, costs, and business arrangement. Seller-arranged delivery or pickup may be
+more practical hypotheses for the initial study.
+
+8. Evidence and reporting standards
+
+I will separate:
+
+- Observed actuals.
+- Participant opinions and stated intentions.
+- Research targets.
+- Projections and assumptions.
+- Unavailable information.
+
+I will not report an interview, prototype click, verbal interest, or letter of intent as
+a buyer or sale. If a lawful pilot later produces seller-direct purchases, I will report
+them separately from MakeLifeEasy platform revenue. Platform revenue will be reported
+only when the company actually earns it and records support it.
+
+Any published number will include its period, geography, definition, source, denominator,
+and whether it is exact, rounded, estimated, or a target. Small purposive samples will
+not be described as representative of Tamil Nadu or used to calculate unsupported
+statewide averages.
+
+9. Time and deployment-cost position
+
+The project target currently recorded for the MVP prototype is 16 December 2026. This is
+an estimate, not a guaranteed commercial launch date. The proposed sequence is:
+
+- Week 1: agree research questions, city selection, sample, consent process, metrics,
+  MVP boundary, and spending limit.
+- Weeks 2–3: conduct interviews and record exact participation counts.
+- Weeks 4–5: test and refine the prototype.
+- Weeks 6–8: implement only validated priorities, complete checks, and decide whether
+  a limited pilot is safe and appropriate.
+
+If readiness, legal review, or operating arrangements are incomplete, I will report
+research and prototype results rather than open transactions to meet a date.
+
+For the static research/usability prototype, my estimated additional deployment and
+hosting cost is ₹0 because I will perform the technical work myself, already own the
+domain, and plan to use the existing Cloudflare Pages Free setup. Domain renewal is
+separate; the current renewal amount and due date must be checked with the registrar.
+This estimate applies only to the static prototype and assumes the current provider
+terms and free-plan limits remain suitable.
+
+This ₹0 estimate does not cover a live marketplace backend, database, user accounts,
+orders, payments, backups, monitoring, or third-party delivery services. Those features
+are not included in the current prototype scope; I will not include an unsupported
+amount for them. Before enabling any such feature, I will define the technical and
+operational requirements, identify current provider prices, and prepare a separate
+itemized cost estimate.
+
+The previous working idea of a maximum ₹3,000 contribution relates to optional,
+out-of-pocket research activities (for example, travel or materials), not software
+development, domain purchase, or deployment. It is not a confirmed need or quote.
+Before requesting any contribution, I will determine whether these expenses are
+necessary, use existing devices and free tools first, and document any approved spending
+with receipts. No contribution is required for deployment of the static prototype under
+the assumptions above.
+
+10. Funding relevance and limits
+
+The purpose of this research is to improve product decisions and, if appropriate, build
+credible evidence for later business planning. It is not designed to justify the maximum
+government scheme limit. A future application would need a separate, itemized use-of-
+funds plan, company eligibility checks, verified primary evidence, financial records,
+and a credible repayment case. A loan, grant, equity investment, and credit guarantee
+are different instruments; scheme availability and lender decisions must be verified
+directly with the official administrator or eligible lender.
+
+No research result can guarantee government funding. The funding request, if any, should
+be based on documented eligible costs and repayment capacity, not on a scheme ceiling or
+an unverified sales forecast.
+
+11. Feedback requested
+
+Before I recruit participants or incur the proposed cost, may I ask for your guidance on
+the following?
+
+1. Are the research questions sufficiently focused and neutral?
+2. Which seller allocation is more appropriate: Option A (1 / 2 / 3) for exploratory
+   cases, or Option B (2 / 2 / 2) for a more balanced descriptive comparison?
+3. Is the proposed shopper cohort of 5 per tier (15 total) suitable for usability
+   testing, or should it be revised?
+4. Are the proposed interview and prototype-testing methods adequate? What consent,
+   privacy, or ethics review should be completed?
+5. Is the one-locality pilot boundary and MVP scope realistic for a single developer?
+6. What additional literature, official data, competitor evidence, or analysis should
+   be included before this becomes a fuller market study?
+7. Would you recommend that I proceed to the initial study after revising the plan in
+   line with your feedback?
+
+I will treat this as a request for guidance, not as an assumption that you have approved,
+supervised, or endorsed the study. If you are satisfied with the revised methodology,
+I would like to proceed with the approved first research stage, share the findings with
+you, and seek further guidance before expanding the research or running a live pilot.
+
+Thank you for considering the proposal.
+
+Respectfully,
+
+Aravindh Raam Maharajan
+Founder, CEO & CTO
+MakeLifeEasy Technologies India Private Limited
+
+12. Product and source context
+
+Public product context reviewed on 17 October 2026:
+https://www.makelifeeasy.co.in/
+
+The public materials describe Product Store TN as a local-first concept with seller-
+controlled delivery choices and possible future paid wider-reach features. They state
+that live marketplace listings and transactions are not connected. This proposal is
+based on that disclosed scope and contains no primary interview, transaction, or
+delivery-partner evidence. All sample sizes, schedule estimates, and budget figures in
+this document are proposed planning assumptions pending review and approval.
+
+End of proposal.

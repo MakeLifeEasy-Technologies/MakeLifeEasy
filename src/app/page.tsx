@@ -123,6 +123,11 @@ export default function Home() {
                   <dd>{productStoreProject.delivery}</dd>
                 </div>
               </dl>
+              <div className="behind-build-research">
+                <strong>Proposed research cohort · {productStoreProject.researchCohort.total} participants</strong>
+                <span>{productStoreProject.researchCohort.sellers} sellers and {productStoreProject.researchCohort.shoppers} shoppers across selected city tiers ({productStoreProject.researchCohort.sellersPerTier} sellers and {productStoreProject.researchCohort.shoppersPerTier} shoppers per tier).</span>
+                <span>Planned research targets only—not current users, sellers, or sales.</span>
+              </div>
             </article>
             <article className="behind-build-card behind-build-card-domain">
               <div className="behind-build-card-top">

@@ -1,0 +1,270 @@
+MakeLifeEasy Technologies India Private Limited
+Product Store TN
+Recommended Lean Research and MVP Pilot Strategy
+
+Decision note
+Prepared: 17 October 2026
+Planning horizon: to 16 December 2026
+Audience: Founders and business team
+Status: Recommendation for approval; proposed targets are not achieved results
+
+1. Recommendation in brief
+
+Test the Product Store TN concept with people and sellers from more than one Tamil Nadu
+city tier, but do not claim that a small sample validates the whole state or that the
+service is ready for statewide operations.
+
+The proposed seller allocation of Tier 1: 1, Tier 2: 2, Tier 3: 3 gives six useful
+exploratory seller cases at low cost. It can reveal practical differences and problems,
+but it is not a balanced comparison: each tier has a different sample size, and one
+seller cannot represent a tier. Keep this allocation if the immediate goal is to learn
+from a small number of varied sellers. If the explicit research question is to compare
+the three tiers, use two sellers per tier instead.
+
+Research the product across the selected tiers using the prototype and remote interviews.
+Keep any live commercial pilot limited to one locality where seller consent, fulfilment,
+customer support, and legal and payment arrangements can actually be managed. Expand
+operations only after that pilot produces reliable evidence.
+
+2. Product purpose and current evidence boundary
+
+Product Store TN is presented as a local-first product-discovery concept: people should
+be able to discover local shops and products, while sellers retain a say in the delivery
+area they can serve. The product materials also describe a possible wider-reach paid
+option and community features.
+
+The public company website currently describes planned concepts, not a live marketplace
+with connected listings, orders, payments, or sales analytics. Therefore, this document
+does not claim that Product Store TN has buyers, sales, operating sellers, or proven
+cost savings. Those can be reported only after they are measured and supported by records.
+
+The research question is not “Can we prove the entire business will succeed?” It is:
+
+“Can a small, clearly defined group of local shoppers discover relevant sellers more
+easily, and can those sellers maintain accurate listings and fulfil orders on terms they
+choose?”
+
+3. Seller research design
+
+Option A — recommended for low-cost exploration:
+
+- Tier 1: 1 seller.
+- Tier 2: 2 sellers.
+- Tier 3: 3 sellers.
+- Total: 6 seller interviews.
+
+Use this option to discover implementation needs and operational differences. Report
+each interview separately and describe the allocation as purposive, exploratory
+sampling. Do not calculate a tier-level average from one seller, claim that the sample
+represents all sellers in a tier, or treat participation as seller adoption.
+
+Option B — recommended only if direct tier comparison is a priority:
+
+- Tier 1: 2 sellers.
+- Tier 2: 2 sellers.
+- Tier 3: 2 sellers.
+- Total: 6 seller interviews.
+
+Equal counts make descriptive comparison easier, though six interviews still do not
+represent Tamil Nadu or establish statistical conclusions. Choose one option before
+recruitment and record why. Do not change the sample allocation after seeing results
+without documenting the change.
+
+For each seller, record the selected city and tier, business type, current discovery and
+order process, current delivery method, delivery limits, typical costs as voluntarily
+shared, product information needs, concerns, and response to the proposed free and paid
+features. Obtain consent before recording or quoting. Avoid collecting unnecessary
+personal or sensitive business information.
+
+4. Shopper research design
+
+For a small, low-cost first cycle, invite 5 shoppers in each tier:
+
+- Tier 1: 5 shoppers.
+- Tier 2: 5 shoppers.
+- Tier 3: 5 shoppers.
+- Total: 15 shopper interviews or prototype tests.
+
+This is a proposed usability and problem-discovery target, not a representative survey
+and not a forecast of buyers. If it is practical to increase to 10 per tier, record that
+as a separately approved sample target before recruitment. Do not present either sample
+as a Tamil Nadu-wide consumer average.
+
+Ask about actual recent behaviour: how the participant finds local products, how they
+contact a shop, what information they need before buying, how delivery is arranged, and
+what has caused a purchase to be abandoned. Then give the participant a defined task in
+the prototype, such as finding a relevant local shop. Record task completion, errors,
+questions, and time using the same method for each participant.
+
+Keep the denominators visible. For example, “4 of 5 participants completed the task”
+is a sample observation; it is not a statewide success rate.
+
+5. MVP boundary for a single developer
+
+The two-month window can support a focused prototype and possibly a monitored,
+limited-area pilot if the core is already well advanced and the scope remains controlled.
+It is not a credible commitment to build and optimize statewide marketplace operations
+across all city tiers, delivery networks, payment flows, subscriptions, analytics, and
+support as a single developer.
+
+Prioritize:
+
+1. A clear seller profile and a small set of seller-approved product listings.
+2. Local discovery that works on mobile and makes the selected location understandable.
+3. Accurate seller identity, product details, availability, and a clear contact or
+   purchase path.
+4. A seller-selected service area, displayed as a seller-provided limit rather than a
+   delivery guarantee from MakeLifeEasy.
+5. Basic accessibility, privacy, security, error handling, and operational monitoring.
+6. A simple way to capture consented research events and export exact counts.
+
+Defer until validated:
+
+- Statewide live operations and onboarding at scale.
+- Automated dispatch, delivery tracking, payouts, and complex fulfilment integrations.
+- Advanced recommendation systems, loyalty mechanics, and extensive analytics.
+- Paid plans until sellers have seen a clear feature definition and shown willingness to
+  pay through a documented test.
+
+If the first release has no connected ordering and payment capability, call it a
+discovery/usability prototype or pilot—not a transactional marketplace.
+
+6. Delivery and intermediary hypothesis
+
+The promise should not be “eliminate the middleman.” A marketplace is itself an
+intermediary. A more accurate hypothesis is that Product Store TN may improve local
+discovery and give sellers more control over shop identity, delivery choices, and
+customer contact. Research whether that reduces a specific seller cost or friction; do
+not claim savings before measuring them.
+
+The proposed free plan could test basic discovery and a seller-selected local delivery
+area. A paid plan could later test willingness to pay for defined additional features,
+such as wider-area visibility or useful seller tools. A paid subscription must not imply
+guaranteed orders or sales.
+
+Free listing is not the same as free delivery. For each possible fulfilment model, record
+who arranges delivery, who pays, what it costs, who is responsible for late or failed
+delivery, and how customer support works. Test seller-arranged delivery and customer
+pickup first where appropriate. Consider a local courier only after confirming real
+availability, terms, cost, and service responsibility.
+
+Do not assume Swiggy, Zomato, or Blinkit riders can fulfil independent marketplace
+orders. Their delivery networks are not automatically available for this purpose.
+Any such use requires confirmation of a suitable service and business agreement,
+including responsibility, pricing, coverage, and applicable terms.
+
+7. Research-to-pilot sequence
+
+Week 1 — Freeze the plan:
+Choose the six-seller allocation, select specific cities and one pilot locality, define
+the research questions, interview scripts, consent language, event definitions, spending
+cap, and prototype scope.
+
+Weeks 2–3 — Conduct discovery:
+Complete the targeted seller and shopper interviews. Record invitations, responses,
+completed sessions, withdrawals, and reasons for non-participation as separate counts.
+Keep negative feedback and failed tasks.
+
+Weeks 4–5 — Test the prototype:
+Run consistent tasks with participants from the selected tiers. Fix the most common
+blocking usability issues. Do not treat clicks, interest, or test completion as sales.
+
+Weeks 6–8 — Build and assess:
+Implement only the validated high-priority features. Test mobile behaviour, accessibility,
+privacy, security, data handling, and support procedures. Decide whether the one-locality
+pilot is ready. If operational or legal prerequisites are incomplete, continue testing
+the prototype rather than opening transactions.
+
+The date target is not a reason to skip testing or compliance work. Update the target if
+scope, participant availability, or technical findings require it.
+
+8. Low-cost spending discipline
+
+If requesting up to ₹3,000 from a family member, present it as a maximum proposed
+research contribution, not an investment with a promised return and not a guarantee of
+government funding. Ask only if the person is comfortable and can afford to contribute;
+accept a refusal without pressure.
+
+Suggested maximum allocation:
+
+- Local travel for agreed seller visits: ₹1,200.
+- Mobile data and essential calls: ₹400.
+- Printing or basic consent/testing materials: ₹200.
+- Necessary prototype-test supplies: ₹400.
+- Reserve, spend only with prior agreement and receipts: ₹800.
+- Maximum total: ₹3,000.
+
+These are planning caps, not supplier quotations. Use existing devices and free tools
+first; leave unused money unspent. Keep receipts and a simple dated expenditure ledger.
+Do not use the research contribution for advertising or unapproved feature work.
+
+9. Commercial evidence and reporting
+
+Report actuals, targets, and assumptions in separate columns or sections. At minimum,
+track:
+
+- Sellers invited, interviewed, agreeing to test, and actually publishing an approved
+  listing.
+- Shoppers invited, interviewed, completing a usability task, contacting a seller, and
+  completing a verified purchase.
+- Completed paid transactions, cancellations, returns/refunds, and repeat buyers.
+- Seller-direct sales and MakeLifeEasy platform revenue as different measures.
+- Amounts for gross transaction value, seller proceeds, platform fees, delivery,
+  discounts, refunds, and taxes separately.
+
+A seller-direct sale is not company platform revenue. A click, message, expression of
+interest, mock listing, or unpaid reservation is not a completed paid order. Reconcile
+any reported paid transaction to reliable evidence with appropriate consent. If the
+platform earns no fee, report platform revenue as ₹0 for that transaction.
+
+For each reported count or amount, state the date range, geography, definition, sample
+size, source, and whether the figure is an observed actual, a target, a projection, or
+unavailable. Use exact integer counts when records support them; do not manufacture
+precision from estimates or thresholds.
+
+10. Funding-readiness perspective
+
+Research can strengthen a funding application by showing a defined problem, a tested
+prototype, documented user feedback, transparent costs, a realistic use-of-funds plan,
+and a credible repayment approach. It cannot guarantee a government loan, establish
+eligibility by itself, or justify asking for the maximum scheme ceiling.
+
+Before applying, have the business team confirm current scheme availability and
+eligibility directly with the official administrator, incubator, or eligible lender.
+Separate loans, credit guarantees, grants, and equity; a credit guarantee is not a
+direct cash award to the company. Build any request from an itemized, necessary budget
+and evidence of repayment capacity. Have the company's accountant and appropriate
+advisers review financial and compliance materials.
+
+11. Decision requested from the business team
+
+Approve or amend these items before recruitment:
+
+- Seller allocation: Option A (1 / 2 / 3) for exploration, or Option B (2 / 2 / 2) for
+  descriptive tier comparison.
+- Shopper target: 5 per tier (15 total) for the first low-cost cycle.
+- Named cities and the single locality, if any, where a live pilot could operate.
+- Whether the first MVP is a discovery/usability pilot or a transactional pilot.
+- The maximum ₹3,000 research spend and the person responsible for receipts.
+- The evidence owner responsible for interview records, metric definitions, and the
+  final research summary.
+
+Do not describe the research targets as completed work until the participant and
+transaction records exist.
+
+12. Basis and limitations
+
+This is a strategy recommendation based on the Product Store TN concept and disclosures
+on MakeLifeEasy's public website, reviewed on 17 October 2026:
+https://www.makelifeeasy.co.in/
+
+The public materials describe a local-first discovery concept, seller-controlled
+delivery choices, and future paid wider-reach possibilities, while stating that live
+marketplace listings and transactions are not connected. No primary sales records,
+seller interviews, delivery agreements, or participant results were supplied for this
+recommendation. The cohort sizes, budget allocation, and calendar are proposed planning
+choices, not external market statistics or verified outcomes. Confirm applicable
+consumer, tax, privacy, payments, and delivery requirements with qualified advisers
+before conducting a live commercial pilot.
+
+End of document.

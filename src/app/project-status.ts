@@ -9,6 +9,13 @@ export const productStoreProject = {
   leadFocus: "Project lead · Full-stack product engineering",
   delivery: `Estimated MVP prototype delivery: ${productStoreTargetDate}`,
   targetDate: productStoreTargetDate,
+  researchCohort: {
+    sellers: 6,
+    sellersPerTier: 2,
+    shoppers: 15,
+    shoppersPerTier: 5,
+    total: 21,
+  },
   mentorName: "Subash R.",
   mentorProfile:
     "https://scholar.google.com/citations?user=LxUecAEAAAAJ&hl=en",
