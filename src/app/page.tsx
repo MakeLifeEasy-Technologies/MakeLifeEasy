@@ -55,6 +55,7 @@ export default function Home() {
           <p className="store-company-attribution">MakeLifeEasy Technologies India Private Limited · Technology startup</p>
           <div className="store-eyebrow"><span /> COMPANY PORTFOLIO</div>
           <h1>We turn ideas<br />into useful<br /><em>technology products.</em></h1>
+          <p className="store-hero-bharat-tagline">Inspired by Bharat. Building for everyday progress.</p>
           <p>
             <strong className="store-hero-promise">An early-stage technology company building products around everyday needs.</strong>
             Product Store TN is our first project, and DomainBridge AI is an early-stage second concept. IdeaStore remains a future concept. This website introduces our company, the ideas behind our products, and the work in progress.
@@ -73,7 +74,6 @@ export default function Home() {
           <div className="company-purpose-intro">
             <div className="store-eyebrow"><span /> OUR MISSION &amp; VISION</div>
             <h2 id="company-purpose-title">Technology with purpose.<br /><em>Opportunity for everyone.</em></h2>
-            <p className="company-purpose-tagline">Inspired by Bharath. Building for everyday progress.</p>
             <p>
               Rooted in Tamil Nadu and connected to the wider India, we want progress to feel
               practical, inclusive, and shaped by the people it serves.

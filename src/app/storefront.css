@@ -17,6 +17,7 @@
 .store-eyebrow>span{width:21px;height:1px;background:#789273}
 .store-hero h1{margin:22px 0 0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(48px,6vw,74px);font-weight:400;letter-spacing:-.06em;line-height:.99}
 .store-hero h1 em,.store-section-heading h2 em,.community-heading h2 em,.inventstore-copy h2 em,.leaderboard-layout h2 em{color:#728d70;font-weight:400}
+.store-hero-copy>p.store-hero-bharat-tagline{margin:16px 0 0;color:#526f58;font-family:var(--font-display);font-size:clamp(18px,2vw,22px);font-style:italic;line-height:1.4}
 .store-hero-copy>p{max-width:440px;margin:22px 0 0;color:#737970;font-size:13px;line-height:1.9}
 .store-hero-copy>p .store-hero-promise{display:block;margin-bottom:7px;color:#3d5742;font-family:Georgia,"Times New Roman",serif;font-size:clamp(17px,2vw,21px);font-weight:400;letter-spacing:-.025em;line-height:1.35}
 .store-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:23px;margin-top:27px}
@@ -74,8 +75,6 @@
 .company-purpose-intro h2{max-width:490px;margin:15px 0 0;color:#304034;font-family:var(--font-display);font-size:clamp(32px,4vw,45px);font-weight:400;letter-spacing:-.045em;line-height:1.12}
 .company-purpose-intro h2 em{color:#728d70;font-weight:400}
 .company-purpose-intro>p{max-width:430px;margin:13px 0 0;color:#70786e;font-size:15px;line-height:1.75}
-.company-purpose-intro>.company-purpose-tagline{margin-top:17px;color:#526f58;font-family:var(--font-display);font-size:18px;font-style:italic;line-height:1.4}
-.store-homepage .company-purpose-intro>.company-purpose-tagline{font-size:18px}
 .company-purpose-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
 .company-purpose-cards article{padding:21px;border:1px solid #e2e6dc;border-radius:5px;background:rgba(255,255,255,.82)}
 .company-purpose-cards article>span{color:#829079;font-size:9px;font-weight:700;letter-spacing:.13em}
