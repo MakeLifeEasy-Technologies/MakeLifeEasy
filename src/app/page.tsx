@@ -202,6 +202,50 @@ export default function Home() {
         </div>
       </section>
 
+      <section aria-labelledby="wisdom-title" className="wisdom-section">
+        <div className="page-shell">
+          <div className="wisdom-heading">
+            <div>
+              <div className="store-eyebrow"><span /> TIMELESS WORDS · THOUGHTFUL WORK</div>
+              <h2 id="wisdom-title">Wisdom for the work ahead.</h2>
+            </div>
+            <p>Two reflections on considered action and the courage to begin again.</p>
+          </div>
+          <div className="wisdom-grid">
+            <article className="wisdom-card">
+              <div className="wisdom-card-top">
+                <span>திருக்குறள் · 467</span>
+                <svg aria-hidden="true" fill="none" viewBox="0 0 88 64">
+                  <path d="M9 10h70M9 27h70M9 44h70M9 61h70M12 7v53M31 7v53M50 7v53M69 7v53" />
+                  <path d="m15 49 18-12 13 5 27-23M62 19h11v11" />
+                </svg>
+              </div>
+              <blockquote lang="ta">எண்ணித் துணிக கருமம் துணிந்தபின் எண்ணுவம் என்பது இழுக்கு.</blockquote>
+              <p><strong>English</strong> Think before you act; to say “we’ll think after beginning” is folly.</p>
+              <p lang="ta"><strong>தமிழ்</strong> செயலைத் தொடங்கும் முன் நன்கு சிந்தித்துத் திட்டமிட வேண்டும்; தொடங்கிய பின் யோசிப்போம் என்பது இழுக்கு.</p>
+              <span className="wisdom-visual-note">Illustration idea · A considered route drawn over a blueprint grid.</span>
+            </article>
+            <article className="wisdom-card">
+              <div className="wisdom-card-top">
+                <span>भगवद्गीता · २.३</span>
+                <svg aria-hidden="true" fill="none" viewBox="0 0 88 64">
+                  <path d="M8 53h72M16 53a28 28 0 0 1 56 0M44 11v8M15 24l6 6M73 24l-6 6M8 42h9M71 42h9" />
+                  <path d="m37 50 7-13 7 13M44 37v-9" />
+                </svg>
+              </div>
+              <blockquote lang="sa">
+                क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते ।
+                क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परन्तप ॥
+              </blockquote>
+              <span className="wisdom-source">Bhagavad Gita · Chapter 2, Verse 3</span>
+              <p><strong>English</strong> A call to face discouragement with courage and rise to purposeful action.</p>
+              <p lang="ta"><strong>தமிழ்</strong> மனத்தளர்ச்சிக்கு இடம் கொடுக்காமல், துணிவுடன் எழுந்து நோக்கமுள்ள செயலில் ஈடுபட வேண்டும்.</p>
+              <span className="wisdom-visual-note">Illustration idea · A quiet dawn horizon with a path rising toward the light.</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section aria-labelledby="mentor-network-title" className="store-overview mentor-network-section">
         <div className="store-section-heading">
           <div>
