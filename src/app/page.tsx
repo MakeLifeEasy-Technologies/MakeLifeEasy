@@ -35,6 +35,7 @@ export default function Home() {
         </a>
         <nav aria-label="Main navigation" className="store-nav">
           <a href="#projects">Our projects</a>
+          <a href="#our-team">Our team</a>
           <Link href="/how-we-differ">How we differ</Link>
           <a href="#why-product-store">Product Store TN</a>
           <a href="#domainbridge">DomainBridge AI</a>
@@ -199,6 +200,47 @@ export default function Home() {
             available. See each project for its current stage and what is still being explored.
             <Link href="/how-we-differ"> How we differ <span aria-hidden="true">↗</span></Link>
           </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="our-team-title" className="home-team-section" id="our-team">
+        <div className="page-shell">
+          <div className="home-team-heading">
+            <div>
+              <div className="store-eyebrow"><span /> THE PEOPLE BUILDING MAKELIFEEASY</div>
+              <h2 id="our-team-title">A founding team, building with purpose.</h2>
+            </div>
+            <p>
+              We are an early-stage company shaped by entrepreneurial, technical, and business
+              leadership—with a wider circle of mentors and collaborators supporting the journey.
+            </p>
+          </div>
+          <div className="home-team-grid">
+            <article>
+              <span>FOUNDING LEADERSHIP</span>
+              <h3>Aravindh Raam M.</h3>
+              <strong>Founder, CEO &amp; CTO</strong>
+              <p>
+                Leads the company’s direction and technology, bringing ideas from real-world
+                needs toward thoughtful product concepts and prototypes.
+              </p>
+            </article>
+            <article>
+              <span>FOUNDING LEADERSHIP</span>
+              <h3>Co-Founder</h3>
+              <strong>Business Head</strong>
+              <p>
+                Helps shape MakeLifeEasy’s business direction as the founding team develops its
+                early projects.
+              </p>
+            </article>
+          </div>
+          <div className="home-team-support">
+            <p><strong>Supported by 10+ mentors.</strong> Their guidance is distinct from the company’s employee and founding-team roles.</p>
+            <Link className="store-secondary-link" href="/about#about-people-title">
+              More about our people <span aria-hidden="true">↗</span>
+            </Link>
+          </div>
         </div>
       </section>
 

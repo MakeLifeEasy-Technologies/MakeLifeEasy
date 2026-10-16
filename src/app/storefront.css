@@ -120,6 +120,20 @@
 .why-us-note{max-width:950px;margin:19px 0 0;color:#7b8178;font-size:12px;line-height:1.75}
 .why-us-note a{display:inline-flex;align-items:center;gap:5px;margin-left:5px;color:#435d49;font-weight:650}
 .why-us-note a:hover{color:#7b926d}
+.home-team-section{padding-block:clamp(52px,6vw,70px);border-top:1px solid #e9ebe4;background:#f7f8f4}
+.home-team-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.home-team-heading h2{max-width:650px;margin:12px 0 0;color:#304034;font-family:var(--font-display);font-size:clamp(29px,3.5vw,40px);font-weight:400;letter-spacing:-.04em;line-height:1.15}
+.home-team-heading>p{max-width:440px;margin:0 0 3px;color:#737970;font-size:14px;line-height:1.7}
+.home-team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.home-team-grid article{padding:20px 21px;border:1px solid #e2e6dc;border-radius:5px;background:#fff}
+.home-team-grid article>span{color:#829079;font-size:9px;font-weight:700;letter-spacing:.11em}
+.home-team-grid h3{margin:11px 0 0;color:#344237;font-family:var(--font-display);font-size:23px;font-weight:400;letter-spacing:-.025em}
+.home-team-grid article>strong{display:block;margin-top:3px;color:#526b57;font-size:13px;font-weight:650}
+.home-team-grid article>p{max-width:600px;margin:10px 0 0;color:#737970;font-size:13px;line-height:1.7}
+.home-team-support{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:15px;padding:15px 18px;border-left:3px solid #789273;background:#eef2ea}
+.home-team-support p{margin:0;color:#687166;font-size:12px;line-height:1.7}
+.home-team-support p strong{color:#3c5441}
+.home-team-support .store-secondary-link{flex:0 0 auto}
 .wisdom-section{padding-block:clamp(50px,6vw,68px);background:#fff}
 .wisdom-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
 .wisdom-heading h2{margin:12px 0 0;color:#304034;font-family:var(--font-display);font-size:clamp(29px,3.5vw,40px);font-weight:400;letter-spacing:-.04em;line-height:1.15}
@@ -647,6 +661,9 @@
 .store-homepage .why-us-note{font-size:13px}
 .store-homepage .wisdom-heading>p{font-size:15px}
 .store-homepage .wisdom-card p{font-size:14px;line-height:1.7}
+.store-homepage .home-team-heading>p{font-size:15px;line-height:1.75}
+.store-homepage .home-team-grid article>p{font-size:14px;line-height:1.75}
+.store-homepage .home-team-support p{font-size:13px}
 .store-homepage .store-feature-card h3{font-size:22px}
 .store-homepage .store-feature-card p,.store-homepage .community-card p,.store-homepage .community-card ul{font-size:15px;line-height:1.75}
 .store-homepage .community-card-label{font-size:10px}
@@ -687,6 +704,8 @@
 @media(max-width:600px){.why-us-grid{grid-template-columns:1fr}.why-us-grid article{padding:18px}}
 @media(max-width:760px){.wisdom-heading{align-items:flex-start;flex-direction:column;gap:12px}.wisdom-grid{grid-template-columns:1fr}}
 @media(max-width:520px){.wisdom-card{padding:17px}.wisdom-card blockquote{font-size:18px}.wisdom-card blockquote[lang="sa"]{font-size:19px}}
+@media(max-width:760px){.home-team-heading{align-items:flex-start;flex-direction:column;gap:12px}.home-team-support{align-items:flex-start;flex-direction:column;gap:9px}}
+@media(max-width:600px){.home-team-grid{grid-template-columns:1fr}.home-team-grid article{padding:18px}}
 @media(max-width:900px){.company-purpose-layout{grid-template-columns:1fr;gap:23px}.company-purpose-intro h2{max-width:650px}.company-purpose-intro>p{max-width:650px}}
 @media(max-width:600px){.company-purpose-cards{grid-template-columns:1fr}.company-purpose-cards article{padding:18px}}
 @media(max-width:520px){.store-homepage .store-nav{gap:18px}.store-homepage .store-hero-copy>p{font-size:16px}.store-homepage .store-hero-copy>p .store-hero-promise{font-size:20px}.store-homepage .founder-story-section{padding-block:54px}.store-homepage .founder-story-copy>p{font-size:16px}.store-homepage .founder-product-approach{padding:16px}.store-homepage .founder-story-portrait{aspect-ratio:4 / 5}.store-homepage .founder-story-portrait figcaption{right:16px;bottom:16px;left:16px}.store-homepage .store-footer-bottom{align-items:flex-start;flex-direction:column}.store-homepage .store-footer-bottom span:last-child{text-align:left}}
