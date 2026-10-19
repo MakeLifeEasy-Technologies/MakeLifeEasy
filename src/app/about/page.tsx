@@ -6,14 +6,15 @@ import { domainBridgeProject, productStoreProject } from "../project-status";
 export const metadata: Metadata = {
   title: "About Us — MakeLifeEasy India Private Limited",
   description:
-    "Learn about MakeLifeEasy India Private Limited, its product work, and the current status of ProductStore TN and DomainBridge AI.",
+    "Learn about MakeLifeEasy India Private Limited, its product work, and the current status of its projects.",
 };
 
 const futureProjects = [
-  { number: "03", name: "Resto", description: "A specialised AI billing app for iOS." },
-  { number: "04", name: "IdeaStoreTN", description: "A planned platform concept for collecting and developing ideas." },
-  { number: "05", name: "CleverFox AI Domain Model", description: "A planned AI domain model focused on fluid mechanics and related mathematics." },
-  { number: "06", name: "NeverMind AI Business Office Suite", description: "A planned AI business office suite." },
+  { number: "03", name: "TraceForge Edge AI", description: "A planned automotive AI device monitoring and benchmarking platform." },
+  { number: "04", name: "Resto", description: "A specialised AI billing app for iOS." },
+  { number: "05", name: "IdeaStoreTN", description: "A planned platform concept for collecting and developing ideas." },
+  { number: "06", name: "CleverFox AI Domain Model", description: "A planned AI domain model focused on fluid mechanics and related mathematics." },
+  { number: "07", name: "NeverMind AI Business Office Suite", description: "A planned AI business office suite." },
 ];
 
 export default function AboutPage() {
@@ -60,7 +61,7 @@ export default function AboutPage() {
             <p className="about-northstar-quote">Two projects in progress.</p>
             <p className="about-northstar-copy">ProductStore TN is founder-led. DomainBridge AI is a team project.</p>
             <div className="about-build-loop"><span>ProductStore TN</span><i aria-hidden="true">·</i><span>DomainBridge AI</span></div>
-            <span className="about-northstar-caption">FOUR MORE CONCEPTS PLANNED</span>
+            <span className="about-northstar-caption">FIVE PROJECTS PLANNED</span>
           </aside>
         </div>
       </section>

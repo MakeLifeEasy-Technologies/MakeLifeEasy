@@ -6,14 +6,15 @@ import { domainBridgeProject, productStoreProject } from "../project-status";
 export const metadata: Metadata = {
   title: "Project Scope — MakeLifeEasy India Private Limited",
   description:
-    "Current project status for MakeLifeEasy India Private Limited: two projects in progress and four planned concepts.",
+    "Current project status for MakeLifeEasy India Private Limited: two projects in progress and five planned concepts.",
 };
 
 const plannedProjects = [
-  { number: "03", name: "Resto", description: "Specialised AI billing for iOS." },
-  { number: "04", name: "IdeaStoreTN", description: "A concept for community ideas and makers." },
-  { number: "05", name: "CleverFox AI Domain Model", description: "Fluid mechanics and related mathematics." },
-  { number: "06", name: "NeverMind AI Business Office Suite", description: "A planned AI business office suite." },
+  { number: "03", name: "TraceForge Edge AI", description: "Automotive AI device monitoring and benchmark runs." },
+  { number: "04", name: "Resto", description: "Specialised AI billing for iOS." },
+  { number: "05", name: "IdeaStoreTN", description: "A concept for community ideas and makers." },
+  { number: "06", name: "CleverFox AI Domain Model", description: "Fluid mechanics and related mathematics." },
+  { number: "07", name: "NeverMind AI Business Office Suite", description: "A planned AI business office suite." },
 ];
 
 export default function ProjectScopePage() {
@@ -81,8 +82,8 @@ export default function ProjectScopePage() {
         <div className="page-shell">
           <div className="idea-route-section-heading">
             <div>
-              <div className="store-eyebrow"><span /> PLANNED</div>
-              <h2 id="planned-projects-title">Planned projects</h2>
+              <div className="store-eyebrow"><span /> PLANNED RELEASES</div>
+              <h2 id="planned-projects-title">Release order</h2>
             </div>
             <p>These planned projects are not currently in development.</p>
           </div>

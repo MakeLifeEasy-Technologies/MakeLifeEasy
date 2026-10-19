@@ -7,10 +7,11 @@ import StoreMotion from "./components/store-motion";
 const projects = [
   { number: "01", name: "ProductStore TN", description: "Local product discovery across Tamil Nadu.", status: "In progress", label: "Founder-led · Dream project" },
   { number: "02", name: "DomainBridge AI", description: "AI for business workflows.", status: "In progress", label: "Team project" },
-  { number: "03", name: "Resto", description: "AI billing for iOS.", status: "Planned" },
-  { number: "04", name: "IdeaStoreTN", description: "A home for ideas.", status: "Planned" },
-  { number: "05", name: "CleverFox AI Domain Model", description: "Fluid mechanics and mathematical modelling.", status: "Planned" },
-  { number: "06", name: "NeverMind AI Business Office Suite", description: "An AI business office suite.", status: "Planned" },
+  { number: "03", name: "TraceForge Edge AI", description: "Automotive AI device monitoring and benchmark runs.", status: "Planned", label: "Founder-led · Dream project" },
+  { number: "04", name: "Resto", description: "AI billing for iOS.", status: "Planned" },
+  { number: "05", name: "IdeaStoreTN", description: "A home for ideas.", status: "Planned" },
+  { number: "06", name: "CleverFox AI Domain Model", description: "Fluid mechanics and mathematical modelling.", status: "Planned" },
+  { number: "07", name: "NeverMind AI Business Office Suite", description: "An AI business office suite.", status: "Planned" },
 ];
 const currentProjects = projects.filter((project) => project.status === "In progress");
 const plannedProjects = projects.filter((project) => project.status === "Planned");
@@ -21,26 +22,29 @@ function ProjectTechArt({ number }: { number: string }) {
       <svg className="portfolio-tech-icon" viewBox="0 0 40 40">
         {number === "01" && <><path d="M7 17h26v17H7zM5 17l3-9h24l3 9"/><path d="M5 17c0 4 6 4 6 0 0 4 6 4 6 0 0 4 6 4 6 0 0 4 6 4 6 0 0 4 6 4 6 0"/><path d="M13 24h7v10h-7zM24 23h5v5h-5z"/></>}
         {number === "02" && <><circle cx="20" cy="8" r="3"/><circle cx="9" cy="28" r="3"/><circle cx="31" cy="28" r="3"/><circle cx="20" cy="20" r="3"/><path d="m18 11-7 14m11-14 7 14M12 28h16m-8-5v-3"/><path d="M26 7h8v7"/></>}
-        {number === "03" && <><rect x="11" y="4" width="18" height="32" rx="3"/><path d="M16 9h8m-8 7h8m-8 5h4m-4 9h8"/><path d="m25 23 2 2 4-5"/></>}
-        {number === "04" && <><path d="M20 5a11 11 0 0 0-6 20c2 2 3 3 3 5h7c0-2 1-3 3-5a11 11 0 0 0-7-20zM17 34h6m-5-4h4"/><path d="M20 1v2M5 7l2 2m26-2-2 2M3 20h3m28 0h3"/></>}
-        {number === "05" && <><path d="M5 12c8-8 22-8 30 0M5 20c8-8 22-8 30 0M5 28c8-8 22-8 30 0"/><path d="m13 8 3 4-4 2m12-6-3 4 4 2m-12 9 3 4-4 2m12-6-3 4 4 2"/><circle cx="20" cy="20" r="2"/></>}
-        {number === "06" && <><rect x="5" y="7" width="30" height="27" rx="3"/><path d="M5 14h30M11 11h1m4 0h1m4 0h1"/><rect x="10" y="19" width="8" height="10" rx="1"/><rect x="22" y="19" width="8" height="4" rx="1"/><path d="M22 27h8m-8 3h6"/></>}
+        {number === "03" && <><rect x="11" y="11" width="18" height="18" rx="3"/><path d="M16 16h8v8h-8zM16 4v7m8-7v7m-8 18v7m8-7v7M4 16h7m18 0h7M4 24h7m18 0h7"/></>}
+        {number === "04" && <><rect x="11" y="4" width="18" height="32" rx="3"/><path d="M16 9h8m-8 7h8m-8 5h4m-4 9h8"/><path d="m25 23 2 2 4-5"/></>}
+        {number === "05" && <><path d="M20 5a11 11 0 0 0-6 20c2 2 3 3 3 5h7c0-2 1-3 3-5a11 11 0 0 0-7-20zM17 34h6m-5-4h4"/><path d="M20 1v2M5 7l2 2m26-2-2 2M3 20h3m28 0h3"/></>}
+        {number === "06" && <><path d="M5 12c8-8 22-8 30 0M5 20c8-8 22-8 30 0M5 28c8-8 22-8 30 0"/><path d="m13 8 3 4-4 2m12-6-3 4 4 2m-12 9 3 4-4 2m12-6-3 4 4 2"/><circle cx="20" cy="20" r="2"/></>}
+        {number === "07" && <><rect x="5" y="7" width="30" height="27" rx="3"/><path d="M5 14h30M11 11h1m4 0h1m4 0h1"/><rect x="10" y="19" width="8" height="10" rx="1"/><rect x="22" y="19" width="8" height="4" rx="1"/><path d="M22 27h8m-8 3h6"/></>}
       </svg>
       <svg className="portfolio-tech-icon" viewBox="0 0 40 40">
         {number === "01" && <><path d="M20 35s12-11 12-20a12 12 0 1 0-24 0c0 9 12 20 12 20z"/><circle cx="20" cy="15" r="4"/><path d="M6 34h28"/></>}
         {number === "02" && <><rect x="8" y="6" width="24" height="29" rx="3"/><path d="M14 13h12m-12 6h7m-7 8h12"/><path d="m24 23 2 2 5-6"/></>}
-        {number === "03" && <><path d="M12 5h16v30H12z"/><path d="M16 12h8m-8 5h8m-8 5h4m-8 5h8m-8 4h8"/><path d="M8 9v25h14"/></>}
-        {number === "04" && <><circle cx="12" cy="12" r="4"/><circle cx="28" cy="12" r="4"/><circle cx="20" cy="28" r="4"/><path d="m16 14 3 10m5-10-3 10m-5-12h8"/></>}
-        {number === "05" && <><path d="M5 12c8-7 22-7 30 0M5 20c8-7 22-7 30 0M5 28c8-7 22-7 30 0"/><path d="m13 8 3 4-4 2m12-6-3 4 4 2m-12 8 3 4-4 2m12-6-3 4 4 2"/><circle cx="20" cy="20" r="3"/></>}
-        {number === "06" && <><rect x="6" y="8" width="28" height="25" rx="3"/><path d="M6 15h28m-21-3h1m4 0h1m4 0h1"/><path d="M12 21h5v7h-5zm10 0h7m-7 4h7m-7 3h5"/></>}
+        {number === "03" && <><circle cx="12" cy="12" r="4"/><circle cx="28" cy="12" r="4"/><circle cx="20" cy="28" r="4"/><path d="m16 14 3 10m5-10-3 10m-5-12h8"/></>}
+        {number === "04" && <><path d="M12 5h16v30H12z"/><path d="M16 12h8m-8 5h8m-8 5h4m-8 5h8m-8 4h8"/><path d="M8 9v25h14"/></>}
+        {number === "05" && <><path d="M20 5a11 11 0 0 0-6 20c2 2 3 3 3 5h7c0-2 1-3 3-5a11 11 0 0 0-7-20zM17 34h6m-5-4h4"/><path d="M20 1v2M5 7l2 2m26-2-2 2M3 20h3m28 0h3"/></>}
+        {number === "06" && <><path d="M5 12c8-7 22-7 30 0M5 20c8-7 22-7 30 0M5 28c8-7 22-7 30 0"/><path d="m13 8 3 4-4 2m12-6-3 4 4 2m-12 8 3 4-4 2m12-6-3 4 4 2"/><circle cx="20" cy="20" r="3"/></>}
+        {number === "07" && <><rect x="6" y="8" width="28" height="25" rx="3"/><path d="M6 15h28m-21-3h1m4 0h1m4 0h1"/><path d="M12 21h5v7h-5zm10 0h7m-7 4h7m-7 3h5"/></>}
       </svg>
       <svg className="portfolio-tech-icon" viewBox="0 0 40 40">
         {number === "01" && <><rect x="5" y="7" width="30" height="25" rx="3"/><path d="M5 14h30M11 11h1m4 0h1m4 0h1M12 20h7m-7 5h4m8-4 3-3 4 4"/><path d="M16 32v4m8-4v4m-11 0h14"/></>}
         {number === "02" && <><path d="M5 20h8m14 0h8M20 5v8m0 14v8"/><circle cx="20" cy="20" r="7"/><circle cx="5" cy="20" r="2"/><circle cx="35" cy="20" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="20" cy="35" r="2"/><path d="m17 20 2 2 4-5"/></>}
-        {number === "03" && <><path d="M8 12h24v19H8zM12 8h16M14 16v11m6-11v11m6-11v11"/><path d="M5 35h30"/></>}
-        {number === "04" && <><path d="M20 5 33 13v14l-13 8L7 27V13z"/><path d="m14 21 4 4 8-10"/><circle cx="20" cy="20" r="14"/></>}
-        {number === "05" && <><path d="M5 11c8 0 8 18 16 18s8-18 14-18M5 20c6 0 8 9 16 9s10-9 14-9M5 29c8 0 8-18 16-18s8 18 14 18"/><circle cx="20" cy="20" r="2.5"/></>}
-        {number === "06" && <><path d="M7 32V8m0 24h27"/><path d="m11 26 7-7 5 4 9-11"/><path d="M26 12h6v6"/><circle cx="18" cy="19" r="1.5"/><circle cx="23" cy="23" r="1.5"/></>}
+        {number === "03" && <><path d="M5 20h8m14 0h8M20 5v8m0 14v8"/><circle cx="20" cy="20" r="7"/><path d="m16 20 3 3 6-7"/><circle cx="5" cy="20" r="2"/><circle cx="35" cy="20" r="2"/></>}
+        {number === "04" && <><path d="M8 12h24v19H8zM12 8h16M14 16v11m6-11v11m6-11v11"/><path d="M5 35h30"/></>}
+        {number === "05" && <><circle cx="12" cy="12" r="4"/><circle cx="28" cy="12" r="4"/><circle cx="20" cy="28" r="4"/><path d="m16 14 3 10m5-10-3 10m-5-12h8"/></>}
+        {number === "06" && <><path d="M5 11c8 0 8 18 16 18s8-18 14-18M5 20c6 0 8 9 16 9s10-9 14-9M5 29c8 0 8-18 16-18s8 18 14 18"/><circle cx="20" cy="20" r="2.5"/></>}
+        {number === "07" && <><path d="M7 32V8m0 24h27"/><path d="m11 26 7-7 5 4 9-11"/><path d="M26 12h6v6"/><circle cx="18" cy="19" r="1.5"/><circle cx="23" cy="23" r="1.5"/></>}
       </svg>
     </div>
   );
@@ -53,10 +57,11 @@ function ProjectArtwork({ number }: { number: string }) {
         <circle className="art-halo" cx="310" cy="150" r="116" />
         {number === "01" && <g className="art-store"><path d="M220 118h180v116H220z"/><path d="m208 118 18-47h158l18 47z"/><path d="M208 118c0 20 29 20 29 0 0 20 29 20 29 0 0 20 29 20 29 0 0 20 29 20 29 0 0 20 29 20 29 0 0 20 29 20 29 0"/><path d="M247 155h47v79h-47zM321 151h51v39h-51z"/><circle cx="347" cy="170" r="7"/></g>}
         {number === "02" && <g className="art-bridge"><path d="M188 190h244M215 190c0-72 42-113 95-113s95 41 95 113M226 190v-37m42 37v-69m42 69V77m42 113v-69m42 69v-37"/><circle cx="215" cy="190" r="10"/><circle cx="405" cy="190" r="10"/><circle cx="310" cy="77" r="11"/><path d="m226 112 40-27m98 0 40 27"/></g>}
-        {number === "03" && <g className="art-resto"><path d="M250 56h120l23 27v162H250z"/><path d="M370 56v30h23M279 123h62m-62 28h62m-62 28h30"/><path d="m355 163 8 17 19 3-14 13 4 19-17-10-17 10 4-19-14-13 19-3z"/></g>}
-        {number === "04" && <g className="art-idea"><path d="M310 62a69 69 0 0 0-41 124c13 10 17 19 18 33h46c1-14 6-23 19-33a69 69 0 0 0-42-124z"/><path d="M287 230h46m-39 17h32m-23-61-8-42 22 17 20-24-5 49"/><path d="M310 33V17m-85 48-12-12m182 0 12-12M211 132h-17m229 0h-17"/></g>}
-        {number === "05" && <g className="art-fluid"><path d="M180 105c45-48 99-48 130 0s82 48 130 0M170 145c55-48 110-48 140 0s85 48 140 0M180 185c45-48 99-48 130 0s82 48 130 0M195 225c40-40 87-40 115 0s74 40 115 0"/><path d="m235 85 20 4-12 17m126-20-20 4 12 17m-153 55 20 4-12 17m159-20-20 4 12 17"/><circle cx="310" cy="145" r="13"/><circle cx="310" cy="145" r="37"/></g>}
-        {number === "06" && <g className="art-office"><rect x="200" y="55" width="220" height="190" rx="13"/><path d="M200 94h220M230 73h7m18 0h7m18 0h7"/><rect x="224" y="116" width="74" height="102" rx="6"/><rect x="314" y="116" width="80" height="43" rx="6"/><rect x="314" y="174" width="80" height="44" rx="6"/><path d="M242 193v-29l18-18 18 18v29m-18-47v47m72-56h39m-39 14h26m-26 55h48"/></g>}
+        {number === "03" && <g className="art-traceforge"><rect x="253" y="89" width="114" height="122" rx="13"/><path d="M281 89V73h58v16m-58 122v17h58v-17M310 111v31m0 24v20"/><circle cx="310" cy="154" r="12"/><path d="M278 121h-23v-27h-35m145 27h23V94h35M278 180h-31v30h-27m123-30h31v30h27"/><circle cx="220" cy="94" r="8"/><circle cx="400" cy="94" r="8"/><circle cx="220" cy="210" r="8"/><circle cx="400" cy="210" r="8"/><path d="m304 154 5 5 9-11"/><path d="M277 229h66"/></g>}
+        {number === "04" && <g className="art-resto"><path d="M250 56h120l23 27v162H250z"/><path d="M370 56v30h23M279 123h62m-62 28h62m-62 28h30"/><path d="m355 163 8 17 19 3-14 13 4 19-17-10-17 10 4-19-14-13 19-3z"/></g>}
+        {number === "05" && <g className="art-idea"><path d="M310 62a69 69 0 0 0-41 124c13 10 17 19 18 33h46c1-14 6-23 19-33a69 69 0 0 0-42-124z"/><path d="M287 230h46m-39 17h32m-23-61-8-42 22 17 20-24-5 49"/><path d="M310 33V17m-85 48-12-12m182 0 12-12M211 132h-17m229 0h-17"/></g>}
+        {number === "06" && <g className="art-fluid"><path d="M180 105c45-48 99-48 130 0s82 48 130 0M170 145c55-48 110-48 140 0s85 48 140 0M180 185c45-48 99-48 130 0s82 48 130 0M195 225c40-40 87-40 115 0s74 40 115 0"/><path d="m235 85 20 4-12 17m126-20-20 4 12 17m-153 55 20 4-12 17m159-20-20 4 12 17"/><circle cx="310" cy="145" r="13"/><circle cx="310" cy="145" r="37"/></g>}
+        {number === "07" && <g className="art-office"><rect x="200" y="55" width="220" height="190" rx="13"/><path d="M200 94h220M230 73h7m18 0h7m18 0h7"/><rect x="224" y="116" width="74" height="102" rx="6"/><rect x="314" y="116" width="80" height="43" rx="6"/><rect x="314" y="174" width="80" height="44" rx="6"/><path d="M242 193v-29l18-18 18 18v29m-18-47v47m72-56h39m-39 14h26m-26 55h48"/></g>}
         <circle className="art-orbit-dot" cx="465" cy="78" r="8"/><circle className="art-orbit-dot art-orbit-dot-small" cx="172" cy="220" r="5"/>
       </svg>
     </div>
@@ -183,7 +188,7 @@ export default function Home() {
       <section className="portfolio-planned-section" aria-labelledby="planned-projects-title">
         <div className="page-shell">
           <div className="portfolio-section-heading">
-            <div><div className="store-eyebrow"><span /> PLANNED</div><h2 id="planned-projects-title">Planned projects</h2></div>
+            <div><div className="store-eyebrow"><span /> PLANNED RELEASES</div><h2 id="planned-projects-title">Release order</h2></div>
           </div>
           <div className="portfolio-planned-grid">
             {plannedProjects.map((project) => <ProjectCard key={project.number} project={project} />)}
