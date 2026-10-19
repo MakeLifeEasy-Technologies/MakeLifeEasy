@@ -9,7 +9,7 @@ const tourSteps = [
   { label: "Vendors", eyebrow: "A LOCAL SHOP DESERVES TO BE DISCOVERED", title: "Show your shop. Learn what shoppers are looking for." },
   { label: "Customers", eyebrow: "EVERYONE HAS A PLACE", title: "Browse freely. Follow what interests you." },
   { label: "InventStore", eyebrow: "MORE THAN A STORE · A PLACE FOR YOUR VOICE", title: "Wish it existed? Say so. Help local shops listen." },
-  { label: "IdeaStore", eyebrow: "THE NEXT CHAPTER · IN DEVELOPMENT", title: "A path from community ideas to prototypes." },
+  { label: "IdeaStore", eyebrow: "PLANNED CONCEPT", title: "A path from community ideas to prototypes." },
 ] as const;
 
 function TourStepContent({ step }: { step: number }) {
@@ -73,7 +73,7 @@ function TourStepContent({ step }: { step: number }) {
 
   return (
     <div aria-label="Illustrative IdeaStore concept" className="tour-preview tour-next-preview">
-      <span className="tour-preview-label">IDEASTORE · IN DEVELOPMENT</span>
+      <span className="tour-preview-label">IDEASTORE · PLANNED</span>
       <div className="tour-prototype-path"><span>Community idea</span><i aria-hidden="true">→</i><span>Prototype</span><i aria-hidden="true">→</i><span>Voluntary sponsor interest</span></div>
       <p>Creators may be able to share concept work or prototypes and connect with potential sponsors. Sponsorship is voluntary, separate from membership, and never guaranteed.</p>
       <Link className="tour-idea-link" href="/ideastore">See the IdeaStore concept <span aria-hidden="true">↗</span></Link>

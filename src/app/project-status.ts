@@ -1,8 +1,8 @@
 const productStoreTargetDate = "16 December 2026";
 
 export const productStoreProject = {
-  name: "Product Store TN",
-  status: "In development",
+  name: "ProductStore TN",
+  status: "In progress",
   phase: "Product development",
   leadName: "Aravindh Raam Maharajan",
   leadRole: "Founder, CEO & CTO",
@@ -23,12 +23,11 @@ export const productStoreProject = {
 
 export const domainBridgeProject = {
   name: "DomainBridge AI",
-  status: "In development",
+  status: "In progress",
   phase: "Prototype development",
-  architectName: "Arun Pandian J",
-  architectRole: "Solution Architect — Bridge AI",
+  architectName: "Kavin Dharmalingam",
+  architectRole: "Solution Architect — DomainBridge AI",
   architectSummary:
     "Contributes to the solution architecture, technical structure, and implementation approach.",
   delivery: "Delivery target: Not set",
-  portrait: "/images/arun-pandian-solution-architect.jpeg",
 } as const;

@@ -170,7 +170,7 @@ export default function InitialProducts() {
                 </div>
                 <h3>{product.name}</h3>
                 <p className="creator-byline">By <a href="#founder-profile"><strong>Aravindh Raam</strong> · MakeLifeEasy founder</a></p>
-                <p>Prototype currently in development</p>
+                <p>Prototype in progress</p>
                 <div className="concept-footer">
                   <span className="progress-pill building"><i />Prototype in progress</span>
                   <div className="idea-card-actions">

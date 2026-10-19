@@ -1,14 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SiteNavigation from "../components/site-navigation";
-import InitialProducts from "../components/initial-products";
 import StoreMotion from "../components/store-motion";
-import FounderProfile from "../components/founder-profile";
 
 export const metadata: Metadata = {
-  title: "IdeaStore — Future Concept at MakeLifeEasy",
+  title: "IdeaStoreTN — Planned Project at MakeLifeEasy India Private Limited",
   description:
-    "Explore MakeLifeEasy's future IdeaStore concept for community ideas, prototype discovery, and voluntary creator sponsorship.",
+    "Explore MakeLifeEasy's planned IdeaStoreTN concept for community ideas, prototype discovery, and voluntary creator sponsorship.",
 };
 
 const discoveryLevels = [
@@ -40,31 +38,30 @@ export default function IdeaStorePage() {
         </Link>
         <SiteNavigation
           items={[
-            { href: "/", label: "Product Store TN" },
-            { href: "/how-we-differ", label: "How we differ" },
-            { href: "/#inventstore", label: "InventStore" },
+            { href: "/", label: "Home" },
+            { href: "/how-we-differ", label: "Project scope" },
             { href: "/about", label: "About Us" },
             { href: "#how-it-could-work", label: "How it could work" },
-            { href: "#prototype-preview", label: "Prototype preview" },
+            { href: "#project-status", label: "Project status" },
           ]}
         />
-        <span className="idea-route-status"><i /> FUTURE CONCEPT</span>
+        <span className="idea-route-status"><i /> PLANNED</span>
       </header>
 
       <section className="idea-route-hero">
         <div className="page-shell idea-route-hero-inner">
-          <div className="store-eyebrow"><span /> MAKE LIFE EASY · A FUTURE CONCEPT</div>
+          <div className="store-eyebrow"><span /> PLANNED PROJECT · IDEASTORETN</div>
           <h1>Ideas deserve<br />a path to <em>becoming.</em></h1>
           <p>
-            IdeaStore is a future concept we are exploring: a place to discover community ideas,
+            IdeaStoreTN is a future concept we are exploring: a place to discover community ideas,
             see ready prototypes, and help creators connect with people interested in voluntary
             sponsorship.
           </p>
           <div className="idea-route-actions">
             <a className="store-primary-button" href="#how-it-could-work">Explore the concept <span aria-hidden="true">↓</span></a>
-            <Link className="store-secondary-link" href="/">Back to Product Store TN <span aria-hidden="true">↗</span></Link>
+            <Link className="store-secondary-link" href="/">Back to MakeLifeEasy <span aria-hidden="true">↗</span></Link>
           </div>
-          <span className="idea-route-disclaimer">Concept preview only · IdeaStore is not live</span>
+          <span className="idea-route-disclaimer">Concept preview only · IdeaStoreTN is not live</span>
         </div>
       </section>
 
@@ -111,8 +108,8 @@ export default function IdeaStorePage() {
             <div className="store-eyebrow"><span /> A POSSIBLE CREATOR JOURNEY</div>
             <h2 id="ideastore-journey-title">From a community need<br />to a prototype <em>shared.</em></h2>
             <p>
-              InventStore gives people a place to post needs and product suggestions. If a
-              creator develops a prototype, IdeaStore could give them a way to present it,
+              A future community feature could let people share needs and product suggestions. If a
+              creator develops a prototype, IdeaStoreTN could give them a way to present it,
               build visibility, and hear from potential sponsors.
             </p>
           </div>
@@ -125,29 +122,27 @@ export default function IdeaStorePage() {
         </div>
       </section>
 
-      <section aria-labelledby="prototype-preview-title" className="idea-prototype-section page-shell" id="prototype-preview">
+      <section aria-labelledby="prototype-preview-title" className="idea-prototype-section page-shell" id="project-status">
         <div className="idea-route-section-heading">
           <div>
-            <div className="store-eyebrow"><span /> A GLIMPSE OF WORK IN PROGRESS</div>
-            <h2 id="prototype-preview-title">Prototypes can tell<br /><em>their own story.</em></h2>
+            <div className="store-eyebrow"><span /> PROJECT STATUS</div>
+            <h2 id="prototype-preview-title">A concept for a future stage.</h2>
           </div>
           <p>
-            These are MakeLifeEasy founder prototypes, shown to illustrate the kind of work a
-            creator might share. The images and ideas are not active IdeaStore listings.
+            IdeaStoreTN is a planned concept and is not currently in development. There are no live
+            listings, rankings, prototype uploads, or sponsorship features.
           </p>
         </div>
-        <InitialProducts />
-        <FounderProfile />
       </section>
 
       <section className="idea-route-cta">
         <div className="page-shell idea-route-cta-inner">
           <div>
-            <span className="idea-route-status"><i /> IN DEVELOPMENT</span>
-            <h2>A direction we’re exploring,<br />not a live service.</h2>
-            <p>For now, IdeaStore is a preview of a possible next step for MakeLifeEasy.</p>
+            <span className="idea-route-status"><i /> PLANNED</span>
+            <h2>A planned direction,<br />not a live service.</h2>
+            <p>IdeaStoreTN is not currently in development.</p>
           </div>
-          <Link className="store-primary-button" href="/">Return to Product Store TN <span aria-hidden="true">↗</span></Link>
+          <Link className="store-primary-button" href="/">Return to MakeLifeEasy <span aria-hidden="true">↗</span></Link>
         </div>
       </section>
 
@@ -159,16 +154,15 @@ export default function IdeaStorePage() {
           </Link>
           <p>Thoughtful products. Closer communities.</p>
           <nav aria-label="Footer navigation">
-            <Link href="/">Product Store TN</Link>
-            <Link href="/how-we-differ">How we differ</Link>
-            <Link href="/#inventstore">InventStore</Link>
+            <Link href="/">Home</Link>
+            <Link href="/how-we-differ">Project scope</Link>
             <Link href="/about">About Us</Link>
-            <a href="#prototype-preview">Prototype preview</a>
+            <a href="#project-status">Project status</a>
           </nav>
         </div>
         <div className="page-shell store-footer-bottom">
-          <span>© 2026 MakeLifeEasy Technologies India Private Limited. All rights reserved.</span>
-          <span>IdeaStore, InventScore rankings, prototype uploads, and sponsorship connections are not live.</span>
+          <span>© 2026 MakeLifeEasy India Private Limited. All rights reserved.</span>
+          <span>IdeaStoreTN, InventScore rankings, prototype uploads, and sponsorship connections are not live.</span>
         </div>
       </footer>
       <StoreMotion />

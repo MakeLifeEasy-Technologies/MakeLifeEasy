@@ -1,193 +1,67 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import TeamProfiles from "../components/team-profiles";
 import SiteNavigation from "../components/site-navigation";
-import StoreMotion from "../components/store-motion";
 import { domainBridgeProject, productStoreProject } from "../project-status";
 
 export const metadata: Metadata = {
-  title: "About Us — MakeLifeEasy Technologies India Private Limited",
+  title: "About Us — MakeLifeEasy India Private Limited",
   description:
-    "MakeLifeEasy Technologies builds thoughtful digital products around real-world needs, with customers, local businesses, makers, and communities in mind.",
+    "Learn about MakeLifeEasy India Private Limited, its product work, and the current status of ProductStore TN and DomainBridge AI.",
 };
 
-const stakeholders = [
-  {
-    number: "01",
-    label: "FOR PEOPLE",
-    title: "Simpler everyday choices.",
-    description: "Useful technology, shaped around everyday realities.",
-  },
-  {
-    number: "02",
-    label: "FOR LOCAL BUSINESSES",
-    title: "Room to be discovered.",
-    description: "Tools that respect each local seller’s identity and reach.",
-  },
-  {
-    number: "03",
-    label: "FOR MAKERS",
-    title: "Space to take ideas forward.",
-    description: "Ideas grow through feedback, collaboration, and practical steps.",
-  },
-  {
-    number: "04",
-    label: "FOR COMMUNITIES",
-    title: "Progress rooted in place.",
-    description: "Listen locally. Build with the people closest to each need.",
-  },
-];
-
-const principles = [
-  {
-    number: "01",
-    title: "Bold in purpose",
-    description: "Choose meaningful problems.",
-  },
-  {
-    number: "02",
-    title: "Calm in judgement",
-    description: "Think clearly. Build deliberately.",
-  },
-  {
-    number: "03",
-    title: "Kind in action",
-    description: "Treat people with care and respect.",
-  },
-  {
-    number: "04",
-    title: "Committed to community",
-    description: "Act responsibly. Keep learning.",
-  },
+const futureProjects = [
+  { number: "03", name: "Resto", description: "A specialised AI billing app for iOS." },
+  { number: "04", name: "IdeaStoreTN", description: "A planned platform concept for collecting and developing ideas." },
+  { number: "05", name: "CleverFox AI Domain Model", description: "A planned AI domain model focused on fluid mechanics and related mathematics." },
+  { number: "06", name: "NeverMind AI Business Office Suite", description: "A planned AI business office suite." },
 ];
 
 export default function AboutPage() {
   return (
     <main className="store-homepage about-page">
       <header className="store-site-header">
-        <Link
-          aria-label="MakeLifeEasy Technologies India Private Limited home"
-          className="store-brand"
-          href="/"
-        >
+        <Link aria-label="MakeLifeEasy India Private Limited home" className="store-brand" href="/">
           <span aria-hidden="true" className="store-brand-mark">m</span>
           <span className="store-brand-copy">
             <span className="store-brand-wordmark">make<span>life</span>easy</span>
-            <span
-              aria-label="MakeLifeEasy Technologies India Private Limited"
-              className="store-brand-company"
-            >
-              Technologies India Private Limited
-            </span>
+            <span className="store-brand-company">India Private Limited</span>
           </span>
         </Link>
-        <SiteNavigation
-          items={[
-            { href: "/", label: "Product Store TN" },
-            { href: "/how-we-differ", label: "How we differ" },
-            { href: "/#inventstore", label: "InventStore" },
-            { href: "/ideastore", label: "IdeaStore" },
-            { href: "#careers", label: "Work with us" },
-            { href: "/about", label: "About Us", current: true },
-          ]}
-        />
-        <Link className="store-header-link" href="/#local-store">
-          Explore Product Store TN
-          <svg aria-hidden="true" className="store-header-link-arrow" fill="none" focusable="false" height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4.5 11.5 11.5 4.5M5 4.5h6.5V11" />
-          </svg>
-        </Link>
+        <SiteNavigation items={[
+          { href: "/#projects", label: "Projects" },
+          { href: "/#contact", label: "Contact" },
+          { href: "/about", label: "About Us", current: true },
+        ]} />
+        <Link className="store-header-link" href="/#projects">View our projects <span aria-hidden="true">↗</span></Link>
       </header>
 
       <section aria-labelledby="about-hero-title" className="about-hero-section">
         <div className="page-shell about-hero-grid">
           <div className="about-hero-copy">
-            <div className="store-eyebrow"><span /> A TECHNOLOGY COMPANY BUILT AROUND PEOPLE</div>
-            <h1 id="about-hero-title">Good technology starts with real life.</h1>
+            <div className="store-eyebrow"><span /> ABOUT THE COMPANY</div>
+            <h1 id="about-hero-title">MakeLifeEasy India Private Limited</h1>
             <p>
-              We are a people-first technology team, building practical answers to real-world needs
-              with confidence, care, and responsibility.
+              An early-stage product company building for local commerce and
+              domain-focused business workflows. Two projects are in progress.
             </p>
             <div className="about-hero-actions">
-              <Link className="about-primary-link" href="#projects">
-                Explore what we are building <span aria-hidden="true">↗</span>
-              </Link>
-              <a className="about-secondary-link" href="mailto:info@makelifeeasy.co.in">
-                Start a conversation
-              </a>
+              <Link className="about-primary-link" href="#projects">See projects <span aria-hidden="true">↘</span></Link>
+              <a className="about-secondary-link" href="mailto:info@makelifeeasy.co.in">info@makelifeeasy.co.in</a>
             </div>
             <div className="about-founder-note">
-              <span>FOUNDED BY</span>
+              <span>FOUNDER</span>
               <strong>Aravindh Raam Maharajan</strong>
               <span>Founder, CEO &amp; CTO</span>
             </div>
           </div>
 
-          <aside aria-label="How we turn real needs into useful products" className="about-northstar">
-            <div className="about-northstar-topline">
-              <span>OUR NORTH STAR</span>
-              <span aria-hidden="true" className="about-northstar-mark">m</span>
-            </div>
-            <p className="about-northstar-quote">Make everyday progress feel possible.</p>
-            <p className="about-northstar-copy">
-              People first. Clear thinking. Useful technology. Real problems are our starting point.
-            </p>
-            <div aria-label="Our approach: notice, understand, build, improve" className="about-build-loop">
-              <span>Notice</span><i aria-hidden="true">→</i>
-              <span>Understand</span><i aria-hidden="true">→</i>
-              <span>Build</span><i aria-hidden="true">→</i>
-              <span>Improve</span>
-            </div>
-            <span className="about-northstar-caption">A PRACTICAL WAY FORWARD</span>
+          <aside aria-label="Current project status" className="about-northstar">
+            <div className="about-northstar-topline"><span>CURRENT WORK</span><span aria-hidden="true" className="about-northstar-mark">02</span></div>
+            <p className="about-northstar-quote">Two projects in progress.</p>
+            <p className="about-northstar-copy">ProductStore TN is founder-led. DomainBridge AI is a team project.</p>
+            <div className="about-build-loop"><span>ProductStore TN</span><i aria-hidden="true">·</i><span>DomainBridge AI</span></div>
+            <span className="about-northstar-caption">FOUR MORE CONCEPTS PLANNED</span>
           </aside>
-        </div>
-      </section>
-
-      <section aria-labelledby="stakeholder-title" className="about-stakeholder-section">
-        <div className="page-shell">
-          <div className="about-section-heading">
-            <div>
-              <div className="store-eyebrow"><span /> WHO WE BUILD WITH IN MIND</div>
-              <h2 id="stakeholder-title">Different needs. Shared progress.</h2>
-            </div>
-            <p>
-              People, local businesses, makers, and communities all belong in the conversation.
-            </p>
-          </div>
-          <div className="about-stakeholder-grid">
-            {stakeholders.map((stakeholder) => (
-              <article className="about-stakeholder-card" key={stakeholder.number}>
-                <div className="about-stakeholder-card-top">
-                  <span>{stakeholder.label}</span>
-                  <span aria-hidden="true">{stakeholder.number}</span>
-                </div>
-                <h3>{stakeholder.title}</h3>
-                <p>{stakeholder.description}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="approach-title" className="about-approach-section">
-        <div className="page-shell">
-          <div className="about-approach-heading">
-            <div className="store-eyebrow"><span /> HOW WE THINK AND WORK</div>
-            <h2 id="approach-title">Bold ideas. <em>Calm, thoughtful action.</em></h2>
-            <p>
-              Our ambition is matched by kindness, steady effort, and responsibility to the people
-              our work touches.
-            </p>
-          </div>
-          <ol className="about-principles">
-            {principles.map((principle) => (
-              <li key={principle.number}>
-                <span>{principle.number}</span>
-                <h3>{principle.title}</h3>
-                <p>{principle.description}</p>
-              </li>
-            ))}
-          </ol>
         </div>
       </section>
 
@@ -195,161 +69,75 @@ export default function AboutPage() {
         <div className="page-shell">
           <div className="about-section-heading">
             <div>
-              <div className="store-eyebrow"><span /> A PORTFOLIO IN PROGRESS</div>
-              <h2 id="projects-title">Focused ideas. Built in chapters.</h2>
+              <div className="store-eyebrow"><span /> PROJECTS</div>
+              <h2 id="projects-title">Current work and planned projects.</h2>
             </div>
-            <p>
-              We are an early-stage team. Each project is a chance to explore a real need, test an
-              idea, and learn what would make it more useful.
-            </p>
+            <p>Projects 01 and 02 are in progress. Projects 03–06 are planned and not in development.</p>
           </div>
           <div className="about-project-grid">
             <article className="about-project-card about-project-card-primary">
-              <div className="about-project-meta">
-                <span>01 / FIRST PROJECT</span>
-                <span>{productStoreProject.status.toUpperCase()}</span>
-              </div>
-              <div className="about-project-monogram" aria-hidden="true">P</div>
+              <div className="about-project-meta"><span>01 / IN PROGRESS</span><span>FOUNDER-LED</span></div>
+              <div className="about-project-monogram" aria-hidden="true">01</div>
               <h3>{productStoreProject.name}</h3>
-              <p>
-                A regional product-discovery concept designed to help people explore local vendors
-                and help businesses present their shops and products across Tamil Nadu.
-              </p>
-              <div className="about-project-attribution">
-                <span>PROJECT LEAD · {productStoreProject.phase.toUpperCase()}</span>
-                <strong>{productStoreProject.leadName}</strong>
-                <p>{productStoreProject.leadRole} · Full-stack product engineering</p>
-                <a href={productStoreProject.mentorProfile} rel="noreferrer" target="_blank">
-                  Project mentor: {productStoreProject.mentorName} · Google Scholar <span aria-hidden="true">↗</span>
-                </a>
-                <p>{productStoreProject.delivery}</p>
-                <div className="about-project-research">
-                  <strong>Proposed research cohort · {productStoreProject.researchCohort.total} participants</strong>
-                  <p>{productStoreProject.researchCohort.sellers} sellers and {productStoreProject.researchCohort.shoppers} shoppers across selected city tiers ({productStoreProject.researchCohort.sellersPerTier} sellers and {productStoreProject.researchCohort.shoppersPerTier} shoppers per tier).</p>
-                  <p>Planned targets only—not current users, sellers, or sales.</p>
-                </div>
-              </div>
-              <Link href="/#local-store">Explore the concept <span aria-hidden="true">↗</span></Link>
+              <p>The founder’s dream project: regional product discovery across Tamil Nadu.</p>
             </article>
             <article className="about-project-card about-project-card-secondary">
-              <div className="about-project-meta">
-                <span>02 / SECOND PROJECT</span>
-                <span>FOUNDER-ORIGINATED</span>
-              </div>
-              <div className="about-project-monogram" aria-hidden="true">D</div>
+              <div className="about-project-meta"><span>02 / IN PROGRESS</span><span>TEAM PROJECT</span></div>
+              <div className="about-project-monogram" aria-hidden="true">02</div>
               <h3>{domainBridgeProject.name}</h3>
-              <p>
-                An in-development prototype exploring practical AI workflows shaped around
-                domain-specific context, appropriately sourced data, and real operational needs.
-                This is not a live, universal AI platform.
-              </p>
+              <p>A domain-focused AI project exploring practical workflows shaped by real operational needs.</p>
               <div className="about-project-attribution">
-                <span>{domainBridgeProject.status.toUpperCase()} · {domainBridgeProject.phase.toUpperCase()}</span>
+                <span>PROJECT ROLE</span>
                 <strong>{domainBridgeProject.architectName}</strong>
                 <p>{domainBridgeProject.architectRole}</p>
-                <p>{domainBridgeProject.architectSummary}</p>
-                <p>{domainBridgeProject.delivery}</p>
               </div>
-              <Link href="/#domainbridge">Explore the concept <span aria-hidden="true">↗</span></Link>
             </article>
-            <article className="about-project-card about-project-card-future">
-              <div className="about-project-meta">
-                <span>FUTURE CONCEPT</span>
-                <span>NOT IN DEVELOPMENT</span>
-              </div>
-              <div className="about-project-monogram" aria-hidden="true">I</div>
-              <h3>IdeaStore</h3>
-              <p>
-                A future-facing idea exploring how community ideas might find feedback, collaborators,
-                and a path toward practical prototypes.
-              </p>
-              <Link href="/ideastore">See the IdeaStore preview <span aria-hidden="true">↗</span></Link>
-            </article>
+            {futureProjects.map((project) => (
+              <article className="about-project-card about-project-card-future" key={project.number}>
+                <div className="about-project-meta"><span>{project.number} / PLANNED</span></div>
+                <div className="about-project-monogram" aria-hidden="true">{project.number}</div>
+                <h3>{project.name}</h3>
+                <p>{project.description}</p>
+              </article>
+            ))}
           </div>
-          <p className="about-project-disclaimer">
-            {productStoreProject.name} is in product development; its estimated MVP prototype delivery target is {productStoreProject.targetDate}, not a full product launch date. {domainBridgeProject.name} is in prototype development with no delivery target set. IdeaStore remains a future concept, and marketplace transactions are not connected.
-          </p>
+          <p className="about-project-disclaimer">Project plans may change as work develops.</p>
         </div>
       </section>
 
-      <section aria-labelledby="about-people-title" className="about-people-section">
+      <section aria-labelledby="project-team-title" className="about-people-section">
         <div className="page-shell about-people-content">
           <div className="about-section-heading about-people-heading">
             <div>
-              <div className="store-eyebrow"><span /> THE PEOPLE BEHIND THE PURPOSE</div>
-              <h2 id="about-people-title">One team. One family. A comfortable space for all.</h2>
+              <div className="store-eyebrow"><span /> PROJECT LEADERSHIP</div>
+              <h2 id="project-team-title">People responsible for the current work.</h2>
             </div>
-            <p>
-              Founders, mentors, teachers, supporters, collaborators—and everyone our work is here
-              to serve, learning and building side by side.
-            </p>
-          </div>
-          <TeamProfiles />
-          <p className="team-values-ribbon">
-            <span>Bold in ambition</span>
-            <span>Calm in judgement</span>
-            <span>Kind in action</span>
-            <span>Steady in effort</span>
-            <span>Rooted in community</span>
-          </p>
-        </div>
-      </section>
-
-      <section aria-labelledby="careers-title" className="about-careers-section" id="careers">
-        <div className="page-shell about-careers-layout">
-          <div>
-            <div className="store-eyebrow"><span /> OPEN TO TALENT ACROSS DISCIPLINES</div>
-            <h2 id="careers-title">Bring your skills.<br /><em>Grow with the work.</em></h2>
-          </div>
-          <div className="about-careers-copy">
-            <p>
-              We welcome contributors across product, design, engineering, AI, research, and more,
-              from every background and career stage. We assess role-related skills fairly;
-              engagements depend on project needs and mutual fit.
-            </p>
-            <a className="store-secondary-link" href="mailto:info@makelifeeasy.co.in?subject=Freelance%20or%20career%20opportunity">
-              Share your profile or portfolio <span aria-hidden="true">↗</span>
-            </a>
+            <p>Aravindh Raam Maharajan is Founder, CEO &amp; CTO. Pavin Sankar is Co-Founder &amp; Business Head. Kavin Dharmalingam is Solution Architect for DomainBridge AI.</p>
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="about-cta-title" className="about-cta-section">
+      <section aria-labelledby="about-contact-title" className="about-cta-section">
         <div className="page-shell about-cta-content">
           <div>
-            <span>ONE TEAM · SHARED PURPOSE</span>
-            <h2 id="about-cta-title">There is room to build something meaningful together.</h2>
-            <p>
-              If this way of working feels like yours, let’s start a conversation.
-            </p>
+            <span>CONTACT</span>
+            <h2 id="about-contact-title">MakeLifeEasy India Private Limited</h2>
+            <p>For general enquiries, contact the company at:</p>
           </div>
-          <a className="about-cta-link" href="mailto:info@makelifeeasy.co.in">
-            Start a conversation <span aria-hidden="true">↗</span>
-          </a>
+          <a className="about-cta-link" href="mailto:info@makelifeeasy.co.in">info@makelifeeasy.co.in <span aria-hidden="true">↗</span></a>
         </div>
       </section>
 
       <footer className="store-footer">
         <div className="page-shell store-footer-main">
           <Link aria-label="MakeLifeEasy home" className="store-brand store-footer-brand" href="/">
-            <span aria-hidden="true" className="store-brand-mark">m</span>
-            <span>make<span>life</span>easy</span>
+            <span aria-hidden="true" className="store-brand-mark">m</span><span>make<span>life</span>easy</span>
           </Link>
-          <p>Thoughtful products. Closer communities.</p>
-          <nav aria-label="Footer navigation">
-            <Link href="/">Product Store TN</Link>
-            <Link href="/how-we-differ">How we differ</Link>
-            <Link href="/#inventstore">InventStore</Link>
-            <Link href="/ideastore">IdeaStore</Link>
-            <Link href="/about">About Us</Link>
-          </nav>
+          <p>MakeLifeEasy India Private Limited</p>
+          <nav aria-label="Footer navigation"><Link href="/#projects">Projects</Link><Link href="/#contact">Contact</Link><Link href="/about">About Us</Link></nav>
         </div>
-        <div className="page-shell store-footer-bottom">
-          <span>© 2026 MakeLifeEasy Technologies India Private Limited. All rights reserved.</span>
-          <span>Product Store TN and future product experiences are presented as concepts; marketplace transactions are not connected.</span>
-        </div>
+        <div className="page-shell store-footer-bottom"><span>© 2026 MakeLifeEasy India Private Limited. All rights reserved.</span><span>Company and project information.</span></div>
       </footer>
-      <StoreMotion />
     </main>
   );
 }

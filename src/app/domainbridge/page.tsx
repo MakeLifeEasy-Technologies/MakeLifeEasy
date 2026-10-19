@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import SiteNavigation from "../components/site-navigation";
 import { domainBridgeProject } from "../project-status";
@@ -7,7 +6,7 @@ import { domainBridgeProject } from "../project-status";
 export const metadata: Metadata = {
   title: "DomainBridge AI — Project Preview | MakeLifeEasy",
   description:
-    "Explore DomainBridge AI, an in-development procurement workflow prototype with its project team, proposed technical architecture, and subscription concepts.",
+    "Explore DomainBridge AI, an in-progress procurement workflow prototype focused on purchase-order and supplier follow-up.",
 };
 
 const workflowSteps = [
@@ -45,36 +44,35 @@ export default function DomainBridgePage() {
           <span aria-hidden="true" className="store-brand-mark">m</span>
           <span className="store-brand-copy">
             <span className="store-brand-wordmark">make<span>life</span>easy</span>
-            <span className="store-brand-company">Technologies India Private Limited</span>
+            <span className="store-brand-company">India Private Limited</span>
           </span>
         </Link>
         <SiteNavigation
           items={[
             { href: "/#projects", label: "Our projects" },
-            { href: "/how-we-differ", label: "How we differ" },
+            { href: "/how-we-differ", label: "Project scope" },
             { href: "#business-workflow", label: "Business workflow" },
             { href: "#how-to-use", label: "How to use" },
-            { href: "#architecture", label: "Technical design" },
-            { href: "#plans", label: "Demo & plans" },
-            { href: "/about#careers", label: "Work with us" },
+            { href: "#plans", label: "Pricing status" },
+            { href: "/#contact", label: "Contact" },
             { href: "/about", label: "About Us" },
           ]}
         />
-        <span className="idea-route-status"><i /> IN DEVELOPMENT</span>
+        <span className="idea-route-status"><i /> IN PROGRESS</span>
       </header>
 
       <section className="idea-route-hero domainbridge-hero">
         <div className="page-shell idea-route-hero-inner">
-          <div className="store-eyebrow"><span /> PROJECT 02 · FOUNDER-ORIGINATED</div>
+          <div className="store-eyebrow"><span /> PROJECT 02 · TEAM PROJECT</div>
           <h1>DomainBridge AI<br /><em>workflows shaped around real work.</em></h1>
           <p>
-            DomainBridge AI is in development as a focused AI-assisted workflow project shaped
+            DomainBridge AI is in progress as a focused AI-assisted workflow project shaped
             around a team’s domain, context, and operating data. Its current prototype explores one
             practical business problem—purchase-order and supplier follow-up.
           </p>
           <div className="idea-route-actions">
             <a className="store-primary-button" href="#business-workflow">Explore the business workflow <span aria-hidden="true">↓</span></a>
-            <a className="store-secondary-link" href="#plans">See demo and subscription notes <span aria-hidden="true">↘</span></a>
+            <a className="store-secondary-link" href="#plans">Pricing status <span aria-hidden="true">↘</span></a>
           </div>
           <span className="idea-route-disclaimer">
             Prototype walkthrough · Not a live production service · No subscription checkout
@@ -88,15 +86,7 @@ export default function DomainBridgePage() {
       >
         <div className="page-shell">
           <article className="domainbridge-contribution-card">
-            <div className="domainbridge-contributor-portrait">
-              <Image
-                alt={`${domainBridgeProject.architectName}, ${domainBridgeProject.architectRole}`}
-                height={531}
-                sizes="(max-width: 760px) 64px, 76px"
-                src={domainBridgeProject.portrait}
-                width={413}
-              />
-            </div>
+            <div aria-hidden="true" className="domainbridge-contributor-mark">KD</div>
             <div className="domainbridge-contributor-copy">
               <div className="store-eyebrow"><span /> PROJECT 02 · PROJECT TEAM</div>
               <h2 id="domainbridge-contributor-name">{domainBridgeProject.architectName}</h2>
@@ -208,183 +198,17 @@ export default function DomainBridgePage() {
         </div>
       </section>
 
-      <section aria-labelledby="architecture-title" className="domainbridge-architecture-section" id="architecture">
-        <div className="page-shell">
-          <div className="idea-route-section-heading">
-            <div>
-              <div className="store-eyebrow"><span /> RECOMMENDED TECHNICAL BLUEPRINT</div>
-              <h2 id="architecture-title">Deterministic where it matters.<br /><em>AI-assisted where it helps.</em></h2>
-            </div>
-            <p>
-              This is a proposed production architecture, not a claim about what the current
-              prototype already delivers.
-            </p>
-          </div>
-
-          <div className="domainbridge-architecture-grid">
-            <article>
-              <span>01 · EXPERIENCE</span>
-              <h3>Business workspace</h3>
-              <p>Role-aware web app for procurement, operations, approvers, and administrators; guided CSV import with schema validation and clear error reports.</p>
-            </article>
-            <article>
-              <span>02 · APPLICATION</span>
-              <h3>Workflow orchestration</h3>
-              <p>Versioned workflow definitions, deterministic rules for reminders and risk signals, idempotent jobs, and explicit human-approval gates.</p>
-            </article>
-            <article>
-              <span>03 · AI LAYER</span>
-              <h3>Provider-neutral model gateway</h3>
-              <p>
-                We plan to publish a free, general-purpose MakeLifeEasy model for the Free Pack;
-                it is not released or integrated yet. Domain-specific workflows would add their own
-                data, rules, and evaluation, with provider adapters as appropriate.
-              </p>
-            </article>
-            <article>
-              <span>04 · BUSINESS DATA</span>
-              <h3>Tenant-scoped records</h3>
-              <p>Separate customer workspaces for purchase orders, supplier preferences, workflow runs, policy settings, and audit events.</p>
-            </article>
-            <article>
-              <span>05 · DOMAIN PACKS</span>
-              <h3>Reusable, not one-size-fits-all</h3>
-              <p>Each domain gets its own data schema, approved sources, workflow rules, evaluation set, and explicit capability boundaries.</p>
-            </article>
-            <article>
-              <span>06 · CONNECTIVITY</span>
-              <h3>Controlled integrations</h3>
-              <p>Start with CSV import/export. Add ERP, email, or messaging connectors only after consent, permissions, delivery logs, and approval behavior are defined.</p>
-            </article>
-            <article>
-              <span>07 · OPERATIONS</span>
-              <h3>Observable and testable</h3>
-              <p>Run-level logs, redacted traces, quality evaluations, latency and failure monitoring, and a way to replay representative test cases.</p>
-            </article>
-          </div>
-
-          <div className="domainbridge-reference-stack">
-            <div>
-              <span className="domainbridge-architecture-kicker">SUGGESTED REFERENCE STACK · CHOOSE AFTER PILOT NEEDS ARE KNOWN</span>
-              <h3>Keep the first release boring, modular, and supportable.</h3>
-            </div>
-            <dl>
-              <div><dt>Web workspace</dt><dd>Next.js + TypeScript; server-side sessions and role-aware routes.</dd></div>
-              <div><dt>Workflow API</dt><dd>FastAPI service with typed request/response schemas and versioned rules.</dd></div>
-              <div><dt>Business records</dt><dd>PostgreSQL with tenant scoping; enforce isolation in the data layer, not just the UI.</dd></div>
-              <div><dt>Background work</dt><dd>Managed queue and workers for imports, long-running model calls, retries, and scheduled reminders.</dd></div>
-              <div><dt>Files and secrets</dt><dd>Private object storage for temporary uploads; a managed secrets vault for provider credentials.</dd></div>
-              <div><dt>Quality and operations</dt><dd>Structured logs, metrics, traces, and an evaluation set for each workflow/domain pack.</dd></div>
-            </dl>
-          </div>
-
-          <div className="domainbridge-security-panel">
-            <div>
-              <span className="domainbridge-architecture-kicker">SECURITY BASELINE BEFORE CUSTOMER DATA</span>
-              <h3>Trust is designed into the workflow.</h3>
-            </div>
-            <ul>
-              <li>Encrypt traffic in transit and stored business data at rest.</li>
-              <li>Keep provider credentials in a server-side secret store; never expose keys in browser code or logs.</li>
-              <li>Document each model provider’s data-retention terms and prefer no-training settings where available.</li>
-              <li>Enforce workspace isolation, least-privilege roles, and auditable administrative actions.</li>
-              <li>Set documented retention, export, and deletion controls before onboarding real records.</li>
-              <li>Require human approval before any external message or consequential business action.</li>
-              <li>Evaluate prompt injection, malformed uploads, hallucinations, and provider failures before release.</li>
-            </ul>
-          </div>
-
-          <p className="domainbridge-architecture-disclaimer">
-            Suggested implementation path: validate one procurement workflow with synthetic data,
-            then add authentication and tenant boundaries, persisted runs and audit events, provider
-            secret management, evaluations, and only then carefully scoped integrations.
-          </p>
-        </div>
-      </section>
-
       <section aria-labelledby="plans-title" className="domainbridge-plans-section" id="plans">
         <div className="page-shell">
           <div className="idea-route-section-heading">
             <div>
-              <div className="store-eyebrow"><span /> PROPOSED COMMERCIAL MODEL · NOT LIVE</div>
-              <h2 id="plans-title">Start small. Price for<br /><em>useful work, not hype.</em></h2>
+              <div className="store-eyebrow"><span /> COMMERCIAL MODEL · NOT SET</div>
+              <h2 id="plans-title">Pricing is<br /><em>not set.</em></h2>
             </div>
             <p>
-              Suggested India-first monthly pricing for discussion and validation. Prices and
-              limits are recommendations—not current offers or implemented entitlements.
+              The current demo has no subscriptions, billing, or plan limits. Pricing will be
+              considered after the workflow has been validated.
             </p>
-          </div>
-          <div className="domainbridge-plan-grid">
-            <article className="domainbridge-plan-card">
-              <span className="domainbridge-plan-label">LEARN THE WORKFLOW</span>
-              <h3>Free Pack</h3>
-              <p className="domainbridge-plan-price">₹0 <span>/ month</span></p>
-              <p className="domainbridge-plan-summary">For individuals exploring the workflow with synthetic or sample data.</p>
-              <ul>
-                <li>1 user · 1 workspace</li>
-                <li>Planned access to our free, general-purpose model—not released yet</li>
-                <li>Proposed fair-use workflow limit, to be validated before launch</li>
-                <li>Manual entry and CSV import/export</li>
-                <li>No domain-specific model, live integrations, or automated messaging</li>
-                <li>7-day run history</li>
-              </ul>
-            </article>
-            <article className="domainbridge-plan-card domainbridge-plan-highlight">
-              <span className="domainbridge-plan-label">RECOMMENDED FIRST PAID TIER</span>
-              <h3>Builder</h3>
-              <p className="domainbridge-plan-price">₹1,499 <span>/ workspace / month</span></p>
-              <p className="domainbridge-plan-summary">For a small team validating one repeatable operational workflow.</p>
-              <ul>
-                <li>Up to 3 users · 1 workspace</li>
-                <li>Up to 500 workflow runs / month</li>
-                <li>Up to 3 configured workflows</li>
-                <li>Bring your own model-provider key</li>
-                <li>30-day run history and basic exports</li>
-                <li>Human review queue and email support</li>
-              </ul>
-            </article>
-            <article className="domainbridge-plan-card">
-              <span className="domainbridge-plan-label">FOR ACTIVE OPERATIONS TEAMS</span>
-              <h3>Business</h3>
-              <p className="domainbridge-plan-price">₹5,999 <span>/ workspace / month</span></p>
-              <p className="domainbridge-plan-summary">For teams coordinating supplier follow-ups across a shared operation.</p>
-              <ul>
-                <li>Up to 10 users · 1 workspace</li>
-                <li>Up to 3,000 workflow runs / month</li>
-                <li>Up to 10 configured workflows</li>
-                <li>Role-based access and approval policies</li>
-                <li>90-day history, audit export, and usage view</li>
-                <li>Priority support during business hours</li>
-              </ul>
-            </article>
-            <article className="domainbridge-plan-card domainbridge-enterprise-card">
-              <span className="domainbridge-plan-label">FOR COMPLEX OR REGULATED NEEDS</span>
-              <h3>Scale</h3>
-              <p className="domainbridge-plan-price">Custom <span>/ scoped proposal</span></p>
-              <p className="domainbridge-plan-summary">For larger deployments that need integration, governance, and rollout planning.</p>
-              <ul>
-                <li>Custom users, workspaces, and run volumes</li>
-                <li>Integration and deployment discovery</li>
-                <li>Security and data-processing review</li>
-                <li>Retention, support, and service targets agreed in writing</li>
-                <li>Pricing after technical discovery and scope</li>
-              </ul>
-            </article>
-          </div>
-          <p className="domainbridge-pricing-note">
-            <strong>Pricing assumptions to validate:</strong> Indicative INR list prices, billed monthly
-            per workspace; applicable taxes extra. The Free Pack is intended to use a general-purpose
-            model published by MakeLifeEasy, subject to a fair-use limit; publication, hosting, license,
-            and quotas are future work, not available today. Paid tiers may use a customer-provided
-            model-provider key. No automatic overage: pause new runs at the plan limit and let the
-            workspace owner upgrade or wait for reset. Annual discounts,
-            free trials, and final run definitions should be tested with pilot users before launch.
-            If validated, begin with month-to-month billing and owner-controlled cancellation; publish
-            the renewal and cancellation terms before collecting payment.
-          </p>
-          <div className="domainbridge-plan-footnotes">
-            <p><strong>“Workflow run” proposal:</strong> One accepted business record processed through one published workflow, with one final reviewed result. Retries caused by platform errors should not count against the allowance.</p>
-            <p><strong>Prototype reality:</strong> The current UI only exposes “Free Demo” and “Premium Mock” toggles and mentions “Ultra” for custom tools. It has no live billing, subscription entitlements, user accounts, usage metering, or plan-limit enforcement.</p>
           </div>
         </div>
       </section>
@@ -404,11 +228,8 @@ export default function DomainBridgePage() {
             </p>
             <p>
               There is no production billing, supplier messaging integration, persistent business
-              workspace, or proof of performance claims in this prototype. The architecture and
-              subscription tiers above are recommendations for future validation—not implemented
-              capabilities. The planned free general-purpose model has not been published or
-              integrated. A future deployment would need a clearly scoped use case, appropriate
-              data controls, and human review.
+              workspace, or verified performance data. Future scope and pricing remain undecided
+              pending workflow validation.
             </p>
           </div>
         </div>
@@ -417,7 +238,7 @@ export default function DomainBridgePage() {
       <section className="domainbridge-cta-section">
         <div className="page-shell domainbridge-cta-inner">
           <div>
-            <span className="idea-route-status"><i /> IN DEVELOPMENT</span>
+            <span className="idea-route-status"><i /> IN PROGRESS</span>
             <h2>Have a similar workflow<br />worth exploring?</h2>
             <p>We are open to conversations about a small, clearly scoped pilot with a real operational problem.</p>
           </div>
@@ -431,18 +252,18 @@ export default function DomainBridgePage() {
             <span aria-hidden="true" className="store-brand-mark">m</span>
             <span className="store-brand-wordmark">make<span>life</span>easy</span>
           </Link>
-          <p>Thoughtful products. Closer communities.</p>
+          <p>MakeLifeEasy India Private Limited</p>
           <nav aria-label="Footer navigation">
             <Link href="/">Company home</Link>
-            <Link href="/how-we-differ">How we differ</Link>
+            <Link href="/how-we-differ">Project scope</Link>
             <a href="#business-workflow">Business workflow</a>
-            <a href="#plans">Demo &amp; plans</a>
+            <a href="#plans">Pricing status</a>
             <Link href="/about">About Us</Link>
           </nav>
         </div>
         <div className="page-shell store-footer-bottom">
-          <span>© 2026 MakeLifeEasy Technologies India Private Limited. All rights reserved.</span>
-          <span>DomainBridge AI is in prototype development; its delivery target is not set. Architecture and subscription tiers are proposed only, and no plans are available for purchase.</span>
+          <span>© 2026 MakeLifeEasy India Private Limited. All rights reserved.</span>
+          <span>DomainBridge AI is an in-progress prototype. Its delivery target is not set, and pricing is not available.</span>
         </div>
       </footer>
     </main>
