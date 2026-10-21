@@ -5,7 +5,7 @@ import SiteNavigation from "./components/site-navigation";
 import StoreMotion from "./components/store-motion";
 
 const projects = [
-  { number: "01", name: "ProductStore TN", description: "Local product discovery across Tamil Nadu.", status: "In progress", label: "Founder-led · Dream project" },
+  { number: "01", name: "ProductStore TN", description: "Local product discovery across Tamil Nadu.", status: "Live", label: "Founder-led · Dream project", link: "https://store.makelifeeasy.co.in/" },
   { number: "02", name: "DomainBridge AI", description: "AI for business workflows.", status: "In progress", label: "Team project" },
   { number: "03", name: "TraceForge Edge AI", description: "Automotive AI device monitoring and benchmark runs.", status: "Planned", label: "Founder-led · Dream project" },
   { number: "04", name: "Resto", description: "AI billing for iOS.", status: "Planned" },
@@ -13,7 +13,7 @@ const projects = [
   { number: "06", name: "CleverFox AI Domain Model", description: "Fluid mechanics and mathematical modelling.", status: "Planned" },
   { number: "07", name: "NeverMind AI Business Office Suite", description: "An AI business office suite.", status: "Planned" },
 ];
-const currentProjects = projects.filter((project) => project.status === "In progress");
+const showcaseProjects = projects.filter((project) => project.status !== "Planned");
 const plannedProjects = projects.filter((project) => project.status === "Planned");
 
 function ProjectTechArt({ number }: { number: string }) {
@@ -70,17 +70,20 @@ function ProjectArtwork({ number }: { number: string }) {
 
 function ProjectCard({ project, selected = false }: { project: (typeof projects)[number]; selected?: boolean }) {
   const isCurrent = project.status === "In progress";
+  const isLive = project.status === "Live";
   return (
-    <article className={`portfolio-project-card ${isCurrent ? "is-active" : "is-planned"} ${selected ? "is-current-slide" : ""}`}>
+    <article className={`portfolio-project-card ${isCurrent || isLive ? "is-active" : "is-planned"} ${selected ? "is-current-slide" : ""}`}>
       <ProjectArtwork number={project.number} />
       <div className="portfolio-project-copy">
         <span className="portfolio-project-label">{project.label ?? "PLANNED"}</span>
         <div className="portfolio-project-title-row">
           <h3>{project.name}</h3>
           {isCurrent && <span className="portfolio-progress-badge"><i />In progress</span>}
+          {isLive && <span className="portfolio-live-badge"><i />Live</span>}
         </div>
         <ProjectTechArt number={project.number} />
         <p>{project.description}</p>
+        {"link" in project && project.link && <a className="portfolio-project-live-link" href={project.link} target="_blank" rel="noreferrer">Visit live store <span aria-hidden="true">↗</span></a>}
       </div>
     </article>
   );
@@ -114,7 +117,7 @@ export default function Home() {
 
   useEffect(() => {
     if (carouselPaused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = window.setTimeout(() => moveToProject((activeProject + 1) % currentProjects.length), 7200);
+    const timer = window.setTimeout(() => moveToProject((activeProject + 1) % showcaseProjects.length), 7200);
     return () => window.clearTimeout(timer);
   }, [activeProject, carouselPaused]);
 
@@ -150,7 +153,7 @@ export default function Home() {
         <div className="portfolio-hero-copy">
             <div className="store-eyebrow"><span /> MAKELIFEEASY · INDIA PRIVATE LIMITED</div>
           <h1>Building products for <em>real needs.</em></h1>
-          <p>Two projects in progress.</p>
+          <p>One project live. One in progress.</p>
           <a className="store-primary-button" href="#projects">View projects <span aria-hidden="true">↓</span></a>
         </div>
         <div className="portfolio-orbit" aria-hidden="true">
@@ -168,18 +171,18 @@ export default function Home() {
       <section className="portfolio-projects-section" id="projects" aria-labelledby="portfolio-projects-title">
         <div className="page-shell">
           <div className="portfolio-section-heading">
-            <div><div className="store-eyebrow"><span /> CURRENT FOCUS</div><h2 id="portfolio-projects-title">Building now</h2></div>
+            <div><div className="store-eyebrow"><span /> LIVE &amp; IN PROGRESS</div><h2 id="portfolio-projects-title">Our projects</h2></div>
           </div>
           <div className="portfolio-carousel-wrap" onMouseEnter={() => setCarouselPaused(true)} onMouseLeave={(event) => { if (!window.matchMedia("(pointer: coarse)").matches && !event.currentTarget.contains(document.activeElement)) setCarouselPaused(false); }} onFocusCapture={() => setCarouselPaused(true)} onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null) && !window.matchMedia("(pointer: coarse)").matches) setCarouselPaused(false); }}>
-            <button className="portfolio-carousel-arrow portfolio-carousel-prev" type="button" onClick={() => moveToProject(Math.max(0, activeProject - 1), true)} aria-label="Previous current project" disabled={activeProject === 0}>←</button>
-            <div className="portfolio-project-track" ref={projectTrackRef} onScroll={updateActiveProject} onTouchStart={() => setCarouselPaused(true)} onWheel={() => setCarouselPaused(true)} role="region" aria-roledescription="carousel" aria-label="Projects in progress">
-            {currentProjects.map((project, index) => <ProjectCard key={project.number} project={project} selected={activeProject === index} />)}
+            <button className="portfolio-carousel-arrow portfolio-carousel-prev" type="button" onClick={() => moveToProject(Math.max(0, activeProject - 1), true)} aria-label="Previous project" disabled={activeProject === 0}>←</button>
+            <div className="portfolio-project-track" ref={projectTrackRef} onScroll={updateActiveProject} onTouchStart={() => setCarouselPaused(true)} onWheel={() => setCarouselPaused(true)} role="region" aria-roledescription="carousel" aria-label="Live and in progress projects">
+            {showcaseProjects.map((project, index) => <ProjectCard key={project.number} project={project} selected={activeProject === index} />)}
             </div>
-            <button className="portfolio-carousel-arrow portfolio-carousel-next" type="button" onClick={() => moveToProject(Math.min(currentProjects.length - 1, activeProject + 1), true)} aria-label="Next current project" disabled={activeProject === currentProjects.length - 1}>→</button>
+            <button className="portfolio-carousel-arrow portfolio-carousel-next" type="button" onClick={() => moveToProject(Math.min(showcaseProjects.length - 1, activeProject + 1), true)} aria-label="Next project" disabled={activeProject === showcaseProjects.length - 1}>→</button>
           </div>
           <div className="portfolio-carousel-controls" aria-label="Choose a project slide" onFocusCapture={() => setCarouselPaused(true)} onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null) && !window.matchMedia("(pointer: coarse)").matches) setCarouselPaused(false); }}>
-            <div className="portfolio-carousel-dots">{currentProjects.map((project, index) => <button key={project.number} className={activeProject === index ? "is-current" : ""} onClick={() => moveToProject(index, true)} type="button" aria-label={`Show project ${project.number}: ${project.name}`} aria-current={activeProject === index ? "true" : undefined} />)}</div>
-            <span><strong>{String(activeProject + 1).padStart(2, "0")}</strong> / {String(currentProjects.length).padStart(2, "0")}</span>
+            <div className="portfolio-carousel-dots">{showcaseProjects.map((project, index) => <button key={project.number} className={activeProject === index ? "is-current" : ""} onClick={() => moveToProject(index, true)} type="button" aria-label={`Show project ${project.number}: ${project.name}`} aria-current={activeProject === index ? "true" : undefined} />)}</div>
+            <span><strong>{String(activeProject + 1).padStart(2, "0")}</strong> / {String(showcaseProjects.length).padStart(2, "0")}</span>
           </div>
           <div className="portfolio-team-note"><p>Aravindh Raam Maharajan · Founder<br />Pavin Sankar · Co-Founder &amp; Business Head<br />Kavin Dharmalingam · Solution Architect, DomainBridge AI</p></div>
         </div>
@@ -198,9 +201,31 @@ export default function Home() {
 
       <section className="portfolio-contact-section" id="contact" aria-labelledby="portfolio-contact-title">
         <div className="page-shell portfolio-contact-inner">
-          <h2 id="portfolio-contact-title">Reach out to us.</h2>
-          <div className="portfolio-email-row"><a href="mailto:info@makelifeeasy.co.in">info@makelifeeasy.co.in</a><button type="button" onClick={copyEmail} aria-label="Copy email address">{copied ? "Copied" : "Copy email"}<span aria-hidden="true">{copied ? "✓" : "▣"}</span></button></div>
-          <span aria-live="polite" className="portfolio-copy-feedback">{copied ? "Email address copied to clipboard." : ""}</span>
+          <div className="store-eyebrow"><span /> CONNECT WITH OUR TEAM</div>
+          <h2 id="portfolio-contact-title">Business Enquiries &amp; Hiring</h2>
+          <p className="portfolio-contact-intro">For partnerships, business enquiries and career opportunities, contact our team.</p>
+          <div className="portfolio-contact-grid">
+            <div className="portfolio-contact-details">
+              <a className="portfolio-contact-method" href="tel:+919629786034">
+                <span className="portfolio-contact-icon" aria-hidden="true">☎</span>
+                <span><small>CALL OUR TEAM</small><strong>+91 96297 86034</strong></span>
+                <span className="portfolio-contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div className="portfolio-contact-method portfolio-contact-email">
+                <span className="portfolio-contact-icon" aria-hidden="true">✉</span>
+                <span><small>EMAIL US</small><a href="mailto:info@makelifeeasy.co.in">info@makelifeeasy.co.in</a></span>
+                <button type="button" onClick={copyEmail} aria-label="Copy email address">{copied ? "Copied ✓" : "Copy"}</button>
+              </div>
+              <span aria-live="polite" className="portfolio-copy-feedback">{copied ? "Email address copied to clipboard." : ""}</span>
+            </div>
+            <aside className="portfolio-instagram-card" aria-label="Connect with MakeLifeEasy">
+              <div className="portfolio-instagram-copy"><span className="portfolio-instagram-kicker">STAY IN THE LOOP</span><strong>Follow what<br />we’re building.</strong><span>Meet the team, see what’s new, or start a conversation.</span></div>
+              <div className="portfolio-social-links">
+                <a className="portfolio-social-link portfolio-social-instagram" href="https://www.instagram.com/makelifeeasy_technologies/" target="_blank" rel="noreferrer"><span><small>FOLLOW US ON</small><strong>Instagram</strong></span><span aria-hidden="true">↗</span></a>
+                <a className="portfolio-social-link portfolio-social-whatsapp" href="https://wa.me/919629786034?text=Hello%20MakeLifeEasy%2C%20I%E2%80%99d%20like%20to%20connect." target="_blank" rel="noreferrer"><span><small>MESSAGE US ON</small><strong>WhatsApp</strong></span><span aria-hidden="true">↗</span></a>
+              </div>
+            </aside>
+          </div>
         </div>
       </section>
 
