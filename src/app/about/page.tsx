@@ -43,7 +43,7 @@ export default function AboutPage() {
             <h1 id="about-hero-title">MakeLifeEasy India Private Limited</h1>
             <p>
               An early-stage product company building for local commerce and
-              domain-focused business workflows. Two projects are in progress.
+              domain-focused business workflows. One project is live, with another in progress.
             </p>
             <div className="about-hero-actions">
               <Link className="about-primary-link" href="#projects">See projects <span aria-hidden="true">↘</span></Link>
@@ -58,8 +58,8 @@ export default function AboutPage() {
 
           <aside aria-label="Current project status" className="about-northstar">
             <div className="about-northstar-topline"><span>CURRENT WORK</span><span aria-hidden="true" className="about-northstar-mark">02</span></div>
-            <p className="about-northstar-quote">Two projects in progress.</p>
-            <p className="about-northstar-copy">ProductStore TN is founder-led. DomainBridge AI is a team project.</p>
+            <p className="about-northstar-quote">One project live. One in progress.</p>
+            <p className="about-northstar-copy">ProductStore TN is live. DomainBridge AI remains in progress.</p>
             <div className="about-build-loop"><span>ProductStore TN</span><i aria-hidden="true">·</i><span>DomainBridge AI</span></div>
             <span className="about-northstar-caption">FIVE PROJECTS PLANNED</span>
           </aside>
@@ -73,14 +73,15 @@ export default function AboutPage() {
               <div className="store-eyebrow"><span /> PROJECTS</div>
               <h2 id="projects-title">Current work and planned projects.</h2>
             </div>
-            <p>Projects 01 and 02 are in progress. Projects 03–06 are planned and not in development.</p>
+            <p>ProductStore TN is live; DomainBridge AI is in progress. Projects 03–07 are planned and not in development.</p>
           </div>
           <div className="about-project-grid">
             <article className="about-project-card about-project-card-primary">
-              <div className="about-project-meta"><span>01 / IN PROGRESS</span><span>FOUNDER-LED</span></div>
+              <div className="about-project-meta"><span>01 / LIVE</span><span>FOUNDER-LED</span></div>
               <div className="about-project-monogram" aria-hidden="true">01</div>
               <h3>{productStoreProject.name}</h3>
               <p>The founder’s dream project: regional product discovery across Tamil Nadu.</p>
+              <a href={productStoreProject.url} target="_blank" rel="noreferrer">Visit live store <span aria-hidden="true">↗</span></a>
             </article>
             <article className="about-project-card about-project-card-secondary">
               <div className="about-project-meta"><span>02 / IN PROGRESS</span><span>TEAM PROJECT</span></div>

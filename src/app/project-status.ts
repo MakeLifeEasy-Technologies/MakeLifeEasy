@@ -1,14 +1,12 @@
-const productStoreTargetDate = "16 December 2026";
-
 export const productStoreProject = {
   name: "ProductStore TN",
-  status: "In progress",
-  phase: "Product development",
+  status: "Live",
+  phase: "Live product",
+  url: "https://store.makelifeeasy.co.in/",
   leadName: "Aravindh Raam Maharajan",
   leadRole: "Founder, CEO & CTO",
   leadFocus: "Project lead · Full-stack product engineering",
-  delivery: `Estimated MVP prototype delivery: ${productStoreTargetDate}`,
-  targetDate: productStoreTargetDate,
+  delivery: "Available now",
   researchCohort: {
     sellers: 6,
     sellersPerTier: 2,

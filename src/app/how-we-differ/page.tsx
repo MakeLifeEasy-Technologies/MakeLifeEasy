@@ -6,7 +6,7 @@ import { domainBridgeProject, productStoreProject } from "../project-status";
 export const metadata: Metadata = {
   title: "Project Scope — MakeLifeEasy India Private Limited",
   description:
-    "Current project status for MakeLifeEasy India Private Limited: two projects in progress and five planned concepts.",
+    "Current project status for MakeLifeEasy India Private Limited: ProductStore TN is live, DomainBridge AI is in progress, and five projects are planned.",
 };
 
 const plannedProjects = [
@@ -40,7 +40,7 @@ export default function ProjectScopePage() {
         <div className="page-shell idea-route-hero-inner">
           <div className="store-eyebrow"><span /> PROJECT STATUS</div>
           <h1 id="scope-title">Project scope.</h1>
-          <p>Two projects in progress. Four planned concepts.</p>
+          <p>One project live, one in progress. Five planned concepts.</p>
           <div className="idea-route-actions">
             <Link className="store-primary-button" href="/#projects">View projects <span aria-hidden="true">↓</span></Link>
             <Link className="store-secondary-link" href="/#contact">Contact <span aria-hidden="true">↗</span></Link>
@@ -52,7 +52,7 @@ export default function ProjectScopePage() {
         <div className="page-shell">
           <div className="idea-route-section-heading">
             <div>
-              <div className="store-eyebrow"><span /> IN PROGRESS</div>
+              <div className="store-eyebrow"><span /> LIVE &amp; IN PROGRESS</div>
               <h2 id="current-projects-title">Current work</h2>
             </div>
           </div>
@@ -60,9 +60,10 @@ export default function ProjectScopePage() {
             <article className="difference-product-card">
               <div className="difference-product-number">01</div>
               <div className="difference-product-content">
-                <span>FOUNDER-LED · IN PROGRESS</span>
+                <span>FOUNDER-LED · LIVE</span>
                 <h3>{productStoreProject.name}</h3>
                 <p>The founder’s dream project: regional product discovery across Tamil Nadu.</p>
+                <a href={productStoreProject.url} target="_blank" rel="noreferrer">Visit live store <span aria-hidden="true">↗</span></a>
               </div>
             </article>
             <article className="difference-product-card">

@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "MakeLifeEasy India Private Limited — Product Company",
   description:
-    `MakeLifeEasy India Private Limited is an early-stage product company. ${productStoreProject.name} and ${domainBridgeProject.name} are in progress; four additional projects are planned.`,
+    `MakeLifeEasy India Private Limited is an early-stage product company. ${productStoreProject.name} is live and ${domainBridgeProject.name} is in progress; five additional projects are planned.`,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

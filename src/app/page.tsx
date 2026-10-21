@@ -3,9 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import SiteNavigation from "./components/site-navigation";
 import StoreMotion from "./components/store-motion";
+import { productStoreProject } from "./project-status";
 
 const projects = [
-  { number: "01", name: "ProductStore TN", description: "Local product discovery across Tamil Nadu.", status: "Live", label: "Founder-led · Dream project", link: "https://store.makelifeeasy.co.in/" },
+  { number: "01", name: productStoreProject.name, description: "Local product discovery across Tamil Nadu.", status: productStoreProject.status, label: "Founder-led · Dream project", link: productStoreProject.url },
   { number: "02", name: "DomainBridge AI", description: "AI for business workflows.", status: "In progress", label: "Team project" },
   { number: "03", name: "TraceForge Edge AI", description: "Automotive AI device monitoring and benchmark runs.", status: "Planned", label: "Founder-led · Dream project" },
   { number: "04", name: "Resto", description: "AI billing for iOS.", status: "Planned" },
