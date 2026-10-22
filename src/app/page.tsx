@@ -139,7 +139,7 @@ export default function Home() {
           <span aria-hidden="true" className="store-brand-mark">m</span>
           <span className="store-brand-copy">
             <span className="store-brand-wordmark">make<span>life</span>easy</span>
-            <span className="store-brand-company">India Private Limited</span>
+            <span className="store-brand-company">Technologies</span>
           </span>
         </a>
         <SiteNavigation items={[
@@ -152,7 +152,7 @@ export default function Home() {
 
       <section className="portfolio-hero page-shell" id="top">
         <div className="portfolio-hero-copy">
-            <div className="store-eyebrow"><span /> MAKELIFEEASY · INDIA PRIVATE LIMITED</div>
+            <div className="store-eyebrow"><span /> MAKELIFEEASY · TECHNOLOGIES</div>
           <h1>Building products for <em>real needs.</em></h1>
           <p>One project live. One in progress.</p>
           <a className="store-primary-button" href="#projects">View projects <span aria-hidden="true">↓</span></a>
@@ -232,11 +232,11 @@ export default function Home() {
 
       <footer className="store-footer">
         <div className="page-shell store-footer-main">
-          <a aria-label="MakeLifeEasy India Private Limited home" className="store-brand store-footer-brand" href="#top"><span aria-hidden="true" className="store-brand-mark">m</span><span>make<span>life</span>easy</span></a>
-          <p>MakeLifeEasy India Private Limited</p>
+          <a aria-label="MakeLifeEasy Technologies home" className="store-brand store-footer-brand" href="#top"><span aria-hidden="true" className="store-brand-mark">m</span><span>make<span>life</span>easy</span></a>
+          <p>MakeLifeEasy Technologies</p>
           <nav aria-label="Footer navigation"><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="/about">About Us</a></nav>
         </div>
-        <div className="page-shell store-footer-bottom"><span>© 2026 MakeLifeEasy India Private Limited</span></div>
+        <div className="page-shell store-footer-bottom"><span>© 2026 MakeLifeEasy Technologies</span></div>
       </footer>
       <StoreMotion />
     </main>

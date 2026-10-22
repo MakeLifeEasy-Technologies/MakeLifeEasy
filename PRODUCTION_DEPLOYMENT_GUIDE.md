@@ -1,6 +1,6 @@
 # Production deployment guide
 
-This guide describes the current Cloudflare Pages Free deployment of the MakeLifeEasy Technologies India Private Limited company/concept website. It does not launch the marketplace or deploy the FastAPI backend.
+This guide describes the current Cloudflare Pages Free deployment of the MakeLifeEasy Technologies company/concept website. It does not launch the marketplace or deploy the FastAPI backend.
 
 ## Hosting plan
 

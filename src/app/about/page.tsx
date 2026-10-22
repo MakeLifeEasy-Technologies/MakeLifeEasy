@@ -4,9 +4,9 @@ import SiteNavigation from "../components/site-navigation";
 import { domainBridgeProject, productStoreProject } from "../project-status";
 
 export const metadata: Metadata = {
-  title: "About Us — MakeLifeEasy India Private Limited",
+  title: "About Us — MakeLifeEasy Technologies",
   description:
-    "Learn about MakeLifeEasy India Private Limited, its product work, and the current status of its projects.",
+    "Learn about MakeLifeEasy Technologies, its product work, and the current status of its projects.",
 };
 
 const futureProjects = [
@@ -21,11 +21,11 @@ export default function AboutPage() {
   return (
     <main className="store-homepage about-page">
       <header className="store-site-header">
-        <Link aria-label="MakeLifeEasy India Private Limited home" className="store-brand" href="/">
+        <Link aria-label="MakeLifeEasy Technologies home" className="store-brand" href="/">
           <span aria-hidden="true" className="store-brand-mark">m</span>
           <span className="store-brand-copy">
             <span className="store-brand-wordmark">make<span>life</span>easy</span>
-            <span className="store-brand-company">India Private Limited</span>
+            <span className="store-brand-company">Technologies</span>
           </span>
         </Link>
         <SiteNavigation items={[
@@ -40,7 +40,7 @@ export default function AboutPage() {
         <div className="page-shell about-hero-grid">
           <div className="about-hero-copy">
             <div className="store-eyebrow"><span /> ABOUT THE COMPANY</div>
-            <h1 id="about-hero-title">MakeLifeEasy India Private Limited</h1>
+            <h1 id="about-hero-title">MakeLifeEasy Technologies</h1>
             <p>
               An early-stage product company building for local commerce and
               domain-focused business workflows. One project is live, with another in progress.
@@ -123,7 +123,7 @@ export default function AboutPage() {
         <div className="page-shell about-cta-content">
           <div>
             <span>CONTACT</span>
-            <h2 id="about-contact-title">MakeLifeEasy India Private Limited</h2>
+            <h2 id="about-contact-title">MakeLifeEasy Technologies</h2>
             <p>For general enquiries, contact the company at:</p>
           </div>
           <a className="about-cta-link" href="mailto:info@makelifeeasy.co.in">info@makelifeeasy.co.in <span aria-hidden="true">↗</span></a>
@@ -135,10 +135,10 @@ export default function AboutPage() {
           <Link aria-label="MakeLifeEasy home" className="store-brand store-footer-brand" href="/">
             <span aria-hidden="true" className="store-brand-mark">m</span><span>make<span>life</span>easy</span>
           </Link>
-          <p>MakeLifeEasy India Private Limited</p>
+          <p>MakeLifeEasy Technologies</p>
           <nav aria-label="Footer navigation"><Link href="/#projects">Projects</Link><Link href="/#contact">Contact</Link><Link href="/about">About Us</Link></nav>
         </div>
-        <div className="page-shell store-footer-bottom"><span>© 2026 MakeLifeEasy India Private Limited. All rights reserved.</span><span>Company and project information.</span></div>
+        <div className="page-shell store-footer-bottom"><span>© 2026 MakeLifeEasy Technologies. All rights reserved.</span><span>Company and project information.</span></div>
       </footer>
     </main>
   );

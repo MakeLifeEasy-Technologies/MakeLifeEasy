@@ -44,7 +44,7 @@ export default function DomainBridgePage() {
           <span aria-hidden="true" className="store-brand-mark">m</span>
           <span className="store-brand-copy">
             <span className="store-brand-wordmark">make<span>life</span>easy</span>
-            <span className="store-brand-company">India Private Limited</span>
+            <span className="store-brand-company">Technologies</span>
           </span>
         </Link>
         <SiteNavigation
@@ -252,7 +252,7 @@ export default function DomainBridgePage() {
             <span aria-hidden="true" className="store-brand-mark">m</span>
             <span className="store-brand-wordmark">make<span>life</span>easy</span>
           </Link>
-          <p>MakeLifeEasy India Private Limited</p>
+          <p>MakeLifeEasy Technologies</p>
           <nav aria-label="Footer navigation">
             <Link href="/">Company home</Link>
             <Link href="/how-we-differ">Project scope</Link>
@@ -262,7 +262,7 @@ export default function DomainBridgePage() {
           </nav>
         </div>
         <div className="page-shell store-footer-bottom">
-          <span>© 2026 MakeLifeEasy India Private Limited. All rights reserved.</span>
+          <span>© 2026 MakeLifeEasy Technologies. All rights reserved.</span>
           <span>DomainBridge AI is an in-progress prototype. Its delivery target is not set, and pricing is not available.</span>
         </div>
       </footer>

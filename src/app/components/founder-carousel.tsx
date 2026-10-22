@@ -17,7 +17,7 @@ const slides = [
     alt: "Portrait of MakeLifeEasy Co-Founder and Business Head Pavin Sankar.",
     label: "FOUNDING LEADERSHIP",
     title: "Pavin Sankar · Co-Founder & Business Head.",
-    description: "Co-Founder and Business Head of MakeLifeEasy India Private Limited.",
+    description: "Co-Founder and Business Head of MakeLifeEasy Technologies.",
     position: "center 38%",
   },
   {

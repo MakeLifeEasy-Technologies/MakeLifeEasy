@@ -2,7 +2,7 @@
 
 Amma,
 
-I want to show you the website I have been building for **MakeLifeEasy Technologies India Private Limited**. The first version is already online, and I can share it with you and my business team today:
+I want to show you the website I have been building for **MakeLifeEasy Technologies**. The first version is already online, and I can share it with you and my business team today:
 
 **https://makelifeeasy-technologies-india.netlify.app/**
 

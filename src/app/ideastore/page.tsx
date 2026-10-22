@@ -4,7 +4,7 @@ import SiteNavigation from "../components/site-navigation";
 import StoreMotion from "../components/store-motion";
 
 export const metadata: Metadata = {
-  title: "IdeaStoreTN — Planned Project at MakeLifeEasy India Private Limited",
+  title: "IdeaStoreTN — Planned Project at MakeLifeEasy Technologies",
   description:
     "Explore MakeLifeEasy's planned IdeaStoreTN concept for community ideas, prototype discovery, and voluntary creator sponsorship.",
 };
@@ -161,7 +161,7 @@ export default function IdeaStorePage() {
           </nav>
         </div>
         <div className="page-shell store-footer-bottom">
-          <span>© 2026 MakeLifeEasy India Private Limited. All rights reserved.</span>
+          <span>© 2026 MakeLifeEasy Technologies. All rights reserved.</span>
           <span>IdeaStoreTN, InventScore rankings, prototype uploads, and sponsorship connections are not live.</span>
         </div>
       </footer>

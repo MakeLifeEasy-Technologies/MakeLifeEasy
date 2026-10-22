@@ -4,9 +4,9 @@ import SiteNavigation from "../components/site-navigation";
 import { domainBridgeProject, productStoreProject } from "../project-status";
 
 export const metadata: Metadata = {
-  title: "Project Scope — MakeLifeEasy India Private Limited",
+  title: "Project Scope — MakeLifeEasy Technologies",
   description:
-    "Current project status for MakeLifeEasy India Private Limited: ProductStore TN is live, DomainBridge AI is in progress, and five projects are planned.",
+    "Current project status for MakeLifeEasy Technologies: ProductStore TN is live, DomainBridge AI is in progress, and five projects are planned.",
 };
 
 const plannedProjects = [
@@ -25,7 +25,7 @@ export default function ProjectScopePage() {
           <span aria-hidden="true" className="store-brand-mark">m</span>
           <span className="store-brand-copy">
             <span className="store-brand-wordmark">make<span>life</span>easy</span>
-            <span className="store-brand-company">India Private Limited</span>
+            <span className="store-brand-company">Technologies</span>
           </span>
         </Link>
         <SiteNavigation items={[
@@ -104,7 +104,7 @@ export default function ProjectScopePage() {
         <div className="page-shell idea-route-cta-inner">
           <div>
             <span className="idea-route-status"><i /> EARLY-STAGE COMPANY</span>
-            <h2>MakeLifeEasy India Private Limited</h2>
+            <h2>MakeLifeEasy Technologies</h2>
           </div>
           <Link className="store-primary-button" href="/#contact">Reach out to us <span aria-hidden="true">↗</span></Link>
         </div>
@@ -116,7 +116,7 @@ export default function ProjectScopePage() {
             <span aria-hidden="true" className="store-brand-mark">m</span>
             <span>make<span>life</span>easy</span>
           </Link>
-          <p>MakeLifeEasy India Private Limited</p>
+          <p>MakeLifeEasy Technologies</p>
           <nav aria-label="Footer navigation">
             <Link href="/">Home</Link>
             <Link href="/#projects">Projects</Link>
@@ -125,7 +125,7 @@ export default function ProjectScopePage() {
           </nav>
         </div>
         <div className="page-shell store-footer-bottom">
-          <span>© 2026 MakeLifeEasy India Private Limited. All rights reserved.</span>
+          <span>© 2026 MakeLifeEasy Technologies. All rights reserved.</span>
         </div>
       </footer>
     </main>
