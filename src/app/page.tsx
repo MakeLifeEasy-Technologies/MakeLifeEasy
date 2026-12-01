@@ -153,8 +153,8 @@ export default function Home() {
       <section className="portfolio-hero page-shell" id="top">
         <div className="portfolio-hero-copy">
             <div className="store-eyebrow"><span /> MAKELIFEEASY · TECHNOLOGIES</div>
-          <h1>Building products for <em>real needs.</em></h1>
-          <p>One project live. One in progress.</p>
+          <h1>Technology that makes work <em>easier.</em></h1>
+          <p>We build practical digital products for commerce, teams and modern businesses.</p>
           <a className="store-primary-button" href="#projects">View projects <span aria-hidden="true">↓</span></a>
         </div>
         <div className="portfolio-orbit" aria-hidden="true">
@@ -177,7 +177,7 @@ export default function Home() {
           <div className="portfolio-carousel-wrap" onMouseEnter={() => setCarouselPaused(true)} onMouseLeave={(event) => { if (!window.matchMedia("(pointer: coarse)").matches && !event.currentTarget.contains(document.activeElement)) setCarouselPaused(false); }} onFocusCapture={() => setCarouselPaused(true)} onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget as Node | null) && !window.matchMedia("(pointer: coarse)").matches) setCarouselPaused(false); }}>
             <button className="portfolio-carousel-arrow portfolio-carousel-prev" type="button" onClick={() => moveToProject(Math.max(0, activeProject - 1), true)} aria-label="Previous project" disabled={activeProject === 0}>←</button>
             <div className="portfolio-project-track" ref={projectTrackRef} onScroll={updateActiveProject} onTouchStart={() => setCarouselPaused(true)} onWheel={() => setCarouselPaused(true)} role="region" aria-roledescription="carousel" aria-label="Live and in progress projects">
-            {showcaseProjects.map((project, index) => <ProjectCard key={project.number} project={project} selected={activeProject === index} />)}
+              {showcaseProjects.map((project, index) => <ProjectCard key={project.number} project={project} selected={activeProject === index} />)}
             </div>
             <button className="portfolio-carousel-arrow portfolio-carousel-next" type="button" onClick={() => moveToProject(Math.min(showcaseProjects.length - 1, activeProject + 1), true)} aria-label="Next project" disabled={activeProject === showcaseProjects.length - 1}>→</button>
           </div>
@@ -186,6 +186,16 @@ export default function Home() {
             <span><strong>{String(activeProject + 1).padStart(2, "0")}</strong> / {String(showcaseProjects.length).padStart(2, "0")}</span>
           </div>
           <div className="portfolio-team-note"><p>Aravindh Raam Maharajan · Founder<br />Pavin Sankar · Co-Founder &amp; Business Head<br />Kavin Dharmalingam · Solution Architect, DomainBridge AI</p></div>
+          <div className="portfolio-platforms" aria-labelledby="portfolio-platforms-title">
+            <h3 id="portfolio-platforms-title">Explore our platforms</h3>
+            <div className="portfolio-platform-links">
+              <a href="https://ai.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">MakeLifeEasy AI</span><span className="portfolio-platform-url">ai.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://mail.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">MakeLifeEasy Mail</span><span className="portfolio-platform-url">mail.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://planform.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">Planform</span><span className="portfolio-platform-url">planform.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://store.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">ProductStore TN</span><span className="portfolio-platform-url">store.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://salesnote.pages.dev/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">SalesNote</span><span className="portfolio-platform-url">salesnote.pages.dev</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
         </div>
       </section>
 

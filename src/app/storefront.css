@@ -846,6 +846,7 @@
 .portfolio-team-note{display:flex;max-width:720px;align-items:center;gap:15px;margin:27px auto 0;padding:15px 19px;border:1px solid #e1e6dc;background:rgba(255,255,255,.65)}
 .portfolio-team-mark{display:grid;width:38px;height:38px;flex:none;place-items:center;border-radius:50%;background:#e7eee2;color:#557451;font-family:var(--font-display);font-size:15px}
 .portfolio-team-note p{margin:0;color:#70796f;font-size:11px;line-height:1.65}.portfolio-team-note strong{color:#3f5542}
+.portfolio-platforms{max-width:900px;margin:38px auto 0}.portfolio-platforms h3{margin:0 0 16px;color:#687468;font-size:10px;font-weight:700;letter-spacing:.14em;text-align:center;text-transform:uppercase}.portfolio-platform-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.portfolio-platform-links a{position:relative;display:flex;min-height:68px;flex-direction:column;justify-content:center;gap:4px;padding:13px 48px 13px 17px;border:1px solid #e1e7de;border-radius:12px;background:rgba(255,255,255,.76);color:#304b35;text-align:left;text-decoration:none;transition:border-color .18s,background .18s,box-shadow .18s,transform .18s}.portfolio-platform-links a:hover{transform:translateY(-2px);border-color:#b8c9b4;background:#fff;box-shadow:0 8px 20px rgba(39,61,42,.07)}.portfolio-platform-name{color:#344b36;font-size:13px;font-weight:650;line-height:1.25}.portfolio-platform-url{color:#899286;font-size:10px;line-height:1.3;overflow-wrap:anywhere}.portfolio-platform-arrow{position:absolute;top:50%;right:17px;display:grid;width:26px;height:26px;place-items:center;border:1px solid #e5e9e2;border-radius:50%;color:#738771;font-size:13px;transform:translateY(-50%);transition:background .18s,color .18s}.portfolio-platform-links a:hover .portfolio-platform-arrow{border-color:#557850;background:#557850;color:#fff}
 .portfolio-contact-section{padding-block:104px 110px;background:#e8eee5}
 .portfolio-contact-inner{display:flex;align-items:center;flex-direction:column;text-align:center}
 .portfolio-contact-inner .store-eyebrow{font-size:9px}
@@ -895,6 +896,7 @@
 @media(max-width:900px){.portfolio-hero{min-height:unset;grid-template-columns:1fr 360px;gap:25px;padding-block:70px}.portfolio-orbit{width:360px}.portfolio-project-track .portfolio-project-card{flex-basis:82%}.portfolio-project-copy h3,.portfolio-project-copy p{min-height:unset}}
 @media(max-width:700px){.portfolio-home .store-site-header{width:calc(100% - 36px)}.portfolio-home .store-header-link{display:none}.portfolio-hero{grid-template-columns:1fr;gap:46px;padding-block:65px 62px}.portfolio-hero-copy h1{font-size:clamp(46px,12vw,66px)}.portfolio-orbit{width:min(100%,360px);justify-self:center}.portfolio-section-heading{align-items:flex-start;flex-direction:column;gap:14px}.portfolio-projects-section{padding-block:67px}.portfolio-carousel-wrap{grid-template-columns:minmax(0,1fr);gap:0}.portfolio-carousel-arrow{position:absolute;z-index:2;top:112px;width:36px;height:36px;background:rgba(255,255,255,.92);box-shadow:0 5px 15px rgba(35,55,38,.12)}.portfolio-carousel-prev{left:12px}.portfolio-carousel-next{right:12px}.portfolio-project-track{gap:13px;padding:8px 2px 20px}.portfolio-project-track .portfolio-project-card{flex-basis:88%;min-height:410px}.portfolio-project-track .portfolio-project-art{height:215px}.portfolio-project-track .portfolio-project-copy{padding:20px 21px 24px}.portfolio-project-track .portfolio-project-copy h3{font-size:25px}.portfolio-project-track .portfolio-project-copy p{font-size:12px}.portfolio-project-top{top:13px;right:13px;left:13px}.portfolio-contact-section{padding-block:73px}.portfolio-contact-grid{grid-template-columns:1fr;gap:15px;margin-top:28px}.portfolio-contact-method{padding-inline:8px}.portfolio-instagram-card{min-height:205px}.portfolio-home .store-footer-main{grid-template-columns:1fr;gap:16px}.portfolio-home .store-footer nav{flex-wrap:wrap}.portfolio-home .store-footer-bottom{gap:7px}}
 @media(max-width:430px){.portfolio-project-track .portfolio-project-card{flex-basis:92%;min-height:385px}.portfolio-project-track .portfolio-project-art{height:185px}.portfolio-team-note{align-items:flex-start;padding:13px}.portfolio-orbit{width:290px}.portfolio-orbit-node{width:37px;height:37px}.portfolio-orbit-core{width:112px;height:112px}.portfolio-orbit-caption{right:3%;bottom:8%;font-size:11px}}
+@media(max-width:520px){.portfolio-platform-links{grid-template-columns:1fr}.portfolio-platforms{margin-top:29px}.portfolio-platform-links a{min-height:63px}}
 @media(prefers-reduced-motion:reduce){.portfolio-home *, .portfolio-home *::before,.portfolio-home *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 .portfolio-orbit{isolation:isolate;transition:transform .8s cubic-bezier(.2,.8,.2,1),box-shadow .8s ease,border-color .5s ease;animation:portfolio-float 6s ease-in-out infinite,portfolio-orbit-glow 5s ease-in-out infinite}
 .portfolio-orbit:hover{transform:scale(1.035) rotate(-2deg);border-color:#c3d3bd;box-shadow:0 40px 90px rgba(38,60,42,.15),inset 0 0 45px rgba(127,158,117,.1)}
@@ -1466,3 +1468,61 @@ html::-webkit-scrollbar{display:none;width:0;height:0}
   .homepage-page .store-brand-copy{min-width:0;max-width:140px}
   .homepage-page .store-brand-company{white-space:normal;font-size:7px;letter-spacing:.05em;line-height:1.3}
 }
+
+/* Corporate portfolio refinement */
+.portfolio-home .store-site-header{min-height:82px}
+.portfolio-home .store-primary-button{min-height:48px;border-radius:4px;box-shadow:none;font-weight:650}
+.portfolio-hero{min-height:550px;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);gap:clamp(36px,6vw,82px);padding-block:66px 74px}
+.portfolio-hero-copy h1{max-width:650px;font-family:var(--font-sans);font-size:clamp(46px,5.6vw,70px);font-weight:650;letter-spacing:-.065em;line-height:1.03}
+.portfolio-hero-copy h1 em{color:#55785c;font-style:normal}
+.portfolio-hero-copy>p{max-width:510px;margin-top:20px;font-size:16px;line-height:1.75}
+.portfolio-orbit{width:min(100%,430px);border-radius:28px;background:linear-gradient(145deg,#f1f4ee,#e8eee6);box-shadow:0 16px 36px rgba(38,60,42,.07);animation:portfolio-float 8s ease-in-out infinite}
+.portfolio-orbit-ring{inset:14%;transform:rotate(-24deg) scaleY(.72)}
+.portfolio-orbit-ring-two{inset:25%;transform:rotate(34deg) scaleY(.78)}
+.portfolio-orbit-core{width:126px;height:126px;box-shadow:0 8px 24px rgba(42,62,44,.08)}
+.portfolio-orbit-ring{animation:portfolio-ring-drift 24s linear infinite,portfolio-ring-breathe 7s ease-in-out infinite alternate}
+.portfolio-orbit-core{animation:portfolio-core-breathe 6s ease-in-out infinite}
+.portfolio-orbit-core i,.portfolio-orbit-node{animation:portfolio-node-pulse 4.5s ease-in-out infinite,portfolio-node-float 6s ease-in-out infinite}
+.portfolio-orbit-spark{animation:portfolio-spark 4s ease-in-out infinite}
+.portfolio-orbit-node{width:40px;height:40px;box-shadow:0 4px 12px rgba(42,62,44,.08)}
+.portfolio-orbit:hover{transform:none;box-shadow:none}
+.portfolio-projects-section{padding-block:76px 72px;background:#f4f5f1}
+.portfolio-section-heading{margin-bottom:25px}
+.portfolio-section-heading h2,.portfolio-contact-inner h2{font-family:var(--font-sans);font-size:clamp(32px,3.5vw,42px);font-weight:620;letter-spacing:-.045em;line-height:1.12}
+.portfolio-carousel-wrap{display:grid;grid-template-columns:40px minmax(0,1fr) 40px;gap:16px}
+.portfolio-project-track{gap:16px;padding:8px 4px 20px;scroll-behavior:smooth}
+.portfolio-project-track .portfolio-project-card{flex:0 0 min(84%,900px);min-height:420px;border:1px solid #e1e6df;border-radius:8px;opacity:.72;transform:translateY(4px);box-shadow:0 5px 18px rgba(36,55,39,.035);transition:opacity .45s,transform .45s,border-color .2s,box-shadow .2s}
+.portfolio-project-track .portfolio-project-card.is-current-slide{opacity:1;transform:none;box-shadow:0 10px 28px rgba(36,55,39,.075)}
+.portfolio-project-track .portfolio-project-card:hover{transform:translateY(-3px);border-color:#c6d2c3;box-shadow:0 14px 30px rgba(36,55,39,.09);filter:none}
+.portfolio-project-track .portfolio-project-art{height:220px}
+.portfolio-project-track .portfolio-project-copy{padding:22px 24px 25px}
+.portfolio-project-track .portfolio-project-copy h3,.portfolio-project-track .portfolio-project-title-row h3{min-height:0;font-family:var(--font-sans);font-size:21px;font-weight:620;letter-spacing:-.035em}
+.portfolio-project-track .portfolio-project-copy p{min-height:0;max-width:unset;color:#69746b;font-size:13px;line-height:1.65}
+.portfolio-project-track .portfolio-tech-art{margin-block:13px 12px}
+.portfolio-project-track .portfolio-project-art svg{animation:portfolio-art-hover 7s ease-in-out infinite}
+.portfolio-project-track .portfolio-project-card:hover .portfolio-project-art svg{transform:scale(1.035);filter:drop-shadow(0 8px 12px rgba(45,73,50,.12))}
+.portfolio-project-track .portfolio-project-card:hover .portfolio-project-copy h3{transform:translateX(2px)}
+.portfolio-project-track .portfolio-project-card:hover .portfolio-project-art .art-store,.portfolio-project-track .portfolio-project-card:hover .portfolio-project-art .art-bridge,.portfolio-project-track .portfolio-project-card:hover .portfolio-project-art .art-traceforge{transform:translateY(-3px) scale(1.02);filter:drop-shadow(0 5px 8px rgba(45,73,50,.13))}
+.portfolio-carousel-arrow{width:40px;height:40px;border-radius:8px;background:#fff}
+.portfolio-team-note{max-width:100%;justify-content:center;margin-top:24px;border-color:#e3e7e1;border-radius:6px;background:#fff}
+.portfolio-team-note p{color:#667168;text-align:center}
+.portfolio-platforms{max-width:100%;margin-top:48px;padding-top:30px;border-top:1px solid #e0e5de}
+.portfolio-platforms h3{margin-bottom:18px;color:#536353;font-size:11px;letter-spacing:.12em}
+.portfolio-platform-links{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.portfolio-platform-links a{min-height:72px;border-radius:7px;background:#fff}
+.portfolio-planned-section{padding-block:72px 78px;background:#fff}
+.portfolio-planned-section .portfolio-section-heading{margin-bottom:25px}
+.portfolio-planned-grid{gap:16px}
+.portfolio-planned-grid .portfolio-project-card{border-radius:8px;box-shadow:0 4px 16px rgba(36,55,39,.035)}
+.portfolio-planned-grid .portfolio-project-copy h3{font-family:var(--font-sans);font-size:19px;font-weight:600;letter-spacing:-.025em}
+.portfolio-planned-grid .portfolio-project-art svg{animation:portfolio-art-hover 7.5s ease-in-out infinite}
+.portfolio-planned-grid .portfolio-project-card:hover .portfolio-project-art svg{transform:scale(1.025);filter:drop-shadow(0 7px 10px rgba(45,73,50,.11))}
+.portfolio-planned-grid .portfolio-project-card:hover{transform:translateY(-3px);filter:none}
+.portfolio-contact-section{padding-block:78px;background:#eef2ec}
+.portfolio-contact-inner h2{margin-top:13px}
+.portfolio-contact-grid{margin-top:30px}
+.portfolio-instagram-card{border-radius:8px;box-shadow:0 6px 20px rgba(36,55,39,.045)}
+.portfolio-home .store-footer{padding-top:30px}
+@media(max-width:900px){.portfolio-hero{grid-template-columns:minmax(0,1fr) minmax(270px,300px);gap:25px}.portfolio-project-track .portfolio-project-card{flex-basis:88%}.portfolio-project-track .portfolio-project-art{height:190px}.portfolio-platform-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.portfolio-hero{grid-template-columns:1fr;gap:35px;padding-block:54px 56px}.portfolio-orbit{width:min(100%,350px);justify-self:center}.portfolio-projects-section,.portfolio-planned-section,.portfolio-contact-section{padding-block:58px}.portfolio-contact-inner h2{font-size:clamp(30px,8vw,39px)}}
+@media(max-width:520px){.portfolio-platform-links{grid-template-columns:1fr}.portfolio-team-note{padding:14px}.portfolio-hero-copy h1{font-size:clamp(42px,11vw,56px)}}
