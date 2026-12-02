@@ -194,6 +194,7 @@ export default function Home() {
               <a href="https://planform.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">Planform</span><span className="portfolio-platform-url">planform.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
               <a href="https://store.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">ProductStore TN</span><span className="portfolio-platform-url">store.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
               <a href="https://salesnote.pages.dev/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">SalesNote</span><span className="portfolio-platform-url">salesnote.pages.dev</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://howdy.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">Howdy</span><span className="portfolio-platform-url">howdy.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>
