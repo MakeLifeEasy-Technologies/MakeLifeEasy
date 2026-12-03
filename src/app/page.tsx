@@ -187,14 +187,18 @@ export default function Home() {
           </div>
           <div className="portfolio-team-note"><p>Aravindh Raam Maharajan · Founder<br />Pavin Sankar · Co-Founder &amp; Business Head<br />Kavin Dharmalingam · Solution Architect, DomainBridge AI</p></div>
           <div className="portfolio-platforms" aria-labelledby="portfolio-platforms-title">
-            <h3 id="portfolio-platforms-title">Explore our platforms</h3>
+            <div className="portfolio-platforms-heading">
+              <span>THE MAKELIFEEASY ECOSYSTEM</span>
+              <h2 id="portfolio-platforms-title">Explore our platforms</h2>
+              <p>Open a platform to explore the products and tools we’re building.</p>
+            </div>
             <div className="portfolio-platform-links">
-              <a href="https://ai.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">MakeLifeEasy AI</span><span className="portfolio-platform-url">ai.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
-              <a href="https://mail.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">MakeLifeEasy Mail</span><span className="portfolio-platform-url">mail.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
-              <a href="https://planform.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">Planform</span><span className="portfolio-platform-url">planform.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
-              <a href="https://store.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">ProductStore TN</span><span className="portfolio-platform-url">store.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
-              <a href="https://salesnote.pages.dev/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">SalesNote</span><span className="portfolio-platform-url">salesnote.pages.dev</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
-              <a href="https://howdy.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-name">Howdy</span><span className="portfolio-platform-url">howdy.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://ai.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-icon" aria-hidden="true">AI</span><span className="portfolio-platform-name">MakeLifeEasy AI</span><span className="portfolio-platform-url">ai.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://mail.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-icon" aria-hidden="true">M</span><span className="portfolio-platform-name">MakeLifeEasy Mail</span><span className="portfolio-platform-url">mail.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://planform.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-icon" aria-hidden="true">P</span><span className="portfolio-platform-name">Planform</span><span className="portfolio-platform-url">planform.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://store.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-icon" aria-hidden="true">TN</span><span className="portfolio-platform-name">ProductStore TN</span><span className="portfolio-platform-url">store.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://salesnote.pages.dev/" target="_blank" rel="noreferrer"><span className="portfolio-platform-icon" aria-hidden="true">S</span><span className="portfolio-platform-name">SalesNote</span><span className="portfolio-platform-url">salesnote.pages.dev</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
+              <a href="https://howdy.makelifeeasy.co.in/" target="_blank" rel="noreferrer"><span className="portfolio-platform-icon" aria-hidden="true">H</span><span className="portfolio-platform-name">Howdy</span><span className="portfolio-platform-url">howdy.makelifeeasy.co.in</span><span className="portfolio-platform-arrow" aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>
