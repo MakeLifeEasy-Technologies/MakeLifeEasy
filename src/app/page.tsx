@@ -158,14 +158,21 @@ export default function Home() {
           <a className="store-primary-button" href="#projects">View projects <span aria-hidden="true">↓</span></a>
         </div>
         <div className="portfolio-orbit" aria-hidden="true">
+          <div className="portfolio-orbit-topline"><span className="portfolio-orbit-live"><i /> ALL SYSTEMS CONNECTED</span><span>01 — 06</span></div>
           <div className="portfolio-orbit-ring portfolio-orbit-ring-one" />
           <div className="portfolio-orbit-ring portfolio-orbit-ring-two" />
+          <svg className="portfolio-network-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <defs><linearGradient id="network-stroke" x1="0" x2="1" y1="0" y2="1"><stop stopColor="#d4efac" stopOpacity=".72"/><stop offset="1" stopColor="#93c8a5" stopOpacity=".18"/></linearGradient></defs>
+            <path d="M50 50 49 17M50 50 88 34M50 50 84 75M50 50 48 88M50 50 15 75M50 50 12 34" />
+            <circle cx="50" cy="50" r="1.3"/><circle cx="49" cy="17" r=".8"/><circle cx="88" cy="34" r=".8"/><circle cx="84" cy="75" r=".8"/><circle cx="48" cy="88" r=".8"/><circle cx="15" cy="75" r=".8"/><circle cx="12" cy="34" r=".8"/>
+          </svg>
           <div className="portfolio-orbit-core"><span>m</span><small>PRODUCT<br />ECOSYSTEM</small></div>
           <span className="portfolio-orbit-node node-one">AI</span><span className="portfolio-orbit-node node-two">MAIL</span>
           <span className="portfolio-orbit-node node-three">PLANFORM</span><span className="portfolio-orbit-node node-four">TN STORE</span>
           <span className="portfolio-orbit-node node-five">SALESNOTE</span><span className="portfolio-orbit-node node-six">HOWDY</span>
           <span className="portfolio-orbit-spark orbit-spark-one" /><span className="portfolio-orbit-spark orbit-spark-two" />
           <span className="portfolio-orbit-spark orbit-spark-three" />
+          <div className="portfolio-orbit-footer"><span>ONE COMPANY</span><i /><span>CONNECTED PRODUCTS</span></div>
         </div>
       </section>
 
