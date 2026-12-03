@@ -1875,3 +1875,57 @@ html::-webkit-scrollbar{display:none;width:0;height:0}
   .portfolio-home .portfolio-orbit:hover{border-color:#d7e2d2}
   .portfolio-home .portfolio-orbit:hover .portfolio-orbit-core{transform:none}
 }
+
+.portfolio-home .portfolio-contact-section{background:radial-gradient(ellipse at 18% 0%,rgba(151,180,132,.16),transparent 38%),linear-gradient(180deg,#f6f8f4,#edf2eb);color:#243329}
+.portfolio-home .portfolio-contact-section::before{border-color:rgba(78,111,75,.12);box-shadow:0 0 0 60px rgba(78,111,75,.035),0 0 0 120px rgba(78,111,75,.025)}
+.portfolio-home .portfolio-contact-inner .store-eyebrow{color:#71866b}
+.portfolio-home .portfolio-contact-inner .store-eyebrow>span{background:#94aa78}
+.portfolio-home .portfolio-contact-inner h2{color:#1d2d22}
+.portfolio-home .portfolio-contact-intro{color:#68776a}
+.portfolio-home .portfolio-contact-method{border-color:#dce5d9;background:rgba(255,255,255,.62);color:#36533a}
+.portfolio-home .portfolio-contact-method:hover{border-color:#c4d5be;background:#fff}
+.portfolio-home .portfolio-contact-method small{color:#71806b}
+.portfolio-home .portfolio-contact-method strong,.portfolio-home .portfolio-contact-email a{color:#2f4d36}
+.portfolio-home .portfolio-contact-icon{border-color:#d5e0d2;background:#f8faf6;color:#547451}
+.portfolio-home .portfolio-contact-arrow{color:#668260}
+.portfolio-home .portfolio-contact-email button,.portfolio-home .portfolio-email-row button{border-color:#cbd7c7;background:#f8faf6;color:#45654b}
+.portfolio-home .portfolio-contact-email button:hover,.portfolio-home .portfolio-email-row button:hover{background:#fff}
+.portfolio-home .portfolio-contact-details .portfolio-copy-feedback{color:#5b7757}
+.portfolio-home .portfolio-instagram-card{border-color:#dce5d8;background:linear-gradient(145deg,#fff,#f1f5ee);box-shadow:0 18px 40px rgba(35,57,38,.08)}
+.portfolio-home .portfolio-instagram-copy strong,.portfolio-home .portfolio-social-link strong{color:#2b3d30}
+.portfolio-home .portfolio-instagram-copy>span:last-child,.portfolio-home .portfolio-social-link small{color:#707b70}
+.portfolio-home .portfolio-instagram-kicker{color:#71866b}
+.portfolio-home .portfolio-social-link{border-color:#d7e1d3;background:rgba(255,255,255,.8);color:#34483a}
+.portfolio-home .portfolio-social-link:hover{border-color:#afc3a9;background:#fff}
+.portfolio-home .portfolio-social-link strong,.portfolio-home .portfolio-email-row>a{color:#344b36}
+.portfolio-home .store-footer{border-top-color:#dce5d8;background:#f8faf6}
+.portfolio-home .store-footer-brand{color:#28392d}
+.portfolio-home .store-footer nav{color:#677468}
+.portfolio-home .store-footer nav a:hover{color:#446d56}
+.portfolio-home .store-footer-bottom{border-color:#dce5d8;color:#7c8579}
+
+.idea-journey-section{background:linear-gradient(145deg,#f3f6ef,#eaf0e6);color:#26372b}
+.idea-journey-layout .store-eyebrow{color:#71866b}
+.idea-journey-layout .store-eyebrow>span{background:#94aa78}
+.idea-journey-layout h2,.idea-journey-steps h3{color:#293c30}
+.idea-journey-layout h2 em{color:#547b54}
+.idea-journey-layout>div:first-child>p{color:#68776a}
+.idea-journey-steps article{border-color:#d8e2d4}
+.idea-journey-steps article>span{color:#6e8966}
+.idea-journey-steps p,.idea-journey-steps .idea-sponsor-note{color:#707b70}
+
+.domainbridge-cta-section{background:linear-gradient(120deg,#f5f7f2,#eaf0e6);color:#26372b}
+.domainbridge-cta-inner .idea-route-status{color:#71866b}
+.domainbridge-cta-inner h2{color:#293c30}
+.domainbridge-cta-inner>div>p{color:#68776a}
+.domainbridge-cta-inner .store-primary-button{background:#294b35;color:#fff}
+.domainbridge-cta-inner .store-primary-button:hover{background:#3b6045}
+
+.about-page .about-northstar{border-color:#dce5d8;background:radial-gradient(ellipse at 88% 6%,rgba(137,169,121,.18),transparent 42%),linear-gradient(145deg,#fff,#edf3e8);color:#28392d}
+.about-page .about-northstar:before,.about-page .about-northstar:after{border-color:rgba(91,122,82,.14)}
+.about-page .about-northstar-topline,.about-page .about-northstar-caption{color:#71806b}
+.about-page .about-northstar-mark{border-color:#d5e0d2;background:#365b41;color:#fff}
+.about-page .about-northstar-quote{color:#26382b}
+.about-page .about-northstar-copy{color:#68766a}
+.about-page .about-build-loop{color:#405745}
+.about-page .about-build-loop i{color:#78966b}
