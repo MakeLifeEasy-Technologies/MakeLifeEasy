@@ -1793,3 +1793,85 @@ html::-webkit-scrollbar{display:none;width:0;height:0}
 }
 @media(hover:none){.portfolio-home .portfolio-orbit:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.portfolio-home .portfolio-network-lines,.portfolio-home .portfolio-orbit-live i{animation:none!important}}
+
+.portfolio-home .portfolio-orbit{border-color:#d7e2d2;background:radial-gradient(ellipse at 50% 45%,rgba(221,235,213,.72),transparent 40%),linear-gradient(145deg,#fbfcf8,#e8efe5);box-shadow:0 28px 64px rgba(48,72,48,.12),inset 0 1px #fff}
+.portfolio-home .portfolio-orbit::before{background-image:linear-gradient(rgba(64,91,62,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(64,91,62,.045) 1px,transparent 1px)}
+.portfolio-home .portfolio-orbit-topline,.portfolio-home .portfolio-orbit-footer{color:#657863}
+.portfolio-home .portfolio-orbit-live i{background:#789566;box-shadow:0 0 0 4px rgba(120,149,102,.14)}
+.portfolio-home .portfolio-network-lines{fill:#66855e;stroke:#8da581;stroke-width:.2}
+.portfolio-home .portfolio-network-lines circle{filter:drop-shadow(0 0 2px rgba(86,120,77,.24))}
+.portfolio-home .portfolio-orbit-ring{border-color:rgba(93,125,96,.18)}
+.portfolio-home .portfolio-orbit-ring-two{border-color:rgba(93,125,96,.12)}
+.portfolio-home .portfolio-orbit-core{border-color:#d2dfca;background:radial-gradient(circle at 36% 25%,#fff 0,#edf3e8 47%,#cbdcc1 100%);box-shadow:0 0 0 8px rgba(92,126,82,.07),0 16px 38px rgba(52,77,49,.16),inset -8px -10px 20px rgba(71,105,65,.1)}
+.portfolio-home .portfolio-orbit-core>span{color:#29432d}
+.portfolio-home .portfolio-orbit-core small{color:#62775c}
+.portfolio-home .portfolio-orbit-node{border-color:#d7e3d2;background:linear-gradient(150deg,#fff,#edf3e9);color:#36533a;box-shadow:0 8px 18px rgba(48,72,48,.1),inset 0 1px #fff}
+.portfolio-home .portfolio-orbit-node:hover{border-color:#b9cdae;background:linear-gradient(145deg,#e4eddc,#d1e0c7);color:#29432d;box-shadow:0 0 0 4px rgba(92,126,82,.08),0 12px 24px rgba(48,72,48,.12)}
+.portfolio-home .portfolio-orbit-spark{background:#92a77a;box-shadow:0 0 0 4px rgba(146,167,122,.12),0 0 12px rgba(115,145,95,.24)}
+
+/* Keep the portfolio's project directory calm and readable against the hero. */
+.portfolio-home .portfolio-orbit::after{content:none}
+.portfolio-home .portfolio-projects-section{background:radial-gradient(ellipse at 82% 0%,rgba(119,153,108,.12),transparent 34%),linear-gradient(180deg,#f6f8f4,#edf2eb);color:#1f2c22}
+.portfolio-home .portfolio-section-heading .store-eyebrow{color:#71866b}
+.portfolio-home .portfolio-section-heading .store-eyebrow>span{background:#94aa78}
+.portfolio-home .portfolio-section-heading h2{color:#1d2d22}
+.portfolio-home .portfolio-project-track .portfolio-project-card{border-color:#dfe7dc;box-shadow:0 20px 50px rgba(35,57,38,.09)}
+.portfolio-home .portfolio-project-track .portfolio-project-card.is-current-slide{border-color:#bfd0b9;box-shadow:0 22px 54px rgba(35,57,38,.13)}
+.portfolio-home .portfolio-carousel-arrow{border-color:#d5e0d2;background:rgba(255,255,255,.82);color:#36563d;backdrop-filter:blur(12px)}
+.portfolio-home .portfolio-carousel-arrow:hover:not(:disabled){background:#36563d;color:#fff}
+.portfolio-home .portfolio-carousel-controls{color:#68776a}
+.portfolio-home .portfolio-carousel-dots button{background:#c9d5c6}
+.portfolio-home .portfolio-carousel-dots button.is-current{background:#446d56}
+.portfolio-home .portfolio-team-note{border-color:#dce6d9;background:rgba(255,255,255,.68)}
+.portfolio-home .portfolio-team-note p{color:#536451}
+.portfolio-home .portfolio-platforms{border-color:#d6e0d4}
+.portfolio-home .portfolio-platforms-heading>span{color:#71866b}
+.portfolio-home .portfolio-platforms-heading h2{color:#2b3d30}
+.portfolio-home .portfolio-platforms-heading p{color:#707b70}
+
+/* Keep the ecosystem map still and make every label read cleanly. */
+.portfolio-home .portfolio-orbit,
+.portfolio-home .portfolio-orbit-ring,
+.portfolio-home .portfolio-orbit-core,
+.portfolio-home .portfolio-orbit-spark,
+.portfolio-home .portfolio-orbit-live i{animation:none}
+.portfolio-home .portfolio-orbit{transition:border-color .3s ease,box-shadow .3s ease,background .3s ease}
+.portfolio-home .portfolio-orbit:hover{transform:none;border-color:#aec4a5;box-shadow:0 35px 75px rgba(48,72,48,.18),inset 0 1px #fff}
+.portfolio-home .portfolio-orbit-ring,.portfolio-home .portfolio-orbit-spark{display:none}
+.portfolio-home .portfolio-network-lines{stroke:#94a98a;stroke-dasharray:none;stroke-width:.2;animation:portfolio-lines-reveal 900ms ease-out both;transition:filter .25s ease,stroke .25s ease}
+.portfolio-home .portfolio-network-lines circle{fill:#789566;filter:none}
+.portfolio-home .portfolio-orbit:hover .portfolio-network-lines{stroke:#6d9464;filter:drop-shadow(0 0 1px rgba(109,148,100,.32))}
+.portfolio-home .portfolio-orbit-core{width:clamp(82px,10vw,104px);height:clamp(82px,10vw,104px);gap:4px;padding:8px;transform:none}
+.portfolio-home .portfolio-orbit-core{transition:box-shadow .3s ease,transform .3s ease}
+.portfolio-home .portfolio-orbit:hover .portfolio-orbit-core{transform:scale(1.035);box-shadow:0 0 0 9px rgba(92,126,82,.1),0 20px 42px rgba(52,77,49,.19),inset -8px -10px 20px rgba(71,105,65,.1)}
+.portfolio-home .portfolio-orbit-core>span{display:grid;width:32px;height:32px;place-items:center;border-radius:11px;background:linear-gradient(145deg,#365d40,#21452f);box-shadow:0 5px 12px rgba(38,76,45,.18);color:#fff;font-family:var(--font-display);font-size:24px;line-height:1;letter-spacing:-.08em;animation:portfolio-brand-arrive 600ms cubic-bezier(.2,.8,.2,1) 120ms both}
+.portfolio-home .portfolio-orbit-core small{font-size:6px;line-height:1.35;letter-spacing:.12em}
+.portfolio-home .portfolio-orbit-node{display:grid;place-items:center;text-align:center;line-height:1.1;transition:transform .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s ease,border-color .24s ease,background .24s ease,color .24s ease;animation:portfolio-node-arrive 500ms cubic-bezier(.2,.8,.2,1) both}
+.portfolio-home .portfolio-orbit-node::before{position:absolute;left:10px;width:5px;height:5px;border-radius:50%;background:#83a46e;box-shadow:0 0 0 3px rgba(131,164,110,.12);content:"";transition:background .24s ease,box-shadow .24s ease}
+.portfolio-home .portfolio-orbit-node:is(:hover,:focus-visible,.is-active){z-index:6;transform:translateY(-3px) scale(1.06);border-color:#91ad86;background:linear-gradient(150deg,#fff,#e4efdf);box-shadow:0 13px 26px rgba(48,72,48,.17),inset 0 1px #fff;color:#29432d}
+.portfolio-home .portfolio-orbit-node:is(:hover,:focus-visible,.is-active)::before{background:#527d4d;box-shadow:0 0 0 4px rgba(82,125,77,.15),0 0 10px rgba(82,125,77,.42)}
+.portfolio-home .portfolio-network-lines path{fill:none;stroke:#94a98a;stroke-width:.35;opacity:.5;transition:opacity .28s ease,stroke .28s ease,stroke-width .28s ease,filter .28s ease}
+.portfolio-home .portfolio-network-lines path.is-active{stroke:#557c4e;stroke-width:.8;opacity:1;filter:drop-shadow(0 0 1.8px rgba(85,124,78,.4))}
+.portfolio-home .portfolio-orbit-node.node-one{animation-delay:180ms}
+.portfolio-home .portfolio-orbit-node.node-two{animation-delay:260ms}
+.portfolio-home .portfolio-orbit-node.node-three{animation-delay:340ms}
+.portfolio-home .portfolio-orbit-node.node-four{animation-delay:420ms}
+.portfolio-home .portfolio-orbit-node.node-five{animation-delay:500ms}
+.portfolio-home .portfolio-orbit-node.node-six{animation-delay:580ms}
+.portfolio-home .portfolio-orbit-footer{right:auto;left:50%;width:max-content;max-width:calc(100% - 32px);padding:7px 12px;transform:translateX(-50%);border:1px solid #dce7d7;border-radius:999px;background:rgba(255,255,255,.76);box-shadow:0 5px 14px rgba(48,72,48,.06);color:#586e53;font-size:7px;letter-spacing:.13em;white-space:nowrap}
+@keyframes portfolio-lines-reveal{from{opacity:.15}to{opacity:.82}}
+@keyframes portfolio-node-arrive{from{opacity:0}to{opacity:1}}
+@keyframes portfolio-brand-arrive{from{opacity:0;transform:scale(.82)}to{opacity:1;transform:scale(1)}}
+@media(max-width:700px){
+  .portfolio-home .portfolio-orbit-core{width:78px;height:78px}
+  .portfolio-home .portfolio-orbit-core>span{width:28px;height:28px;border-radius:9px;font-size:21px}
+  .portfolio-home .portfolio-orbit-node:is(:hover,:focus-visible,.is-active){transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .portfolio-home .portfolio-network-lines,.portfolio-home .portfolio-orbit-node,.portfolio-home .portfolio-orbit-core>span{animation:none!important}
+  .portfolio-home .portfolio-network-lines path,.portfolio-home .portfolio-orbit-node,.portfolio-home .portfolio-orbit-core{transition:none!important}
+}
+@media(hover:none){
+  .portfolio-home .portfolio-orbit:hover{border-color:#d7e2d2}
+  .portfolio-home .portfolio-orbit:hover .portfolio-orbit-core{transform:none}
+}

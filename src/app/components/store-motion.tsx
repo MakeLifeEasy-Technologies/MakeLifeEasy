@@ -23,6 +23,7 @@ const revealSelector = [
   ".idea-discovery-card",
   ".idea-journey-steps article",
   ".concept-card",
+  ".portfolio-orbit",
   ".portfolio-projects-section",
   ".portfolio-planned-section",
   ".portfolio-contact-section",
