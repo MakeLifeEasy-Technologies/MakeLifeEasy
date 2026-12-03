@@ -160,10 +160,10 @@ export default function Home() {
         <div className="portfolio-orbit" aria-hidden="true">
           <div className="portfolio-orbit-ring portfolio-orbit-ring-one" />
           <div className="portfolio-orbit-ring portfolio-orbit-ring-two" />
-          <div className="portfolio-orbit-core"><i /><i /><i /><i /></div>
-          <span className="portfolio-orbit-node node-one" /><span className="portfolio-orbit-node node-two" />
-          <span className="portfolio-orbit-node node-three" /><span className="portfolio-orbit-node node-four" />
-          <span className="portfolio-orbit-node node-five" /><span className="portfolio-orbit-node node-six" />
+          <div className="portfolio-orbit-core"><span>m</span><small>PRODUCT<br />ECOSYSTEM</small></div>
+          <span className="portfolio-orbit-node node-one">AI</span><span className="portfolio-orbit-node node-two">MAIL</span>
+          <span className="portfolio-orbit-node node-three">PLANFORM</span><span className="portfolio-orbit-node node-four">TN STORE</span>
+          <span className="portfolio-orbit-node node-five">SALESNOTE</span><span className="portfolio-orbit-node node-six">HOWDY</span>
           <span className="portfolio-orbit-spark orbit-spark-one" /><span className="portfolio-orbit-spark orbit-spark-two" />
           <span className="portfolio-orbit-spark orbit-spark-three" />
         </div>

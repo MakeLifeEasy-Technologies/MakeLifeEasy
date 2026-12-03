@@ -21,6 +21,24 @@ export const metadata: Metadata = {
   title: "MakeLifeEasy Technologies — Product Company",
   description:
     `MakeLifeEasy Technologies is an early-stage product company. ${productStoreProject.name} is live and ${domainBridgeProject.name} is in progress; five additional projects are planned.`,
+  metadataBase: new URL("https://www.makelifeeasy.co.in"),
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    url: "https://www.makelifeeasy.co.in",
+    siteName: "MakeLifeEasy Technologies",
+    title: "MakeLifeEasy Technologies — Product Company",
+    description:
+      "We build practical digital products for commerce, teams and modern businesses.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "MakeLifeEasy Technologies — Product Company",
+    description:
+      "We build practical digital products for commerce, teams and modern businesses.",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
