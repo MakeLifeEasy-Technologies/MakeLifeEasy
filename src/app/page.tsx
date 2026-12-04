@@ -9,7 +9,7 @@ const projects = [
   { number: "02", name: domainBridgeProject.name, description: "AI for business workflows.", status: domainBridgeProject.status, label: "Team project", link: domainBridgeProject.url },
   { number: "03", name: "TraceForge Edge AI", description: "Automotive AI device monitoring and benchmark runs.", status: "Planned", label: "Founder-led · Dream project" },
   { number: "04", name: "Resto", description: "AI billing for iOS.", status: "Planned" },
-  { number: "05", name: "IdeaStoreTN", description: "A home for ideas.", status: "Planned" },
+  { number: "05", name: "IdeaStoreTN", description: "A home for ideas.", status: "Planned", link: "/ideastore", linkLabel: "Explore planned concept" },
   { number: "06", name: "CleverFox AI Domain Model", description: "Fluid mechanics and mathematical modelling.", status: "Planned" },
   { number: "07", name: "NeverMind AI Business Office Suite", description: "An AI business office suite.", status: "Planned" },
 ];
@@ -94,7 +94,17 @@ function ProjectCard({ project, selected = false }: { project: (typeof projects)
         </div>
         <ProjectTechArt number={project.number} />
         <p>{project.description}</p>
-        {"link" in project && project.link && <a className="portfolio-project-live-link" href={project.link} target="_blank" rel="noreferrer">{project.name === domainBridgeProject.name ? "Open deployed prototype" : "Visit live store"} <span aria-hidden="true">↗</span></a>}
+        {"link" in project && project.link && (
+          <a
+            className="portfolio-project-live-link"
+            href={project.link}
+            target={project.link.startsWith("http") ? "_blank" : undefined}
+            rel={project.link.startsWith("http") ? "noreferrer" : undefined}
+          >
+            {"linkLabel" in project ? project.linkLabel : project.name === domainBridgeProject.name ? "Open deployed prototype" : "Visit live store"}
+            <span aria-hidden="true">↗</span>
+          </a>
+        )}
       </div>
     </article>
   );
