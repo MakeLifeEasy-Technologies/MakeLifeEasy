@@ -16,13 +16,16 @@ const projects = [
 ];
 const showcaseProjects = projects.filter((project) => project.status !== "Planned");
 const plannedProjects = projects.filter((project) => project.status === "Planned");
+const liveProjectCount = projects.filter((project) => project.status === "Live").length;
+const inProgressProjectCount = projects.filter((project) => project.status === "In progress").length;
+const plannedProjectCount = plannedProjects.length;
 const ecosystemPlatforms = [
-  { name: "MakeLifeEasy AI", label: "AI", className: "node-one", href: "https://ai.makelifeeasy.co.in/", edge: "M50 50 49 17" },
-  { name: "MakeLifeEasy Mail", label: "MAIL", className: "node-two", href: "https://mail.makelifeeasy.co.in/", edge: "M50 50 88 34" },
-  { name: "Planform", label: "PLANFORM", className: "node-three", href: "https://planform.makelifeeasy.co.in/", edge: "M50 50 84 75" },
-  { name: "ProductStore TN", label: "TN STORE", className: "node-four", href: "https://store.makelifeeasy.co.in/", edge: "M50 50 48 88" },
-  { name: "SalesNote", label: "SALESNOTE", className: "node-five", href: "https://salesnote.pages.dev/", edge: "M50 50 15 75" },
-  { name: "Howdy", label: "HOWDY", className: "node-six", href: "https://howdy.makelifeeasy.co.in/", edge: "M50 50 12 34" },
+  { name: "MakeLifeEasy AI", mark: "AI", className: "node-one", href: "https://ai.makelifeeasy.co.in/" },
+  { name: "MakeLifeEasy Mail", mark: "M", className: "node-two", href: "https://mail.makelifeeasy.co.in/" },
+  { name: "Planform", mark: "P", className: "node-three", href: "https://planform.makelifeeasy.co.in/" },
+  { name: "ProductStore TN", mark: "TN", className: "node-four", href: "https://store.makelifeeasy.co.in/" },
+  { name: "SalesNote", mark: "S", className: "node-five", href: "https://salesnote.pages.dev/" },
+  { name: "Howdy", mark: "H", className: "node-six", href: "https://howdy.makelifeeasy.co.in/" },
 ] as const;
 
 function ProjectTechArt({ number }: { number: string }) {
@@ -111,7 +114,12 @@ export default function Home() {
     if (!track || !slide) return;
     if (userInitiated) setCarouselPaused(true);
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    slide.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "nearest", inline: "start" });
+    const trackLeft = track.getBoundingClientRect().left;
+    const slideLeft = slide.getBoundingClientRect().left;
+    track.scrollTo({
+      left: track.scrollLeft + slideLeft - trackLeft,
+      behavior: reduceMotion ? "auto" : "smooth",
+    });
     setActiveProject(index);
   }
 
@@ -165,6 +173,11 @@ export default function Home() {
           <h1>Technology that makes work <em>easier.</em></h1>
           <p>We build practical digital products for commerce, teams and modern businesses.</p>
           <a className="store-primary-button" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+          <dl aria-label="Project status overview" className="portfolio-hero-stats">
+            <div><dt>Live</dt><dd>{String(liveProjectCount).padStart(2, "0")}</dd></div>
+            <div><dt>In progress</dt><dd>{String(inProgressProjectCount).padStart(2, "0")}</dd></div>
+            <div><dt>Planned</dt><dd>{String(plannedProjectCount).padStart(2, "0")}</dd></div>
+          </dl>
         </div>
         <div
           className="portfolio-orbit"
@@ -176,35 +189,36 @@ export default function Home() {
           }}
         >
           <div className="portfolio-orbit-topline"><span className="portfolio-orbit-live"><i /> ALL SYSTEMS CONNECTED</span><span>01 — 06</span></div>
-          <div className="portfolio-orbit-ring portfolio-orbit-ring-one" />
-          <div className="portfolio-orbit-ring portfolio-orbit-ring-two" />
-          <svg aria-hidden="true" className="portfolio-network-lines" focusable="false" viewBox="0 0 100 100" preserveAspectRatio="none">
-            <defs><linearGradient id="network-stroke" x1="0" x2="1" y1="0" y2="1"><stop stopColor="#d4efac" stopOpacity=".72"/><stop offset="1" stopColor="#93c8a5" stopOpacity=".18"/></linearGradient></defs>
-            {ecosystemPlatforms.map((platform, index) => (
-              <path className={activePlatform === index ? "is-active" : undefined} d={platform.edge} key={platform.name} />
-            ))}
-            <circle cx="50" cy="50" r="1.3"/><circle cx="49" cy="17" r=".8"/><circle cx="88" cy="34" r=".8"/><circle cx="84" cy="75" r=".8"/><circle cx="48" cy="88" r=".8"/><circle cx="15" cy="75" r=".8"/><circle cx="12" cy="34" r=".8"/>
-          </svg>
-          <div className="portfolio-orbit-core">
-            <span>m</span>
-            <small>{activePlatform === null ? <>PRODUCT<br />ECOSYSTEM</> : <>{ecosystemPlatforms[activePlatform].label}<br />SELECTED</>}</small>
+          <div className="portfolio-ecosystem-layout">
+            <div className="portfolio-ecosystem-company">
+              <div className="portfolio-orbit-core">
+                <span aria-hidden="true">m</span>
+                <div>
+                  <strong>MakeLifeEasy</strong>
+                  <small>{activePlatform === null ? "PRODUCT COMPANY" : `${ecosystemPlatforms[activePlatform].name} SELECTED`}</small>
+                </div>
+              </div>
+            </div>
+            <span aria-hidden="true" className="portfolio-ecosystem-branch" />
+            <div className="portfolio-ecosystem-products">
+              {ecosystemPlatforms.map((platform, index) => (
+                <a
+                  aria-label={`Open ${platform.name}`}
+                  className={`portfolio-orbit-node ${platform.className}${activePlatform === index ? " is-active" : ""}`}
+                  href={platform.href}
+                  key={platform.name}
+                  onFocus={() => setActivePlatform(index)}
+                  onPointerEnter={() => setActivePlatform(index)}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  <span aria-hidden="true" className="portfolio-orbit-node-mark">{platform.mark}</span>
+                  <span className="portfolio-orbit-node-name">{platform.name}</span>
+                  <span aria-hidden="true" className="portfolio-orbit-node-arrow">↗</span>
+                </a>
+              ))}
+            </div>
           </div>
-          {ecosystemPlatforms.map((platform, index) => (
-            <a
-              aria-label={`Open ${platform.name}`}
-              className={`portfolio-orbit-node ${platform.className}${activePlatform === index ? " is-active" : ""}`}
-              href={platform.href}
-              key={platform.name}
-              onFocus={() => setActivePlatform(index)}
-              onPointerEnter={() => setActivePlatform(index)}
-              rel="noreferrer"
-              target="_blank"
-            >
-              {platform.label}
-            </a>
-          ))}
-          <span className="portfolio-orbit-spark orbit-spark-one" /><span className="portfolio-orbit-spark orbit-spark-two" />
-          <span className="portfolio-orbit-spark orbit-spark-three" />
           <div className="portfolio-orbit-footer"><span>ONE COMPANY</span><i /><span>CONNECTED PRODUCTS</span></div>
         </div>
       </section>
