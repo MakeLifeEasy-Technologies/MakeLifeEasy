@@ -251,6 +251,31 @@ body::before {
     linear-gradient(128deg, #102b43 0%, #153b56 56%, #1b4c68 100%);
 }
 
+.store-homepage.portfolio-home .store-footer-brand {
+  color: #f5faff;
+}
+
+.store-homepage.portfolio-home .store-footer-main > p {
+  color: #dce7ec;
+  font-size: 15px;
+}
+
+.store-homepage.portfolio-home .store-footer nav a {
+  color: #dce7ec;
+  font-size: 13px;
+}
+
+.store-homepage.portfolio-home .store-footer nav a:hover {
+  color: #a7e8f7;
+}
+
+.store-homepage.portfolio-home .store-footer-bottom {
+  border-color: rgba(215, 232, 239, 0.2);
+  color: #d1dce1;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
 .store-homepage :is(.journey-section, .patron-section) {
   border-block: 1px solid rgba(127, 215, 237, 0.22);
 }
