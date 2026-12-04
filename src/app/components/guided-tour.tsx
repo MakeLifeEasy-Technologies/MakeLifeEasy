@@ -40,7 +40,7 @@ function TourStepContent({ step }: { step: number }) {
       <div aria-label="Illustrative vendor profile" className="tour-preview tour-profile-preview">
         <span className="tour-result-avatar large">V</span>
         <div><span className="tour-preview-label">VENDOR PROFILE · CONCEPT</span><strong>Put your shop and products in view</strong><small>Build local visibility · understand community response</small></div>
-        <span aria-label="Illustrative green verification tick" className="tour-green-tick">✓</span>
+        <span aria-label="Illustrative verification tick" className="tour-verification-tick">✓</span>
         <p>Planned Seller Score: likes across a vendor’s products, helping show what shoppers respond to. Product suggestions could also reveal what local people are looking for. Profiles, scores, and verification are concepts—not live tools.</p>
       </div>
     );

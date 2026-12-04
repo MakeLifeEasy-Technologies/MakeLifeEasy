@@ -85,7 +85,7 @@ function VendorSearchCard({
         <strong>{vendor.name}</strong>
         <small>{vendor.city} · Vendor profile preview</small>
       </span>
-      {vendor.verified && <span aria-label="Illustrative green verification tick" className="screen-green-tick">✓</span>}
+      {vendor.verified && <span aria-label="Illustrative verification tick" className="screen-verification-tick">✓</span>}
       <button onClick={() => onVendorClick(vendor.id)} type="button">View profile</button>
     </article>
   );
@@ -330,7 +330,7 @@ export default function MarketplacePagesPreview() {
                 <p>{selectedVendor.city} · Regional vendor preview</p>
               </div>
               {selectedVendor.verified && (
-                <span aria-label="Illustrative green verification tick" className="screen-green-tick">✓</span>
+                <span aria-label="Illustrative verification tick" className="screen-verification-tick">✓</span>
               )}
             </div>
             <p className="vendor-profile-description">

@@ -54,7 +54,7 @@ export default function ProfilePagesPreview() {
                 <p>{profileType === "customer" ? "Coimbatore · Sharing ideas and everyday needs" : "Coimbatore · Local shop introduction"}</p>
               </div>
               {profileType === "vendor" && (
-                <span aria-label="Illustrative green verification tick" className="screen-green-tick">✓</span>
+                <span aria-label="Illustrative verification tick" className="screen-verification-tick">✓</span>
               )}
               <button className="public-profile-follow" type="button">
                 {profileType === "customer" ? "Follow" : "Follow vendor"}
