@@ -69,9 +69,11 @@ body::before {
   position: sticky;
   z-index: 30;
   top: 0;
-  width: min(1280px, calc(100% - 64px));
+  width: 100%;
+  max-width: none;
   min-height: 76px;
-  padding-inline: 18px;
+  margin-inline: 0;
+  padding-inline: max(18px, calc((100vw - 1240px) / 2));
   border: 1px solid rgba(216, 233, 243, 0.82);
   border-top: 0;
   border-radius: 0 0 16px 16px;
@@ -349,9 +351,9 @@ body::before {
 
 @media (max-width: 760px) {
   .store-homepage .store-site-header {
-    width: calc(100% - 28px);
+    width: 100%;
     border-radius: 0 0 12px 12px;
-    padding-inline: 12px;
+    padding-inline: clamp(14px, 4vw, 20px);
   }
 
   .store-homepage :is(.portfolio-hero, .idea-route-hero, .about-hero-section, .how-we-differ-hero)::before {
