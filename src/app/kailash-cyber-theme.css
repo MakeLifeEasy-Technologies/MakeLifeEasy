@@ -28,21 +28,27 @@ body {
 body::before {
   position: fixed;
   z-index: 40;
-  inset: -220px 0 0;
+  inset: -160px 0 0;
   background-image:
-    radial-gradient(1.3px 1.3px at 32px 47px, rgba(97, 158, 185, 0.5) 55%, transparent 70%),
-    radial-gradient(1px 1px at 104px 132px, rgba(125, 163, 209, 0.42) 55%, transparent 70%),
-    radial-gradient(1.7px 1.7px at 163px 29px, rgba(255, 255, 255, 0.98) 55%, transparent 70%);
-  background-size: 190px 210px, 250px 270px, 310px 250px;
+    radial-gradient(2px 2px at 23px 34px, rgba(255, 255, 255, 0.98) 55%, transparent 75%),
+    radial-gradient(1.5px 1.5px at 71px 92px, rgba(115, 183, 210, 0.78) 55%, transparent 75%),
+    radial-gradient(2.5px 2.5px at 42px 118px, rgba(255, 255, 255, 0.9) 55%, transparent 75%),
+    radial-gradient(1px 1px at 128px 42px, rgba(115, 155, 204, 0.7) 55%, transparent 75%),
+    radial-gradient(2px 2px at 93px 161px, rgba(255, 255, 255, 0.95) 55%, transparent 75%),
+    radial-gradient(1.4px 1.4px at 154px 73px, rgba(125, 184, 209, 0.82) 55%, transparent 75%),
+    radial-gradient(3px 3px at 34px 203px, rgba(255, 255, 255, 0.9) 55%, transparent 75%),
+    radial-gradient(1px 1px at 188px 147px, rgba(124, 160, 205, 0.72) 55%, transparent 75%);
+  background-size: 110px 145px, 170px 185px, 225px 235px, 280px 215px, 195px 265px, 310px 280px, 360px 330px, 245px 300px;
   content: "";
-  opacity: 0.45;
+  opacity: 0.76;
   pointer-events: none;
-  animation: kailash-snowfall 22s linear infinite;
+  filter: drop-shadow(0 0 2px rgba(139, 199, 222, 0.52));
+  animation: kailash-snowfall 14s linear infinite;
 }
 
 @keyframes kailash-snowfall {
   to {
-    background-position: 14px 430px, -24px 590px, 32px 510px;
+    background-position: 22px 520px, -38px 670px, 34px 590px, -28px 760px, 42px 610px, -54px 820px, 26px 730px, -36px 900px;
   }
 }
 
@@ -100,9 +106,66 @@ body::before {
 }
 
 .store-homepage :is(.portfolio-hero, .idea-route-hero, .about-hero-section, .how-we-differ-hero) {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   background:
-    radial-gradient(ellipse at 77% 12%, rgba(102, 202, 229, 0.18), transparent 33%),
-    linear-gradient(135deg, #edf7fc 0%, #f9fcff 49%, #edf4fa 100%);
+    radial-gradient(ellipse at 78% 12%, rgba(77, 201, 231, 0.25), transparent 34%),
+    radial-gradient(ellipse at 94% 76%, rgba(113, 139, 220, 0.14), transparent 34%),
+    linear-gradient(135deg, #eaf6fc 0%, #fbfdff 48%, #e8f3fa 100%);
+}
+
+.store-homepage :is(.portfolio-hero, .idea-route-hero, .about-hero-section, .how-we-differ-hero)::before {
+  position: absolute;
+  z-index: -2;
+  right: -3%;
+  bottom: -3%;
+  width: min(72%, 820px);
+  height: 75%;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.92) 0 17%, rgba(198, 229, 242, 0.74) 17.4% 48%, rgba(133, 188, 213, 0.38) 48.5% 72%, rgba(92, 152, 187, 0.18) 72.5%);
+  clip-path: polygon(0 100%, 0 67%, 15% 49%, 23% 57%, 44% 15%, 52% 28%, 64% 0, 73% 24%, 82% 19%, 100% 66%, 100% 100%);
+  content: "";
+  opacity: 0.82;
+  transform-origin: center bottom;
+  animation: kailash-ridge-drift 16s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.store-homepage :is(.portfolio-hero, .idea-route-hero, .about-hero-section, .how-we-differ-hero)::after {
+  position: absolute;
+  z-index: -1;
+  top: -34%;
+  right: 3%;
+  width: min(62vw, 760px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(94, 213, 233, 0.19), rgba(122, 150, 221, 0.09) 40%, transparent 70%);
+  content: "";
+  filter: blur(12px);
+  animation: kailash-aurora-breathe 8s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes kailash-ridge-drift {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  to {
+    transform: translate3d(-1.5%, -1%, 0) scale(1.025);
+  }
+}
+
+@keyframes kailash-aurora-breathe {
+  from {
+    opacity: 0.58;
+    transform: translate3d(2%, 0, 0) scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(-3%, 2%, 0) scale(1.06);
+  }
 }
 
 .store-homepage :is(.portfolio-hero-copy h1, .idea-route-hero h1, .about-hero-copy h1, .portfolio-section-heading h2, .idea-route-section-heading h2) {
@@ -126,11 +189,24 @@ body::before {
   transition: transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 260ms ease, filter 260ms ease;
 }
 
+.store-homepage .portfolio-hero .store-primary-button,
+.store-homepage .domainbridge-cta-inner .store-primary-button {
+  border-color: rgba(145, 225, 243, 0.42);
+  background: linear-gradient(120deg, #123650, #1d5e7c 72%, #287d97);
+  box-shadow: 0 8px 20px rgba(32, 99, 127, 0.17);
+}
+
 .store-homepage :is(.store-primary-button, .button-dark):hover {
   background: linear-gradient(120deg, #16435f, #247696 72%, #329ab5);
   box-shadow: 0 14px 30px rgba(32, 119, 151, 0.25), 0 0 22px rgba(96, 211, 235, 0.22);
   filter: saturate(1.12);
   transform: translateY(-3px);
+}
+
+.store-homepage .portfolio-hero .store-primary-button:hover,
+.store-homepage .domainbridge-cta-inner .store-primary-button:hover {
+  background: linear-gradient(120deg, #16435f, #247696 72%, #329ab5);
+  box-shadow: 0 14px 30px rgba(32, 119, 151, 0.25), 0 0 22px rgba(96, 211, 235, 0.22);
 }
 
 .store-homepage .store-secondary-link,
@@ -252,6 +328,19 @@ body::before {
     border-radius: 0 0 12px 12px;
     padding-inline: 12px;
   }
+
+  .store-homepage :is(.portfolio-hero, .idea-route-hero, .about-hero-section, .how-we-differ-hero)::before {
+    right: -20%;
+    width: 110%;
+    height: 53%;
+    opacity: 0.54;
+  }
+
+  .store-homepage :is(.portfolio-hero, .idea-route-hero, .about-hero-section, .how-we-differ-hero)::after {
+    top: -14%;
+    right: -28%;
+    width: 95vw;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -260,6 +349,12 @@ body::before {
   }
 
   body::before {
+    animation: none;
+    opacity: 0.38;
+  }
+
+  .store-homepage :is(.portfolio-hero, .idea-route-hero, .about-hero-section, .how-we-differ-hero)::before,
+  .store-homepage :is(.portfolio-hero, .idea-route-hero, .about-hero-section, .how-we-differ-hero)::after {
     animation: none;
   }
 
