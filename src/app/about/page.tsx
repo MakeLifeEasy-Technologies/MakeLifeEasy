@@ -93,6 +93,7 @@ export default function AboutPage() {
                 <strong>{domainBridgeProject.architectName}</strong>
                 <p>{domainBridgeProject.architectRole}</p>
               </div>
+              <a href={domainBridgeProject.url} target="_blank" rel="noreferrer">Open deployed prototype <span aria-hidden="true">↗</span></a>
             </article>
             {futureProjects.map((project) => (
               <article className="about-project-card about-project-card-future" key={project.number}>

@@ -27,5 +27,6 @@ export const domainBridgeProject = {
   architectRole: "Solution Architect — DomainBridge AI",
   architectSummary:
     "Contributes to the solution architecture, technical structure, and implementation approach.",
+  url: "https://domainbridge.makelifeeasy.co.in/",
   delivery: "Delivery target: Not set",
 } as const;

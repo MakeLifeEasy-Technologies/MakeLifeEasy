@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SiteNavigation from "../components/site-navigation";
-import StoreMotion from "../components/store-motion";
 
 export const metadata: Metadata = {
   title: "IdeaStoreTN — Planned Project at MakeLifeEasy Technologies",
@@ -165,7 +164,6 @@ export default function IdeaStorePage() {
           <span>IdeaStoreTN, InventScore rankings, prototype uploads, and sponsorship connections are not live.</span>
         </div>
       </footer>
-      <StoreMotion />
     </main>
   );
 }

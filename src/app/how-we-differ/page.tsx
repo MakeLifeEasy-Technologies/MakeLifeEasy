@@ -73,6 +73,7 @@ export default function ProjectScopePage() {
                 <h3>{domainBridgeProject.name}</h3>
                 <p>Procurement workflow prototype for purchase-order and supplier follow-up.</p>
                 <p className="difference-product-note">{domainBridgeProject.architectName} · Solution Architect</p>
+                <a href={domainBridgeProject.url} target="_blank" rel="noreferrer">Open deployed prototype <span aria-hidden="true">↗</span></a>
               </div>
             </article>
           </div>

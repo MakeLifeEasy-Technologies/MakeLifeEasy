@@ -6,6 +6,7 @@ import SiteScrollProgress from "./components/site-scroll-progress";
 import { domainBridgeProject, productStoreProject } from "./project-status";
 import "./globals.css";
 import "./storefront.css";
+import "./kailash-cyber-theme.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

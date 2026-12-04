@@ -73,6 +73,7 @@ export default function DomainBridgePage() {
           <div className="idea-route-actions">
             <a className="store-primary-button" href="#business-workflow">Explore the business workflow <span aria-hidden="true">↓</span></a>
             <a className="store-secondary-link" href="#plans">Pricing status <span aria-hidden="true">↘</span></a>
+            <a className="store-secondary-link domainbridge-live-link" href={domainBridgeProject.url} target="_blank" rel="noreferrer">Open deployed prototype <span aria-hidden="true">↗</span></a>
           </div>
           <span className="idea-route-disclaimer">
             Prototype walkthrough · Not a live production service · No subscription checkout
@@ -258,6 +259,7 @@ export default function DomainBridgePage() {
             <Link href="/how-we-differ">Project scope</Link>
             <a href="#business-workflow">Business workflow</a>
             <a href="#plans">Pricing status</a>
+            <a href={domainBridgeProject.url} target="_blank" rel="noreferrer">Open deployed prototype</a>
             <Link href="/about">About Us</Link>
           </nav>
         </div>

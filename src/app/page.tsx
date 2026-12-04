@@ -2,12 +2,11 @@
 
 import { useEffect, useRef, useState } from "react";
 import SiteNavigation from "./components/site-navigation";
-import StoreMotion from "./components/store-motion";
-import { productStoreProject } from "./project-status";
+import { domainBridgeProject, productStoreProject } from "./project-status";
 
 const projects = [
   { number: "01", name: productStoreProject.name, description: "Local product discovery across Tamil Nadu.", status: productStoreProject.status, label: "Founder-led · Dream project", link: productStoreProject.url },
-  { number: "02", name: "DomainBridge AI", description: "AI for business workflows.", status: "In progress", label: "Team project" },
+  { number: "02", name: domainBridgeProject.name, description: "AI for business workflows.", status: domainBridgeProject.status, label: "Team project", link: domainBridgeProject.url },
   { number: "03", name: "TraceForge Edge AI", description: "Automotive AI device monitoring and benchmark runs.", status: "Planned", label: "Founder-led · Dream project" },
   { number: "04", name: "Resto", description: "AI billing for iOS.", status: "Planned" },
   { number: "05", name: "IdeaStoreTN", description: "A home for ideas.", status: "Planned" },
@@ -95,7 +94,7 @@ function ProjectCard({ project, selected = false }: { project: (typeof projects)
         </div>
         <ProjectTechArt number={project.number} />
         <p>{project.description}</p>
-        {"link" in project && project.link && <a className="portfolio-project-live-link" href={project.link} target="_blank" rel="noreferrer">Visit live store <span aria-hidden="true">↗</span></a>}
+        {"link" in project && project.link && <a className="portfolio-project-live-link" href={project.link} target="_blank" rel="noreferrer">{project.name === domainBridgeProject.name ? "Open deployed prototype" : "Visit live store"} <span aria-hidden="true">↗</span></a>}
       </div>
     </article>
   );
@@ -307,7 +306,6 @@ export default function Home() {
         </div>
         <div className="page-shell store-footer-bottom"><span>© 2026 MakeLifeEasy Technologies</span></div>
       </footer>
-      <StoreMotion />
     </main>
   );
 }
