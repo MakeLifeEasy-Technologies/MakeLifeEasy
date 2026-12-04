@@ -1972,6 +1972,34 @@ html::-webkit-scrollbar{display:none;width:0;height:0}
   font-size:clamp(16px,1.35vw,18px);
   line-height:1.75;
 }
+.portfolio-home .portfolio-hero-copy .portfolio-india-slogan{
+  display:flex;
+  width:fit-content;
+  max-width:100%;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:4px 12px;
+  margin:18px 0 0;
+  padding:10px 15px 11px;
+  border:1px solid #d5e5eb;
+  border-left:4px solid #55a9c1;
+  border-radius:4px 12px 12px 4px;
+  background:linear-gradient(100deg,rgba(230,246,251,.94),rgba(255,255,255,.72));
+  box-shadow:0 7px 20px rgba(49,92,109,.08);
+}
+.portfolio-home .portfolio-india-slogan span{
+  color:#566c75;
+  font-size:9px;
+  font-weight:700;
+  letter-spacing:.12em;
+}
+.portfolio-home .portfolio-india-slogan strong{
+  color:#287e9d;
+  font-size:clamp(28px,3vw,38px);
+  font-weight:700;
+  letter-spacing:-.055em;
+  line-height:1.05;
+}
 .portfolio-home .portfolio-hero .store-primary-button{
   min-height:54px;
   gap:24px;

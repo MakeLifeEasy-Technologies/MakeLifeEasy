@@ -180,7 +180,11 @@ export default function Home() {
         <div className="portfolio-hero-copy">
             <div className="store-eyebrow"><span /> MAKELIFEEASY · TECHNOLOGIES</div>
           <h1>Technology that makes work <em>easier.</em></h1>
-          <p>We build practical digital products for commerce, teams and modern businesses.</p>
+          <p aria-label="Proudly building from India, #MakeInIndia" className="portfolio-india-slogan">
+            <span>PROUDLY BUILDING FROM INDIA</span>
+            <strong>#MakeInIndia</strong>
+          </p>
+            <p>We build practical digital products for commerce, teams and modern businesses.</p>
           <a className="store-primary-button" href="#projects">View projects <span aria-hidden="true">↓</span></a>
           <dl aria-label="Project status overview" className="portfolio-hero-stats">
             <div><dt>Live</dt><dd>{String(liveProjectCount).padStart(2, "0")}</dd></div>
